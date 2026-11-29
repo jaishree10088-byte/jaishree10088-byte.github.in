@@ -1,326 +1,646 @@
 {
- "updated_at": "2026-11-29T13:09:04+05:30",
- "count": 40,
+ "updated_at": "2026-11-29T17:07:42+05:30",
+ "count": 80,
  "items": [
   {
-   "t": "Delhi House Fire Claims Four Lives , E - Rickshaw Charging Point Under Scrutiny",
-   "u": "https://dailypioneer.com/india/delhi-vishwas-nagar-fire-four-dead",
-   "img": "https://media.assettype.com/dailypioneer%2F2026-11-29%2Fqems9vqz%2FScreenshot-2026-11-29-at-8.33.18-AM.png?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "d": "dailypioneer.com",
-   "time": "20261129T063000Z",
+   "t": "सुपौल जेल में चार साल से बंद गांजा तस्करी के आरोपित ने डीएमसीएच में तोड़ा दम - ganja trafficking accused dies at dmch after supaul jail illness",
+   "u": "https://www.jagran.com/bihar/darbhanga-ganja-trafficking-accused-dies-at-dmch-after-supaul-jail-illness-40452321.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/Death-1795947735446_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "हरियाणा कांग्रेस में एकजुटता की मुहिम को धार देंगे प्रभारी संजय दत्त , किसान आंदोलन से चौपाल अभियान तक संभालेंगे मोर्चा - congress state in charge sanjay dutt will be on a visit to haryana from nov 30",
+   "u": "https://haryana.punjabkesari.in/haryana/news/congress-state-in-charge-sanjay-dutt-will-be-on-a-visit-to-haryana-from-nov-30-2404221",
+   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_11image_14_39_077846335congressstateincharges.jpg",
+   "d": "haryana.punjabkesari.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "शरद पवार के पैरों में सिर रखकर माफी मांगूंगा , अगर ..., पीठ में छुरा घोंपने वाले बयान पर वडेट्टीवार ने दी सफाई - congress leader vijay wadettiwar backtracks on his backstabbing remark news in hindi",
+   "u": "https://www.jagran.com/maharashtra/mumbai-congress-leader-vijay-wadettiwar-backtracks-on-his-backstabbing-remark-news-in-hindi-40452236.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/Congress-leader-Vijay-Wadettiwar-spoke-about-Sharad-Pawar-1795943121085_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "थिएटर्स के बाद OTT पर भी  नीम करोली बाबा  की जय - जयकार , Hanuman Ansh को मिली नई सफलता - hanuman ansh ott release neem karoli baba biopic mythological drama gets huge success on sonyliv",
+   "u": "https://www.jagran.com/entertainment/web-series-review-hanuman-ansh-ott-release-neem-karoli-baba-biopic-mythological-drama-gets-huge-success-on-sonyliv-40452243.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/HANUMANANSHOTT-(1)-1795943206119_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "दिल्लीः ई - रिक्शा चार्जिंग सेंटर में लगी आग , चार लोगों की मौ / त , 2 की हालत गंभीर - delhi e rickshaw charging center",
+   "u": "https://www.punjabkesari.in/national/news/delhi-e-rickshaw-charging-center-2404188",
+   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_11image_12_16_179925096selhierikshaw.jpg",
+   "d": "punjabkesari.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "हरियाणा में डबल मर्डर से फैली सनसनी , पति - पत्नी की पीट - पीटकर बेरहमी से हत्या ; सामने आई ये चौंकाने वाली वजह - haryana charkhi dadri double murder husband and wife brutally beaten to death",
+   "u": "https://haryana.punjabkesari.in/haryana/news/haryana-charkhi-dadri-double-murder-husband-and-wife-brutally-beaten-to-death-2404180",
+   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_11image_11_41_210775819crimenews.jpg",
+   "d": "haryana.punjabkesari.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "अपने हाथों से नोच डाला है चमन जिसने , वही रहनुमाई का दावा कर रहे , खरगे और कांग्रेस पर बरसे मृत्युंजय तिवारी",
+   "u": "https://navbharattimes.indiatimes.com/state/bihar/patna/bjp-leader-mrityunjay-tiwari-target-mallikarjun-kharge-congress-over-delimitation-bill-2026/articleshow/136263975.cms",
+   "img": "https://static.langimg.com/nbt/thumb/136264218/mrityunjay-tiwari-target-mallikarjun-kharge.jpg?imgsize=134784&resizemode=75",
+   "d": "navbharattimes.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "सपा - कांग्रेस को महिला विधेयक के विरोध का खामियाजा भुगतना पड़ेगा : गिरिराज सिंह - sp congress will have to pay the price for opposing the women bill giriraj singh",
+   "u": "https://www.punjabkesari.in/national/news/sp-congress-will-have-to-pay-the-price-for-opposing-the-women-bill-giriraj-singh-2404233",
+   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_11image_15_28_260918358girirajsingh.jpg",
+   "d": "punjabkesari.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "कोटा से उठेगी बाल साहित्य को पुनर्जीवित करने की मुहिम ..........",
+   "u": "https://pressnote.in/article1068_546584.html",
+   "img": "https://pressnote.in/upload/opt/546584/w1920.jpg",
+   "d": "pressnote.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "संजय भट्ट की फिल्म  श्रीनाथजी  का पहला पोस्टर जारी",
+   "u": "https://pressnote.in/articlebd511220_546587.html",
+   "img": "https://pressnote.in/upload/opt/546587/w1600.jpg",
+   "d": "pressnote.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "डाइट में बढ़ाना है प्रोटीन तो अपनाएं ये तरीका , भुने चनों से घर पर बनाएं शुद्ध आटा , मल्टीग्रेन रोटी के लिए आएगा काम - want more protein in your roti make pure flour at home from roasted chickpeas perfect for multigrain rotis",
+   "u": "https://www.jagran.com/lifestyle/food-news-want-more-protein-in-your-roti-make-pure-flour-at-home-from-roasted-chickpeas-perfect-for-multigrain-rotis-40452309.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/want-more-protein-in-your-roti-make-pure-flour-at-home-from-roasted-chickpeas-perfect-for-multigrain-rotis-1795947355460_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "किराए के मकान से अपने भवन में पहुंचेगा कृषि कार्यालय , पिंजौर में 5 . 43 करोड़ से बनेगा ; विजय बंसल की मांग पर सरकार ने जारी किया कार्य आदेश - agriculture sub divisional office to be built in pinjore at cost of 5 43 crore",
+   "u": "https://haryana.punjabkesari.in/haryana/news/agriculture-sub-divisional-office-to-be-built-in-pinjore-at-cost-of-5-43-crore-2404183",
+   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_11image_12_03_552090422haryanalatestnews2323..jpg",
+   "d": "haryana.punjabkesari.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "NIT - 86 में कचरा डालने और विकास के लिए पैसा देने की बात कहकर मंत्री विपुल गोयल ने किया भेदभाव : नीरज शर्मा - minister vipul goel practiced discrimination by making his support for waste dis",
+   "u": "https://haryana.punjabkesari.in/haryana/news/minister-vipul-goel-practiced-discrimination-by-making-his-support-for-waste-dis-2404219",
+   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_11image_14_36_232568240neeraj.jpg",
+   "d": "haryana.punjabkesari.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "अरबपतियों से क्रेमलिन के वफादारों तक ... यूक्रेन युद्ध का खर्च निकालने के लिए कैसे निजी कंपनियों पर कब्जा कर रहा रूस ? - how is russia taking control of private companies to fund the war in ukraine",
+   "u": "https://www.jagran.com/world/russia-how-is-russia-taking-control-of-private-companies-to-fund-the-war-in-ukraine-40452305.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/Vladimir-Putin-(2)-1795947841087_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "सत्ता संघर्ष के बीच नेतन्याहू का बड़ा दांव , IDF मुख्यालय में आइजनकोट से करेंगे मुलाकात ; कहां फंसा है पेंच ? - israel powersharing netanyahu and eisenkot to meet at idf headquarters news in hindi",
+   "u": "https://www.jagran.com/world/other-israel-powersharing-netanyahu-and-eisenkot-to-meet-at-idf-headquarters-news-in-hindi-40452205.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/Benjamin-Netanyahu-and-Gadi-Eisenkot-1795942121548_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "सुक्खू सरकार के 4 साल , प्राकृतिक खेती पर देश का पहला MSP मॉडल ; गेहूं ₹80 - हल्दी ₹150 किलो व दूध ₹71 लीटर - sukhu government four years himachal agriculture natural farming msp milk price",
+   "u": "https://www.jagran.com/himachal-pradesh/shimla-sukhu-government-four-years-himachal-agriculture-natural-farming-msp-milk-price-40452322.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/CM-sukhvinder-sukhu-1795947978857_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "ब्रज के विकास के लिए रिलायंस समूह की 18 करोड़ रुपये की सेवा - भेंट : अनंत अंबानी ने गुरु सान्निध्य में की गिरिराज परिक्रमा",
+   "u": "https://pressnote.in/article1075_546590.html",
+   "img": "https://pressnote.in/upload/opt/546590/w1600.jpg",
+   "d": "pressnote.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "परिसीमन समय की मांग , इससे लोकतंत्र और अधिक मजबूत होगा : अनिल विज - delimitation is the need of the hour it will further strengthen democracy anil",
+   "u": "https://haryana.punjabkesari.in/haryana/news/delimitation-is-the-need-of-the-hour-it-will-further-strengthen-democracy-anil-2404210",
+   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_10image_12_47_585386277anilvij23.jpg",
+   "d": "haryana.punjabkesari.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "प्रधानमंत्री नरेंद्र मोदी का बिहार आगमन विकास के नए युग की शुरुआत रूपेश पांडेय",
+   "u": "https://pressnote.in/article1070_546586.html",
+   "img": "https://pressnote.in/upload/opt/546586/w1600.jpg",
+   "d": "pressnote.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "ऊंटनी के दूध से चॉकलेट .. एक लाइन में बैठकर बीजेपी दिग्गजों ने सुनी पीएम मोदी के  मन की बात",
+   "u": "https://navbharattimes.indiatimes.com/state/rajasthan/jaipur/pm-modi-mann-ki-baat-140th-episode-bhajan-lal-sharma-and-bjp-leaders-listened-in-jaipur/articleshow/136263893.cms",
+   "img": "https://static.langimg.com/nbt/thumb/136264301/jaipur-bjp-office-mann-ki-baat-140th-episode-cm-bhajan-lal-sharma.jpg?imgsize=204046&resizemode=75",
+   "d": "navbharattimes.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "प्रत्येक भारतीय एक  कुटुंब  का हिस्सा , हमारे युवा चाहते हैं कि भारत विश्व में अग्रणी देश बने : मोहन भागवत - every indian is part of a kutumbh mohan bhagwat",
+   "u": "https://www.punjabkesari.in/national/news/every-indian-is-part-of-a-kutumbh-mohan-bhagwat-2404229",
+   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_10image_18_02_273027675mohanbhagwat.jpg",
+   "d": "punjabkesari.in",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "अमेरिका के बाद भारत दुनिया का सबसे मजबूत शेयर बाजार , जेफरीज ने बताईं इसकी 3 बड़ी वजहें",
+   "u": "https://navbharattimes.indiatimes.com/business/share-market/share-news/india-stock-market-strength-jefferies-report-us-market-risks/articleshow/136263866.cms",
+   "img": "https://static.langimg.com/nbt/thumb/136263866/india-stock-market-strength-jefferies-report-us-market-risks.jpg?imgsize=120400&resizemode=75",
+   "d": "navbharattimes.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "School Holidays 2026 : दिसंबर महीने में कितने दिन बंद रहेंगे स्कूल , स्टेट वाइज चेक करें छुट्टियों की डेट - school holidays 2026 how many days will schools remain closed in december check the holiday dates by state",
+   "u": "https://www.jagran.com/news/education-school-holidays-2026-how-many-days-will-schools-remain-closed-in-december-check-the-holiday-dates-by-state-40452312.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/School-Holidays-2026-1795947264914_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "आप कहां रहते हैं ? जब अनंत सिंह से नीतीश कुमार ने पूछा , क्या सच में कमजोर हो गई यादाश्त ?",
+   "u": "https://navbharattimes.indiatimes.com/state/bihar/patna/anant-singh-claim-regarding-nitish-kumar-memory-unable-to-recognize-people/articleshow/136264208.cms",
+   "img": "https://static.langimg.com/nbt/thumb/136264245/anant-singh-nitish-kumar.jpg?imgsize=92994&resizemode=75",
+   "d": "navbharattimes.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "गोरखपुर से CM योगी आदित्यनाथ का सियासी संदेश ,  जहां लोग बंटे हैं , वहां कट भी रहे हैं  - yogi adityanath nonbjp govts prioritize vote bank over faith",
+   "u": "https://www.jagran.com/uttar-pradesh/gorakhpur-city-yogi-adityanath-nonbjp-govts-prioritize-vote-bank-over-faith-40452273.html",
+   "img": "https://www.jagranimages.com/videos/2026/11/29/media/video/thumbnail/gorakhpur-city-yogi-adityanath-nonbjp-govts-prioritize-vote-bank-over-faith-1795947627094-1795947667794.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "काशी - तमिल का रिश्ता सदियों पुराना , भारत की एकता का प्रमाण : गजेंद्र सिंह शेखावत - bond between kashi and tamil nadu is centuries old a testament to india unity said gajendra singh shekhawat",
+   "u": "https://www.jagran.com/uttar-pradesh/varanasi-city-bond-between-kashi-and-tamil-nadu-is-centuries-old-a-testament-to-india-unity-said-gajendra-singh-shekhawat-40452318.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/shekhawat-1795947564165_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "Wedding Rituals : दूल्हे का  तोरण  मारना और  पड़ला  की रस्म , क्यों इनके बिना अधूरी मानी जाती है राजस्थानी शादी ? - rajasthani wedding rituals toran marna and padla rasm significance",
+   "u": "https://www.jagran.com/spiritual/religion-rajasthani-wedding-rituals-toran-marna-and-padla-rasm-significance-40452206.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/Wedding-Rituals-(2)-1795940893911_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "बर्दाश्त की सीमा पार ... पवन सिंह ने पूरे परिवार और खानदान से तोड़ा नाता , मां और भाई को लेकर लिखा भावुक पोस्ट - pawan singh cuts ties with family keeps mother and brother emotional facebook post",
+   "u": "https://www.jagran.com/bihar/patna-city-pawan-singh-cuts-ties-with-family-keeps-mother-and-brother-emotional-facebook-post-40452251.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/pawan-singh-news-1795944648972_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "पाकिस्तानः पूर्व सैनिक के PoK में सशस्त्र विद्रोह के एलान से बढ़ा तनाव , 172 दिनों से जारी है आंदोलन - pakistan tension rises as former soldier announces armed rebellion in pok movement has been ongoing for 172 days",
+   "u": "https://www.jagran.com/world/pakistan-pakistan-tension-rises-as-former-soldier-announces-armed-rebellion-in-pok-movement-has-been-ongoing-for-172-days-40452323.html",
+   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/POK-violence-1795947614615_v.webp",
+   "d": "jagran.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "भस्म आरती के बाद बाबा महाकाल ने साकार रूप में दिए दर्शन | After the Bhasma Aarti , Baba Mahakal gave darshan in his physical form .",
+   "u": "https://www.deshbandhu.co.in/special/after-the-bhasma-aarti-baba-mahakal-gave-darshan-in-his-physical-form-333671",
+   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259065-202611294028423.jpg",
+   "d": "deshbandhu.co.in",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "लंबा अनुभव होने के बावजूद  आईगॉट कर्मयोगी  से कुछ नया सीख रहे सरकारी कर्मचारी : पीएम मोदी | PM Modi iGOT Karmayogi government employees learning something new",
+   "u": "https://www.deshbandhu.co.in/national/pm-modi-igot-karmayogi-government-employees-learning-something-new-333720",
+   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259088-202611294028458.jpg",
+   "d": "deshbandhu.co.in",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "IND vs NZ : सिराज की अनदेखी पर गावस्कर ने उठाए सवाल , अश्विन ने किया गंभीर का बचाव",
+   "u": "https://www.khabarfast.com/ind-vs-nz-gavaskar-raised-questions-on-sirajs-ignoring-ashwin-defended-gambhir",
+   "img": "https://www.khabarfast.com/Upload/News/New-Project---2026-11-29T115558-151-9686.jpg",
+   "d": "khabarfast.com",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "मनीष गोयल ने स्काउट और लव के रिश्ते पर उठाये सवाल | Manish Goyal raises questions on the relationship between Scout and Love",
+   "u": "https://www.deshbandhu.co.in/entertanment/manish-goyal-raises-questions-on-the-relationship-between-scout-and-love-333703",
+   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259039-202611294028374.jpg",
+   "d": "deshbandhu.co.in",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "परिणीति चोपड़ा को अब फैशन और स्टाइलिंग में आने लगा मजा | Parineeti Chopra is now enjoying fashion and styling .",
+   "u": "https://www.deshbandhu.co.in/entertanment/parineeti-chopra-is-now-enjoying-fashion-and-styling-333683",
+   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259076-202611294028377.jpg",
+   "d": "deshbandhu.co.in",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "आखिरी वक्त में पलटेगा खेल ? स्टालिन को मनाने पहुंचे सोनिया - ममता समेत INDIA ब्लॉक के नेता | delimitation - bill - india - alliance - congress - stalin - meeting - sonia - rahul - gandhi",
+   "u": "https://www.deshbandhu.co.in/politics/delimitation-bill-india-alliance-congress-stalin-meeting-sonia-rahul-gandhi-333735",
+   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259157-rahul-gandhi-sonia-gandhi-mallikarjun-kharge.jpg",
+   "d": "deshbandhu.co.in",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "फिल्म  पॉकेट नॉवेल  में वामिका गब्बी का डांस , 1 दिसंबर को रिलीज होगा गाना | Vamika Gabbi dances in the film  Pocket Novel , the song will be released on December 1",
+   "u": "https://www.deshbandhu.co.in/entertanment/vamika-gabbi-dances-in-the-film-pocket-novel-the-song-will-be-released-on-december-1-333727",
+   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259139-202611294028539.jpg",
+   "d": "deshbandhu.co.in",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "पश्चिम बंगाल के मदरसों में बदलेगा साप्ताहिक अवकाश , अब शुक्रवार की जगह रविवार को रहेगी छुट्टी | west - bengal - madrasa - weekly - holiday - sunday - instead - of - friday",
+   "u": "https://www.deshbandhu.co.in/featured-news/west-bengal-madrasa-weekly-holiday-sunday-instead-of-friday-333697",
+   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259094-bengal-madarsa.jpg",
+   "d": "deshbandhu.co.in",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "टीम इंडिया को बड़ा झटका ! 5 विकेट लेने वाला ये खिलाड़ी दूसरे टेस्ट से बाहर , BCCI ने किया रिप्लेसमेंट का ऐलान",
+   "u": "https://www.khabarfast.com/team-india-ko-bada-jhatka-5-wicket-lene-wala-ye-khiladi-dusre-test-se-bahar-bcci-ne-kiya-replacement-ka-ailan",
+   "img": "https://www.khabarfast.com/Upload/News/%E0%A4%9F%E0%A5%80%E0%A4%AE-%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE-%E0%A4%95%E0%A5%8B-%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A4%BE-%E0%A4%9D%E0%A4%9F%E0%A4%95%E0%A4%BE-5-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%87%E0%A4%9F-%E0%A4%B2%E0%A5%87%E0%A4%A8%E0%A5%87-%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%AF%E0%A5%87-%E0%A4%96%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A5%9C%E0%A5%80-%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A5%87-%E0%A4%9F%E0%A5%87-5004.jpg",
+   "d": "khabarfast.com",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+   "u": "https://www.newindianexpress.com/world/2026/Nov/29/pakistan-says-it-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+   "img": "https://cf-images.assettype.com/newindianexpress%2F2026-11-29%2Fre0mau19%2FAP26331296295336.jpg?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "d": "newindianexpress.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "DRI Busts Wildlife Trafficking Networks in Maharashtra , Seizes Cobra Venom and Big Cat Skins",
-   "u": "https://dailypioneer.com/india/dri-seizes-king-cobra-venom-big-cat-skins-maharashtra",
-   "img": "https://media.assettype.com/dailypioneer%2F2026-11-29%2Fw3wtypm2%2FScreenshot-2026-11-29-at-11.00.23-AM.png?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "d": "dailypioneer.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Srinagar Sees Marginal Improvement In Night Temperature , Snowfall Likely In J & K Next Week",
-   "u": "https://www.dailyexcelsior.com/srinagar-sees-marginal-improvement-in-night-temperature-snowfall-likely-in-jk-next-week/",
-   "img": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTNiZmQ0OGIwLWViYmMtMTFmMS05NjUxLWMxZDRhMDA2Y2M0Yi5qcGc=",
-   "d": "dailyexcelsior.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "India Russian oil imports slide as Middle East  supplies recover , refiners diversify crude sourcing",
-   "u": "https://www.dailyexcelsior.com/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/",
-   "img": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWJkMTlkZmYwLWViYmEtMTFmMS05NjUxLWMxZDRhMDA2Y2M0Yi5qcGc=",
-   "d": "dailyexcelsior.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Air quality  very poor  in city - Daily Excelsior",
-   "u": "https://www.dailyexcelsior.com/air-quality-very-poor-in-city/",
-   "img": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTNlZDk3ZmUwLWViYjctMTFmMS05NjUxLWMxZDRhMDA2Y2M0Yi5qcGc=",
-   "d": "dailyexcelsior.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Congress Leaders To Meet Stalin And Pawar To Persuade Them To Withdraw Support For Delimitation Bill",
-   "u": "https://www.oneindia.com/india/congress-leaders-to-meet-stalin-and-pawar-to-persuade-them-to-withdraw-support-for-delimitation-bill-8273403.html",
-   "img": "https://imagesvs.oneindia.com/img/2026/11/stalinandcongress-59401795928993.jpg",
-   "d": "oneindia.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Caught On Cam : Myanmar Fireworks Balloon Explodes Seconds After Take - Off , Fire Rains On Mass People",
-   "u": "https://www.oneindia.com/international/caught-on-cam-myanmar-fireworks-balloon-explodes-seconds-after-take-off-fire-rains-on-mass-people-8273425.html",
-   "img": "https://imagesvs.oneindia.com/img/2026/11/firerain-52311795931542.jpg",
-   "d": "oneindia.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Delimitation Bill 2026 : Will a bigger Lok Sabha ensure fair representation ?",
-   "u": "https://dailypioneer.com/opinion/delimitation-bill-2026-lok-sabha-expansion-electoral-representation",
-   "img": "https://media.assettype.com/dailypioneer%2F2026-11-29%2Fyfdfc7hi%2FScreenshot-2026-11-29-at-10.45.21-AM.png?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "d": "dailypioneer.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Prepare For Shift From Manpower To Machine Power : Rajnath Singh To NDA Cadets",
-   "u": "https://www.dailyexcelsior.com/prepare-for-shift-from-manpower-to-machine-power-rajnath-singh-to-nda-cadets/",
-   "img": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTI0NTc0ZTQwLWViYjctMTFmMS05NjUxLWMxZDRhMDA2Y2M0Yi5qcGc=",
-   "d": "dailyexcelsior.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Anarchy : The Greatest Enemy of Humanity - Daily Excelsior",
-   "u": "https://www.dailyexcelsior.com/anarchy-the-greatest-enemy-of-humanity/",
-   "img": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTMyNmViNGMwLWViYjUtMTFmMS05NjUxLWMxZDRhMDA2Y2M0Yi5qcGc=",
-   "d": "dailyexcelsior.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Kharge , Sonia , Rahul To Meet Stalin , Pawar Ahead Of Parliament Special Sitting",
-   "u": "https://www.dailyexcelsior.com/kharge-sonia-rahul-to-meet-stalin-pawar-ahead-of-parliaments-special-sitting/",
-   "img": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTY0MjAwYTgwLWViYjctMTFmMS05NjUxLWMxZDRhMDA2Y2M0Yi5qcGc=",
-   "d": "dailyexcelsior.com",
-   "time": "20261129T063000Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "22 - year - old Surya Midha tops list of 10 youngest self - made AI billionaires ; Mercor , Cursor founders dominate : Report",
-   "u": "https://www.livemint.com/companies/people/22yearold-surya-midha-tops-list-of-10-youngest-self-made-ai-billionaires-mercor-cursor-founders-dominate-report-11795919643926.html",
-   "img": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/Untitled_Design_1795921323236_2Rz0_1795921345184_69dS_6f1265a4-ff55-46e3-9746-080e6f930115_KmcW.jpg",
-   "d": "livemint.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
-   "u": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
-   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/01/thumb/fitandfill/1200X628/1788232351-2292.jpg",
-   "d": "business-standard.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Cyber fraud : Noida PG owner held for housing 126 foreigners",
-   "u": "https://timesofindia.indiatimes.com/city/noida/cyber-fraud-noida-pg-owner-held-for-housing-126-foreigners/articleshow/136254315.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136254314,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "d": "timesofindia.indiatimes.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Upcoming IPOs : Sterlite , Svatantra among 8 firms cleared by SEBI ; 2 withdraw , fundraise plans top ₹4 , 870 crore",
-   "u": "https://www.livemint.com/market/ipo/upcoming-ipos-sterlite-svatantra-among-8-firms-cleared-by-sebi-2-withdraw-fundraise-plans-top-rs-4-870-crore-11795925300986.html",
-   "img": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/Upcoming_IPOs_Sebi_Clears_Eight_1795927601372_wSOZ_1795927606368_77te_3474e87f-0fe3-4824-b029-0a489b36d2e7_40Dd.png",
-   "d": "livemint.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "3 - ingredient Christmas pancakes : How to make soft , fluffy and festive breakfast treats at home using simple everyday ingredients",
-   "u": "https://timesofindia.indiatimes.com/life-style/food-news/3-ingredient-christmas-pancakes-how-to-make-soft-fluffy-and-festive-breakfast-treats-at-home-using-simple-everyday-ingredients/articleshow/136258505.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136258570,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "d": "timesofindia.indiatimes.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Strong earthquake , aftershocks rattle Los Angeles coast",
-   "u": "https://www.rediff.com/news/report/strong-earthquake-aftershocks-rattle-los-angeles-coast/20261129.htm",
-   "img": "https://im.rediff.com/1200-630/news/2026/nov/29california-earthquake.jpg",
-   "d": "rediff.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "India forex reserves hit 16 - week low : Gold crash accounts for 92 % of weekly decline | What next",
-   "u": "https://www.livemint.com/economy/indias-forex-reserves-hit-16-week-low-gold-crash-accounts-for-92-of-weekly-decline-what-next-11795927659863.html",
-   "img": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/gold_1795928877061_DpNK_1795928885895_BoNd_e329ff1e-2169-4725-bd6f-1396b12ab943_Ohwc.png",
-   "d": "livemint.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Four dead in house fire in Delhi Vishwas Nagar",
-   "u": "https://www.orissapost.com/four-dead-in-house-fire-in-delhis-vishwas-nagar/",
-   "img": "https://www.orissapost.com/wp-content/uploads/2026/11/202611294028363.png",
-   "d": "orissapost.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Keep EMIs within 30 - 40 % of your salary to avoid financial stress : CRIF India Sachin Seth",
-   "u": "https://www.livemint.com/money/personal-finance/personal-loan-emi-how-much-of-salary-should-go-towards-loan-repayments-11795881040852.html",
-   "img": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/emi_1795927274496_uasv_1795927274708_RtbC_20c2a7c7-8522-4c05-b59b-d195fc009801_HmsV.jpg",
-   "d": "livemint.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "The best use of AI in a court is the boring one : Former CJI DY Chandrachud says decision must belong to judges",
-   "u": "https://www.livemint.com/ai/artificial-intelligence/the-best-use-of-ai-in-a-court-is-the-boring-one-former-cji-dy-chandrachud-says-decision-must-belong-to-judges-11795922647223.html",
-   "img": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/PTI07-29-2024-000274A-0_1722947848784_1795922832568_kdSD_246e7c08-39ac-4cfa-a57c-63493480c009_93lH.jpg",
-   "d": "livemint.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Slow winds , fog push AQI close to very poor in Noida",
-   "u": "https://timesofindia.indiatimes.com/city/noida/slow-winds-fog-push-aqi-close-to-very-poor-in-noida/articleshow/136254732.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136254731,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "d": "timesofindia.indiatimes.com",
-   "time": "20261129T054500Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "How A Fictitious Govt Body Was Used In Rs 2 . 6 Crore Tax Refund Fraud | Rediff - TV",
-   "u": "https://tv.rediff.com/news/how-a-fictitious-govt-body-was-used-in-rs-26-crore-tax-refund-fraud/415731",
-   "img": "https://im.rediff.com/news/2026/oct/fraud-cyber-seized-handsets-04.png",
+   "t": "Gandhis , Kharge , INDIA bloc leaders to meet Stalin , Sharad Pawar | Rediff - TV",
+   "u": "https://tv.rediff.com/news/gandhis-kharge-india-bloc-leaders-to-meet-stalin-sharad-pawar/415739",
+   "img": "https://im.rediff.com/news/2026/nov/29kharge-rahul-gandhi.jpg",
    "d": "tv.rediff.com",
-   "time": "20261129T054500Z",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "FPIs make record ₹1 . 54 trillion investment in Indian equities in Nov",
-   "u": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
-   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/18/thumb/facecrop/1200X628/1795020354-1142.jpg",
-   "d": "business-standard.com",
-   "time": "20261129T054500Z",
+   "t": "Bigg Boss Malayalam 8 Promo : Home Minister Ramesh Chennithala urges contestants to become Thoofan Warriors ; recalls Wikky and Rakesh sealing the smoking room",
+   "u": "https://timesofindia.indiatimes.com/tv/news/malayalam/bigg-boss-malayalam-8-promo-home-minister-ramesh-chennithala-urges-contestants-to-become-thoofan-warriors-recalls-wikky-and-rakesh-sealing-the-smoking-room/articleshow/136263875.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136263913,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "editors Pick newsletter Lok Sabha expansion a  murder  of democracy , says Rahul Gandhi",
-   "u": "https://www.thehindu.com/newsletter/editorss-pick-newsletter-lok-sabha-expansion-a-murder-of-democracy-says-rahul-gandhi/article71755590.ece",
-   "img": "https://th-i.thgim.com/public/incoming/u9mi93/article71756921.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-29%20095742.png",
-   "d": "thehindu.com",
-   "time": "20261129T054500Z",
+   "t": "Congress directs all Lok Sabha MPs to close ranks as Centre prepares to push delimitation Bills",
+   "u": "https://www.newindianexpress.com/india/2026/Nov/29/congress-directs-all-lok-sabha-mps-to-close-ranks-as-centre-prepares-to-push-delimitation-bills",
+   "img": "https://cf-images.assettype.com/newindianexpress%2F2026-11-12%2F1bn7y0pn%2FReport-on.jpg?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "d": "newindianexpress.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Amazon Alexa+ review : Finally , a good reason to speak with your smart speaker again",
-   "u": "https://www.livemint.com/mint-lounge/business-of-life/amazon-alexa-plus-smart-speaker-review-ai-11795858667941.html",
-   "img": "https://www.livemint.com/lm-img/img/2026/11/28/600x338/alexa_plus_amazon_1795858843540_9pYO_1795858855523_4HtL_9a1e77b2-81c9-48ad-86d3-390a128901a5_1fYa.jpg",
-   "d": "livemint.com",
-   "time": "20261129T054500Z",
+   "t": "Neighbour Detained After Fatal Party Brawl In Odisha | Rediff - TV",
+   "u": "https://tv.rediff.com/news/neighbour-detained-after-fatal-party-brawl-in-odisha/415764",
+   "img": "https://im.rediff.com/news/2026/sep/homicide-cordon-tape-murder-garage-01.png",
+   "d": "tv.rediff.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Been in therapy for most of adult life :  Avengers : Doomsday  star Pedro Pascal breaks down recalling mother death by suicide",
-   "u": "https://www.livemint.com/entertainment/been-in-therapy-for-most-of-adult-life-avengers-doomsday-star-pedro-pascal-breaks-down-recalling-mother-s-death-by-suicide-11795926867024.html",
-   "img": "https://www.livemint.com/lm-img/img/2025/03/17/600x338/entertainmentlm4_1742216199465_1742216238799.webp",
-   "d": "livemint.com",
-   "time": "20261129T054500Z",
+   "t": "Odisha Man Beaten To Death By Neighbour Over Party Argument",
+   "u": "https://www.rediff.com/news/report/man-beaten-to-death-by-neighbour-in-odishas-ganjam-district/20261129.htm",
+   "img": "https://im.rediff.com/1200-630/news/2026/sep/homicide-cordon-tape-murder-garage-01.png",
+   "d": "rediff.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Political line newsletter Modi at FICCI , Trump for Jensen : Tales of politics - business nexus",
-   "u": "https://www.thehindu.com/newsletter/newsletter-analysis/political-line-newsletter-modi-at-ficci-trump-for-jensen-tales-of-politics-business-nexus/article71756902.ece",
-   "img": "https://th-i.thgim.com/public/incoming/dsjygc/article71756908.ece/alternates/LANDSCAPE_1200/image%2066.jpg",
-   "d": "thehindu.com",
-   "time": "20261129T054500Z",
+   "t": "Foods that can naturally helps improve sleep",
+   "u": "https://timesofindia.indiatimes.com/etimes/wellness/foods-that-can-naturally-helps-improve-sleep/articleshow/136263867.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136263886,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Sonia Gandhi name figured in electoral rolls before acquiring citizenship : Delhi Police to court",
-   "u": "https://www.orissapost.com/sonia-gandhis-name-figured-in-electoral-rolls-before-acquiring-citizenship-delhi-police-to-court/",
-   "img": "https://www.orissapost.com/wp-content/uploads/2026/11/Sonia-Gandhi-e1795254061752.png",
+   "t": "Delhi Police Arrest Alleged Gang Member In Rs 2 Crore Extortion Case | Rediff - TV",
+   "u": "https://tv.rediff.com/news/delhi-police-arrest-alleged-gang-member-in-rs-2-crore-extortion-case/415749",
+   "img": "https://im.rediff.com/news/2026/oct/police-action-pistols-evidence-04.png",
+   "d": "tv.rediff.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Support party stand : Congress , AAP issue whip to MPs to attend Parliament special session on delimitation",
+   "u": "https://timesofindia.indiatimes.com/india/support-partys-stand-congress-aap-issue-whip-to-mps-to-attend-parliament-special-session-on-delimitation/articleshow/136263941.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136264230,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "US Uber driver dies after Indian - origin passenger allegedly attacked him over  Mohamed  name",
+   "u": "https://www.moneycontrol.com/world/us-uber-driver-dies-after-indian-origin-passenger-allegedly-attacked-him-over-mohamed-name-article-14091204.html",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/09/20260902025253_arrested.png",
+   "d": "moneycontrol.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Delhi Police Arrests Five In Rohit Godara - Lipin Nehra Gang Extortion Case , Recovers Firearms",
+   "u": "https://www.rediff.com/news/report/delhi-police-arrest-five-from-rohit-godara-lipin-nehra-gang/20261129.htm",
+   "img": "https://im.rediff.com/1200-630/news/2026/oct/police-action-pistols-evidence-02.png",
+   "d": "rediff.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Ayush Ug Counselling 2026 : AYUSH UG Counselling 2026 : AACCC releases provisional seat allotment result for Stray Vacancy Round 2 at aaccc . gov . in , download PDF",
+   "u": "https://timesofindia.indiatimes.com/education/news/ayush-ug-counselling-2026-aaccc-releases-provisional-seat-allotment-result-for-stray-vacancy-round-2-at-aaccc-gov-in-download-pdf/articleshow/136263802.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136263985,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Spiritual Quote of the Day , November 29 : Ravi Pushya Yoga Carries a Message About Nourishing the Soul Before the Wallet",
+   "u": "https://timesofindia.indiatimes.com/astrology/horoscope/spiritual-quote-of-the-day-november-29-ravi-pushya-yoga-carries-a-message-about-nourishing-the-soul-before-the-wallet/articleshow/136130065.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136130121,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "3 children of nursery and UKG locked in school over unpaid fees in UP",
+   "u": "https://timesofindia.indiatimes.com/city/agra/unpaid-fees-3-ukg-nursery-children-locked-in-up-school/articleshow/136264143.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136264219,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "6 Birds that make for an excellent pet",
+   "u": "https://timesofindia.indiatimes.com/etimes/animals/6-birds-that-make-for-an-excellent-pet/articleshow/136264000.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136264031,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "SP issues whip to 37 Lok Sabha MPs to vote against Delimitation Bills",
+   "u": "https://www.newindianexpress.com/india/2026/Nov/29/sp-issues-three-line-whip-to-37-lok-sabha-mps-to-vote-against-delimitation-bills",
+   "img": "https://cf-images.assettype.com/newindianexpress%2F2026-11-29%2Fsm2jksa0%2FAkhilesh-Yadav.jpg?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "d": "newindianexpress.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Udhayanidhi keeps DMK delimitation stand open ahead of Congress meet",
+   "u": "https://www.rediff.com/news/report/udhayanidhi-keeps-dmks-delimitation-stand-open-ahead-of-congress-meet/20261129.htm",
+   "img": "https://im.rediff.com/1200-630/news/2026/nov/29udhayanidhi.jpg",
+   "d": "rediff.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "History will judge us as Kattabommans , not Ettappan : MK Stalin to Rahul Gandhi",
+   "u": "https://www.orissapost.com/history-will-judge-us-as-kattabommans-not-ettappans-mk-stalin-to-rahul-gandhi/",
+   "img": "https://www.orissapost.com/wp-content/uploads/2026/05/MK-Stalin-DMK.jpg",
    "d": "orissapost.com",
-   "time": "20261129T054500Z",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Raheesh Ahmad vs State Of Uttarakhand And Others on 28 November , 2026",
-   "u": "https://indiankanoon.org/doc/114147816/",
-   "img": "",
-   "d": "indiankanoon.org",
-   "time": "20261129T063000Z",
+   "t": "Bhondsi Jail Warden Suicide : Investigation Underway - Rediff . com India News",
+   "u": "https://www.rediff.com/news/report/bhondsi-jail-warden-found-hanging-in-gurugram-quarters/20261129.htm",
+   "img": "https://im.rediff.com/1200-630/news/2026/oct/suicide-generic-ambulance-arrival-02.png",
+   "d": "rediff.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Ukraine restricts media coverage of Russian attack damage , repair timelines at energy sites ahead of winter",
-   "u": "https://aninews.in/news/world/europe/ukraine-restricts-media-coverage-of-russian-attack-damage-repair-timelines-at-energy-sites-ahead-of-winter20261129093545/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261129T054500Z",
+   "t": "TMC asks Speaker to bar 20 MPs claiming merger with NCPI from voting in special session",
+   "u": "https://www.newindianexpress.com/states/west-bengal/2026/Nov/29/tmc-asks-speaker-to-bar-20-mps-claiming-merger-with-ncpi-from-voting-in-special-session",
+   "img": "https://cf-images.assettype.com/newindianexpress%2F2026-11-09%2Fr7r6apaq%2FANI_20261109114926.jpg?rect=0%2C0%2C1600%2C840&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "d": "newindianexpress.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Left expected to win in Spain restive Catalonia and Basque Country , even as right makes gains federally",
-   "u": "https://aninews.in/news/world/europe/left-expected-to-win-in-spain8217s-restive-catalonia-and-basque-country-even-as-right-makes-gains-federally20261129084909/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261129T054500Z",
+   "t": "Punjab Politics : AAP MLA Charanjit Singh Joins Shiromani Akali Dal",
+   "u": "https://www.rediff.com/news/report/chamkaur-sahib-mla-charanjit-singh-switches-to-sad/20261129.htm",
+   "img": "https://im.rediff.com/1200-630/news/2022/mar/13dr-charanjit-singh-3.jpg",
+   "d": "rediff.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Congress counter - move on delimitation : Kharge to meet Stalin , Sharad Pawar after DMK , NCP - SP signal support to Centre",
-   "u": "https://aninews.in/news/national/politics/congress-counter-move-on-delimitation-kharge-to-meet-stalin-sharad-pawar-after-dmk-ncp-sp-signal-support-to-centre16020261129101117/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261129T054500Z",
+   "t": "Kerala Court Acquits BJP Workers In CPI ( M ) Leader House Attack Case | Rediff - TV",
+   "u": "https://tv.rediff.com/news/kerala-court-acquits-bjp-workers-in-cpim-leaders-house-attack-case/415751",
+   "img": "https://im.rediff.com/news/2026/sep/court-justice-01.png",
+   "d": "tv.rediff.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Andhra Pradesh : Four killed , one critically injured as lorry rams into car in Prakasam",
-   "u": "https://aninews.in/news/national/general-news/andhra-pradesh-four-killed-one-critically-injured-as-lorry-rams-into-car-in-prakasam20261129084448/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261129T054500Z",
+   "t": "Pancreatic Cancer Symptoms : That  acidity  that never goes away ? Pancreatic cancer in India often hides behind everyday symptoms , and why the right tests can change everything",
+   "u": "https://timesofindia.indiatimes.com/health/that-acidity-that-never-goes-away-pancreatic-cancer-in-india-often-hides-behind-everyday-symptoms-and-why-the-right-tests-can-change-everything/articleshow/136262944.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136262992,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "YSRCP alleges leader Satish Reddy arrested as second phase of local body polls begins in Andhra Pradesh",
-   "u": "https://aninews.in/news/national/general-news/ysrcp-alleges-leader-satish-reddy-arrested-as-second-phase-of-local-body-polls-begins-in-andhra-pradesh20261129083639/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261129T054500Z",
+   "t": "Congress top brass lands in Chennai to persuade Stalin to dump DMK support for delimitation Bills",
+   "u": "https://www.newindianexpress.com/india/2026/Nov/29/congresss-top-brass-lands-in-chennai-to-persuade-stalin-to-dump-dmks-support-for-delimitation-bills",
+   "img": "https://cf-images.assettype.com/newindianexpress%2F2026-11-29%2F4tijejq1%2FHYR937zaYAEHW8q.jfif?rect=0%2C278%2C1280%2C672&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "d": "newindianexpress.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "4 . 2 - magnitude aftershock strikes off California coast near Hermosa Beach",
-   "u": "https://www.hindustantimes.com/world-news/us-news/42magnitude-aftershock-strikes-off-california-coast-near-hermosa-beach-101795928020288.html",
-   "img": "",
-   "d": "hindustantimes.com",
-   "time": "20261129T054500Z",
+   "t": "5 Japanese ways to calm an anxious mind",
+   "u": "https://timesofindia.indiatimes.com/etimes/wellness/5-japanese-ways-to-calm-an-anxious-mind/articleshow/136264094.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136264169,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "WhatsApp announces in - app eSIM service to help travellers stay connected abroad",
-   "u": "https://aninews.in/news/tech/others/whatsapp-announces-in-app-esim-service-to-help-travellers-stay-connected-abroad20261127171541/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261129T054500Z",
+   "t": "Mumbai boy defies disability , pens the account of his life",
+   "u": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-boy-defies-disability-pens-the-account-of-his-life/articleshow/136254514.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136264228,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Taiwan ruling DPP wins 6 local seats ; analyst flags KMT chair pro - China stance : Report",
-   "u": "https://aninews.in/news/world/asia/taiwans-ruling-dpp-wins-6-local-seats-analyst-flags-kmt-chairs-pro-china-stance-report20261129064858/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261129T054500Z",
+   "t": "Gurugram Jail Warden Found Dead In Quarters | Rediff - TV",
+   "u": "https://tv.rediff.com/news/gurugram-jail-warden-found-dead-in-quarters/415759",
+   "img": "https://im.rediff.com/news/2026/oct/suicide-generic-ambulance-arrival-02.png",
+   "d": "tv.rediff.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "India records highest growth , lowest inequality among major economies post - Covid : EY report",
-   "u": "https://aninews.in/news/business/india-records-highest-growth-lowest-inequality-among-major-economies-post-covid-ey-report20261129080203/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261129T054500Z",
+   "t": "Fitness fee ? Protein powder , coffee on cop  bribe menu  | Kanpur News",
+   "u": "https://timesofindia.indiatimes.com/city/kanpur/fitness-fee-protein-powder-coffee-on-cops-bribe-menu/articleshow/136253633.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136259757,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Iran navy says oil tanker caught fire after hitting naval mine in restricted zone east of Strait of Hormuz",
-   "u": "https://aninews.in/news/world/middle-east/irans-navy-says-oil-tanker-caught-fire-after-hitting-naval-mine-in-restricted-zone-east-of-strait-of-hormuz20261129103023/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261129T054500Z",
+   "t": "Kate Middleton and Pippa were once inseparable ; now their rumoured rift is raising eyebrows",
+   "u": "https://timesofindia.indiatimes.com/relationships/kate-middleton-and-pippa-were-once-inseparable-now-their-rumoured-rift-is-raising-eyebrows/photostory/136264209.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136264305,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
    "cat": "bharat-en"
+  },
+  {
+   "t": "How a united kingdom - EU deal could leave cats and dogs without vital pain medication",
+   "u": "https://timesofindia.indiatimes.com/world/uk/how-a-uk-eu-deal-could-leave-cats-and-dogs-without-vital-pain-medication/articleshow/136263892.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136264084,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T104500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Former French PM warns of far - right threat to French democracy",
+   "u": "http://www.calcuttanews.net/news/279467706/former-french-pm-warns-of-far-right-threat-to-french-democracy",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/563da1a/28cbb624-b05c-4b54-aa0c-4e13912ad22e/1/6-Dominique-de-Villepin-600x315.jpg",
+   "d": "calcuttanews.net",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Kharge , Sonia , Rahul arrive in Chennai to meet Stalin , seek DMK support to defeat Delimitation Bill",
+   "u": "https://www.orissapost.com/kharge-sonia-rahul-arrive-in-chennai-to-meet-stalin-seek-dmks-support-to-defeat-delimitation-bill/",
+   "img": "https://www.orissapost.com/wp-content/uploads/2022/10/download-14.jpg",
+   "d": "orissapost.com",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "I wasnt prepared initially ; MI needed direction : Rohit on returning to captaincy for IPL 2027",
+   "u": "https://www.orissapost.com/i-wasnt-prepared-initially-mi-needed-direction-rohit-on-returning-to-captaincy-for-ipl-2027/",
+   "img": "https://www.orissapost.com/wp-content/uploads/2026/11/67ef23e0b7524bb03e158adbd392f7b5-e1795849276943.png",
+   "d": "orissapost.com",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Parliament special session : AAP , Congress direct MPs to attend House proceedings , support party stand",
+   "u": "http://www.calcuttanews.net/news/279472632/parliament-special-session-aap-congress-direct-mps-to-attend-house-proceedings-support-party-stand",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/ecc9b27/37820a70-68f2-4019-ab80-e110f23830aa/0/ANI-20261129082126-600x315.jpg",
+   "d": "calcuttanews.net",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Chandrababu Naidu directs Andhra NDA MPs to attend special Parliament session",
+   "u": "https://www.orissapost.com/chandrababu-naidu-directs-andhra-nda-mps-to-attend-special-parliament-session/",
+   "img": "https://www.orissapost.com/wp-content/uploads/2019/04/Chandrababu.jpg",
+   "d": "orissapost.com",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Tata Sons board set to meet on Monday after Bombay HC refuses deferment amid leadership dispute",
+   "u": "http://www.calcuttanews.net/news/279472552/tata-sons-board-set-to-meet-on-monday-after-bombay-hc-refuses-deferment-amid-leadership-dispute",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/b308540/bed78bc6-843a-4c23-9919-6d46520d8e8d/0/ANI-20261129081849-600x315.jpg",
+   "d": "calcuttanews.net",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "New Zealand pacer Jamieson says there is still enough in Hagley Oval pitch",
+   "u": "http://www.calcuttanews.net/news/279472638/new-zealand-pacer-jamieson-says-there-is-still-enough-in-hagley-oval-pitch",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/18bfee0/52589e73-26a4-40bd-9bf0-04eab77447a9/0/ANI-20261129092227-600x315.jpg",
+   "d": "calcuttanews.net",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Bhupen Hazarika centenary celebrations to conclude at 6 PM today , PM Modi to attend : Assam CM",
+   "u": "http://www.calcuttanews.net/news/279472560/bhupen-hazarika-centenary-celebrations-to-conclude-at-6-pm-today-pm-modi-to-attend-assam-cm",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/d6cb176/bea8d39e-4407-4fb0-aca0-5725e653d6ea/0/ANI-20261129083641-600x315.jpg",
+   "d": "calcuttanews.net",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Gujarat CM Bhupendra Patel backs edible oil trader  War for Purity  campaign , calls for collective efforts to prevent adulteration",
+   "u": "http://www.calcuttanews.net/news/279472564/gujarat-cm-bhupendra-patel-backs-edible-oil-traders-war-for-purity-campaign-calls-for-collective-efforts-to-prevent-adulteration",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/bfac456/92ee04e1-ad4d-49d2-9804-f4a7652fe63a/0/ANI-20261129084802-600x315.jpg",
+   "d": "calcuttanews.net",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "5 best places to visit with family this Christmas holiday : Scenic destinations and festive getaways for a memorable year - end vacation with your loved ones",
+   "u": "https://timesofindia.indiatimes.com/life-style/travel/5-best-places-to-visit-with-family-this-christmas-holiday-scenic-destinations-and-festive-getaways-for-a-memorable-year-end-vacation-with-your-loved-ones/photostory/136262580.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136262895,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261129T103000Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "शादी का झांसा देकर युवती से बनाए शारीरिक संबंध : देहरादून में शिकायत पर दर्ज हुआ मुकदमा , पुलिस की गिरफ्त में आरोपी ; गाली - गलौज और धमकी का आरोप भी - Dehradun Crime News",
+   "u": "https://www.bhaskar.com/local/uttarakhand/news/dehradun-police-arrest-man-rape-case-shadi-jhansa-139833793.html",
+   "img": "",
+   "d": "bhaskar.com",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "मेघवाल बोले - डोटासरा ने बेटी का फर्जी - वीडियो गहलोत तक पहुंचाया : अब पार्टी से निकालकर सीधा अटैक किया , पार्टी के पर्यवेक्षक का भी खुलासा करूंगा - Bikaner Congress Politics",
+   "u": "https://www.bhaskar.com/local/rajasthan/bikaner/news/bikaner-congress-politics-sarita-chauhan-govindram-meghwal-controversy-139833519.html",
+   "img": "",
+   "d": "bhaskar.com",
+   "time": "20261129T103000Z",
+   "cat": "bharat-hi"
   }
  ]
 }
