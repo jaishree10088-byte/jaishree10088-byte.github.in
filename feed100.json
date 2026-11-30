@@ -1,638 +1,326 @@
 {
- "updated_at": "2026-11-29T21:08:55+05:30",
- "count": 79,
+ "updated_at": "2026-11-30T13:08:40+05:30",
+ "count": 40,
  "items": [
   {
-   "t": "सपा का प्रणपत्र : पुरानी बोतल में नई शराब",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/sps-manifesto-is-new-wine-in-an-old-bottle/article-174312",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-11/whatsapp-image-2026-11-29-at-19.46.53.jpeg",
-   "d": "tarunmitra.in",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "चतुर्थ श्रेणी के साढ़े चार लाख पद रिक्त",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/four-and-a-half-lakh-posts-of-fourth-class-vacant/article-174316",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-11/whatsapp-image-2026-11-29-at-15.14.46.jpeg",
-   "d": "tarunmitra.in",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "Top Performing Mutual Funds : बीते हफ्ते सबसे ज्यादा रिटर्न देने वाले 5 फंड्स में स्मॉलकैप का जलवा , 1 . 28 % तक मिला रिटर्न",
-   "u": "https://hindi.business-standard.com/mutual-fund/news-in-hindi/top-5-weekly-performing-small-cap-mutual-funds-returns-november-2026-id-17950531850/",
-   "img": "https://hindibusinessstandard.imagibyte.sortdcdn.net/wp-content/uploads/2026/10/Mutual-Fund-22-1200x630.jpg",
-   "d": "hindi.business-standard.com",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "हाईटेक होंगी पेयजल योजनाओं की निगरानी",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/monitoring-of-drinking-water-schemes-will-be-hi-tech/article-174315",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-11/whatsapp-image-2026-10-07-at-19.55.15.jpeg",
-   "d": "tarunmitra.in",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "ITC होटल्स से पूरी तरह बाहर होगी ब्रिटिश अमेरिकन टोबैको , ₹2 , 288 करोड़ में बेचेगी बची 6 . 3 % हिस्सेदारी",
-   "u": "https://hindi.business-standard.com/companies/news-companies/itc-hotels-stake-sale-bat-plans-full-exit-id-17950531855/",
-   "img": "https://hindibusinessstandard.imagibyte.sortdcdn.net/wp-content/uploads/2026/09/ITC-Hotel.jpg",
-   "d": "hindi.business-standard.com",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "कोटक , यूटीआई और ICICI प्रूडेंशियल MF की 5 स्कीम्स में डिविडेंड का ऐलान , जानें रिकॉर्ड डेट",
-   "u": "https://hindi.business-standard.com/mutual-fund/news-in-hindi/mutual-fund-idcw-kotak-uti-icici-prudential-5-schemes-record-date-december-2026-id-17950531817/",
-   "img": "https://hindibusinessstandard.imagibyte.sortdcdn.net/wp-content/uploads/2026/08/India-Disinvestment.png",
-   "d": "hindi.business-standard.com",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "Stock Market This Week : इस हफ्ते किस ओर चलेगा शेयर बाजार ? विदेशी निवेशकों की चाल , कच्चे तेल और RBI की नीति पर रहेगी नजर",
-   "u": "https://hindi.business-standard.com/markets/stock-market/stock-market-this-week-rbi-decision-crude-and-foreign-flows-id-17950531802/",
-   "img": "https://hindibusinessstandard.imagibyte.sortdcdn.net/wp-content/uploads/2026/10/BSE-Stock-Market-1200x630.jpg",
-   "d": "hindi.business-standard.com",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "नारीवाद को नए सिरे से समझने पर जोर",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/emphasis-on-understanding-feminism-afresh/article-174314",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-11/whatsapp-image-2026-11-29-at-4.56.09-pm.jpeg",
-   "d": "tarunmitra.in",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "बालागंज क्षेत्र के बूथों पर उमड़े पात्र मतदाता",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/eligible-voters-gathered-at-the-booths-of-balaganj-area/article-174313",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-11/whatsapp-image-2026-11-29-at-7.26.55-pm.jpeg",
-   "d": "tarunmitra.in",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "RBI Repo Rate : 4 दिसंबर को RBI का फैसला , रीपो रेट 6 % तक जाने की उम्मीद ; पर SBI ने क्यों बदला अपना पुराना अनुमान ?",
-   "u": "https://hindi.business-standard.com/economy/finance/rbi-repo-rate-could-reach-six-percent-sbi-says-id-17950531842/",
-   "img": "https://hindibusinessstandard.imagibyte.sortdcdn.net/wp-content/uploads/2026/09/Reserve-Bank-of-India-RBI.jpg",
-   "d": "hindi.business-standard.com",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "Air Pollution Health Effects : खराब हवा के दिनों में त्वचा की शिकायत वाले मरीज 20 % तक बढ़े , लंबे समय के असर पर क्या कहते हैं शोध ?",
-   "u": "https://hindi.business-standard.com/india-news/air-pollution-linked-to-skin-complaints-and-cognitive-decline-id-17950531833/",
-   "img": "https://hindibusinessstandard.imagibyte.sortdcdn.net/wp-content/uploads/2026/11/Delhi-Pollution-4-1200x630.jpg",
-   "d": "hindi.business-standard.com",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "Indian Bond Market : भारतीय बॉन्ड बाजार में बढ़ी विदेशी निवेशकों की दिलचस्पी , ₹55 , 000 करोड़ के पार पहुंचा निवेश",
-   "u": "https://hindi.business-standard.com/markets/news/fpi-inflows-government-bonds-november-2026-rupee-strengthens-far-id-17950531837/",
-   "img": "https://hindibusinessstandard.imagibyte.sortdcdn.net/wp-content/uploads/2026/08/Foreign-Portfolio-Investors-FPIs-2.jpg",
-   "d": "hindi.business-standard.com",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "मिशन - 2027 की तैयारी में जुटी सपा , 11 विधानसभा क्षेत्रों में नियुक्त किए पीडीए प्रभारी",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/sp-busy-preparing-for-mission-2027-appointed-pda-in-charge-in-11/article-174311",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-11/29nov61234.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
+   "t": "Kanpur Metro Corridor 2 construction advances ; UPMRC completes casting of first scissor crossover near Vijay Nagar",
+   "u": "https://www.livemint.com/industry/infrastructure/kanpur-metro-corridor-2-construction-advances-upmrc-completes-casting-of-first-scissor-crossover-near-vijay-nagar-11796016851712.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/Kanpur_metro_corridor-2_AI-image_1796017507389_Lhby_1796017507633_54RA_b7595d25-22e5-45ca-803a-66456af6fe2d_BYWf.jpg",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "JKSSB JE Recruitment 2026 : Apply Online Begins for 458 Civil Posts ; Check Eligibility & Direct Link Here",
+   "u": "https://www.jagranjosh.com/articles/jkssb-je-recruitment-2026-apply-online-begins-for-civil-junior-engineer-posts-check-eligibility-and-direct-link-here-1800019902-1",
+   "img": "https://img.jagranjosh.com/images/2026/11/30/template/image/JKSSB-JE-RECRUITMENT-2026-APPLY-ONLINE-BEGINS-1796019078784.webp",
+   "d": "jagranjosh.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "IBPS Clerk Prelims Result 2026 Out ( Today ) Live : Download Score Card PDF at ibps . in , Check Latest Updates Here",
+   "u": "https://www.jagranjosh.com/articles/ibps-clerk-prelims-result-2026-live-updates-download-scorecard-and-merit-list-pdf-at-ibps-in-lb-206865",
+   "img": "https://img.jagranjosh.com/images/2026/November/30112026/IBPS-Clerk-Prelims-Result-2026-Live.jpg",
+   "d": "jagranjosh.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Bilaspur Zone Train Cancellation List December : 4 Passenger Trains Cancelled CGKhabar",
+   "u": "https://cgkhabar.com/news/chhattisgarh-bilaspur-rly-zone-four-passenger-trains-cancels-in-december-20261130",
+   "img": "https://cgkhabar.com/storage/og/15974-4e897bee8a.jpg",
+   "d": "cgkhabar.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Google AI models are improving themselves , says DeepMind chief as Gemini narrows gap with rivals",
+   "u": "https://www.livemint.com/ai/google-ai-models-are-improving-themselves-says-deepmind-chief-as-gemini-narrows-gap-with-rivals-11796011540455.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/jsw111a01_1796011953322_y76K_1796011957340_4Cas_30758c12-5190-40dd-b2ad-86f485804e09_8P80.png",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "UPSC CSE 2025 Service Allocation List Released , 851 Candidates Allotted IAS , IPS , IFS And Other Services",
+   "u": "https://www.jagranjosh.com/articles/upsc-cse-2025-service-allocation-list-released-851-candidates-allotted-ias-ips-ifs-and-other-services-1800019901-1",
+   "img": "https://img.jagranjosh.com/images/2026/11/30/template/image/upsc-cse-2025-1796019119959.webp",
+   "d": "jagranjosh.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Should you buy Tata Steel , APL Apollo Tubes shares ? Stocks jump ahead of important board meeting amid SEBI review news",
+   "u": "https://www.livemint.com/market/stock-market-news/should-you-buy-tata-steel-apl-apollo-tubes-shares-stocks-jump-ahead-of-important-board-meeting-amid-sebi-review-news-11796013214382.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/Tata_Steel_APL_Apollo_deal_Stocks_to_buy_today_1796013522237_mk47_1796013522404_hAge_1373e0e8-d218-4503-a090-12d5b15a8ed8_3MJe.png",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Stock Market Today : How Did Sensex Jump Nearly 700 Points and Nifty Open Near 25 , 800 ? 5 Key Factors Driving the Rally",
+   "u": "https://www.jagranjosh.com/general-knowledge/stock-market-today-how-did-sensex-jump-nearly-700-points-and-nifty-open-near-25800-5-key-factors-driving-the-rally-1820014281-1",
+   "img": "https://img.jagranjosh.com/images/2026/11/30/template/image/Stock-Market-Today-(7)-1796017851000.webp",
+   "d": "jagranjosh.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Centre Drops Old Delimitation , UT Amendment Bills ; Voting on Revised Bill at 4 PM On Tuesday",
+   "u": "https://www.oneindia.com/india/centre-drops-old-delimitation-ut-amendment-bills-voting-on-revised-bill-at-4-pm-on-tuesday-8274171.html",
+   "img": "https://imagesvs.oneindia.com/img/2026/11/delimitation-01-37581796018772.jpg",
+   "d": "oneindia.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Without Jensen , it wouldnt be the same : Trump praises Nvidia CEO , teases 2 new chips",
+   "u": "https://timesofindia.indiatimes.com/business/international-business/without-jensen-it-wouldnt-be-the-same-trump-praises-nvidia-ceo-teases-2-new-chips/articleshow/136283185.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136283755,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Amit Shah Thanks Stalin , Pawar , KCR , YSR For Backing Delimitation Bill",
+   "u": "https://www.oneindia.com/india/amit-shah-thanks-stalin-pawar-kcr-ysr-for-backing-delimitation-bill-8274137.html",
+   "img": "https://imagesvs.oneindia.com/img/2026/11/amit-shah-01-67111796016505.jpg",
+   "d": "oneindia.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Delimitation Bill : 50 % Seat Hike , SC / ST Quotas and the 2011 Census Row",
+   "u": "https://www.asianage.com/nation/current-affairs/delimitation-bill-50-seat-hike-scst-quotas-and-the-2011-census-row-2009281",
+   "img": "https://www.deccanchronicle.com/h-upload/2026/07/29/2069898-lok-sabha.jpg",
+   "d": "asianage.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Pakistan Reopens Historic Gurdwara Sri Khara Sahib After Decades",
+   "u": "https://www.asianage.com/world/neighbours/pakistan-reopens-historic-gurdwara-sri-khara-sahib-after-decades-2009264",
+   "img": "https://www.deccanchronicle.com/h-upload/2026/11/30/2120046-aa-8701908.jpg",
+   "d": "asianage.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "Delimitation Bill 2026 : लोकसभा की सीटें 543 से बढ़कर हो सकती हैं 824 , लेकिन नए फॉर्मूले से किस राज्य को कितनी सीटें मिलेंगी ?",
-   "u": "https://hindi.business-standard.com/india-news/proposed-delimitation-formula-could-give-uttar-pradesh-120-seats-id-17950531815/",
-   "img": "https://hindibusinessstandard.imagibyte.sortdcdn.net/wp-content/uploads/2026/11/Parliament-House-1200x630.jpg",
-   "d": "hindi.business-standard.com",
-   "time": "20261129T144500Z",
-   "cat": "bharat-hi"
+   "t": "SP Group asks Tata Sons for ₹25 , 000 - crore buyback to allow stake sale | Inside Shapoor Mistry Nov 23 letter",
+   "u": "https://www.livemint.com/companies/sp-group-asks-tata-sons-for-25-000-crore-buyback-to-allow-stake-sale-inside-shapoor-mistry-s-nov-23-letter-11796010917506.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/SP_Group_1796010946532_mQ7a_1796010946681_nz5p_5c8e692e-1c4f-442f-89d3-70c819dfe992_rib2.png",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "भाजपा के विज्ञापन , सपा के पीडीए पर आकाश आनंद बोले - जनता शिक्षा , सुरक्षा और रोजगार का हिसाब मांगेगी | Akash Anand BJP ads SP PDA education security employment UP election",
-   "u": "https://www.deshbandhu.co.in/uttarpardesh/akash-anand-bjp-ads-sp-pda-education-security-employment-up-election-333755",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259185-20240411122.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Constitution 132nd Amendment Bill 2026 GK Quiz : How Well Do You Know Parliament Delimitation Bill & Quota ?",
+   "u": "https://www.jagranjosh.com/general-knowledge/constitution-132nd-amendment-bill-delimitation-womens-quota-gk-quiz-1820014279-1",
+   "img": "https://img.jagranjosh.com/images/2026/11/30/template/image/Parliament-Delimitation-Bill-Quiz--1796016992828.webp",
+   "d": "jagranjosh.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "काली खेती  में स्टीफन किंग के इस उपन्यास की झलक | A glimpse of this novel by Stephen King in  Black Farming",
-   "u": "https://www.deshbandhu.co.in/entertanment/a-glimpse-of-this-novel-by-stephen-king-in-black-farming-333760",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259204-202611294028608.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Bank holidays in December : SBI , HDFC , ICICI branches to be closed on 17 days this month ; Check full RBI calendar here",
+   "u": "https://www.livemint.com/money/bank-holidays-in-december-2026-sbi-hdfc-icici-yes-branch-closed-17-days-month-check-full-rbi-calendar-christmas-namsoong-11796014254112.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/b40f3a8d-c1e2-4b33-a81a-2b5d8876c86b_1790387412263_1796015846105_pqGz_1796015846294_aMtV_15eddbbc-a788-4874-a9cf-e5dfbb346185_Ud8F.png",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "रसिका दुग्गल : स्कॉटलैंड की गलियों में खोजी स्ट्रीट आर्ट | Rasika Duggal : Discovering street art in the streets of Scotland",
-   "u": "https://www.deshbandhu.co.in/entertanment/rasika-duggal-discovering-street-art-in-the-streets-of-scotland-333757",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259169-202611294028573.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Maharashtra State Electricity Distribution Co said to file $1 - billion IPO soon",
+   "u": "https://www.moneycontrol.com/news/business/ipo/maharashtra-state-electricity-distribution-co-said-to-file-1-billion-ipo-soon-14091582.html",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/02/20260224172020_electricity-power-transformer.jpg",
+   "d": "moneycontrol.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "कांग्रेस की कोशिश नाकाम , डीएमके करेगी परिसीमन बिल का समर्थन ; स्टालिन बोले - हमारे पास दूसरा विकल्प नहीं | dmk - support - delimitation - bill - mk - stalin - congress - meeting",
-   "u": "https://www.deshbandhu.co.in/featured-news/dmk-support-delimitation-bill-mk-stalin-congress-meeting-333767",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259250-india-bloc-leader-meet-stalin.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Iaf Agniveervayu Result 2026 : IAF Agniveervayu result 2026 : Intake 02 / 2027 result expected soon at iafrecruitment . edcil . co . in ; check next selection stages",
+   "u": "https://timesofindia.indiatimes.com/education/news/iaf-agniveervayu-result-2026-intake-02/2027-result-expected-soon-at-iafrecruitment-edcil-co-in-check-next-selection-stages/articleshow/136283485.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136283723,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "भारत में सभी संप्रदाय सुरक्षित और सम्मानित , धर्म का असली अर्थ समाज की सेवा : मोहन भागवत | mohan - bhagwat - rss - centenary - event - india - religious - harmony - national - service",
-   "u": "https://www.deshbandhu.co.in/featured-news/mohan-bhagwat-rss-centenary-event-india-religious-harmony-national-service-333750",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259181-mohan-bhagwat.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Harvard Crimson Global Essay Competition 2027 Open for Students Worldwide ; Apply Online at essaycomp . org",
+   "u": "https://www.jagranjosh.com/news/harvard-crimson-global-essay-competition-2027-open-for-students-worldwide-apply-online-at-essaycomp-org-189254",
+   "img": "https://img.jagranjosh.com/images/2026/11/30/article/image/harvard-global-essay-competition-1796012240170.webp",
+   "d": "jagranjosh.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "परिसीमन बिल पर सीजेपी की विपक्षी दलों को चेतावनी , सौरभ दास बोले - युवा कभी माफ नहीं करेंगे | cjp - saurabh - das - warning - opposition - delimitation - bill - youth",
-   "u": "https://www.deshbandhu.co.in/featured-news/cjp-saurabh-das-warning-opposition-delimitation-bill-youth-333753",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259188-saurav-das.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Only 1 in 6 in Asia feel fully ready to pay for breakthrough treatment , as medicine outpaces financial protection",
+   "u": "https://www.business-standard.com/content/press-releases-ani/only-1-in-6-in-asia-feel-fully-ready-to-pay-for-breakthrough-treatment-as-medicine-outpaces-financial-protection-126113000312_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/30/full/20261130104545.jpg",
+   "d": "business-standard.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "शो के सेट पर नहीं जाते इम्तियाज अली | Imtiaz Ali does not visit the sets of the show",
-   "u": "https://www.deshbandhu.co.in/entertanment/imtiaz-ali-does-not-visit-the-sets-of-the-show-333741",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259136-202611294028561.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Sriman completes dubbing for Venkatesh - starrer  January 12 Vidudala",
+   "u": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/sriman-completes-dubbing-for-venkatesh-starrer-january-12-vidudala/articleshow/136283629.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136283628,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "850 सीटें हुईं तो लोकतंत्र खत्म , स्टालिन से मुलाकात के बाद राहुल गांधी का बड़ा आरोप | rahul - gandhi - 850 - lok - sabha - seats - delimitation - stalin - meeting",
-   "u": "https://www.deshbandhu.co.in/featured-news/rahul-gandhi-850-lok-sabha-seats-delimitation-stalin-meeting-333768",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259251-rahul-gandhi-chennai.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Agra Metro Builds UP Second - Largest Metro Bridge , Check Diversions and Details",
+   "u": "https://www.jagranjosh.com/general-knowledge/agra-metro-builds-ups-second-largest-metro-bridge-check-diversions-and-details-1820014280-1",
+   "img": "https://img.jagranjosh.com/images/2026/11/30/article/image/up-largest-metro-bridge-1796017754421.webp",
+   "d": "jagranjosh.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "होर्मुज स्‍ट्रेट के पास तेल टैंकर में लगी आग | Oil tanker catches fire near Strait of Hormuz",
-   "u": "https://www.deshbandhu.co.in/world/oil-tanker-catches-fire-near-strait-of-hormuz-333766",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259205-b2ca6cda7bc7416b15c592b301c8a904.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Modi childhood friend wins 19 - year land battle : How a meeting with the PM changed the course of the dispute",
+   "u": "https://www.livemint.com/news/india/modis-childhood-friend-wins-19-year-land-battle-how-a-meeting-with-the-pm-changed-the-course-of-the-dispute-11796013406910.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/Modi_friend_1796013638924_XnGh_1796013643001_sPhM_ebbd125f-da86-4532-acc1-3b885368c364_ZdvC.png",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "प्रयागराज में घने कोहरे और ठंड से जनजीवन प्रभावित | Dense fog and cold affect normal life in Prayagraj",
-   "u": "https://www.deshbandhu.co.in/nature/dense-fog-and-cold-affect-normal-life-in-prayagraj-333740",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259132-202611294028583.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Bisleri Seeks Review of Conflicting Test Results for West Bengal Batch PB201",
+   "u": "https://www.business-standard.com/content/press-releases-ani/bisleri-seeks-review-of-conflicting-test-results-for-west-bengal-batch-pb201-126113000310_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/30/full/20261130101940.jpg",
+   "d": "business-standard.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "राम मंदिर पहुंचें रकुल प्रीत और जैकी भगनानी | Rakul Preet and Jackky Bhagnani reached Ram Temple",
-   "u": "https://www.deshbandhu.co.in/entertanment/rakul-preet-and-jackky-bhagnani-reached-ram-temple-333754",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259152-202611294028605.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Google makes it clear that Google account suspension  was not the result of Antigravity or Gemini usage , but admits mistake with its  automated systems that ...",
+   "u": "https://timesofindia.indiatimes.com/technology/tech-news/google-makes-it-clear-that-google-account-suspension-was-not-the-result-of-antigravity-or-gemini-usage-but-admits-mistake-with-its-automated-systems-that-/articleshow/136283310.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136283329,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "UP चुनावों से पहले मोहम्मद शमी की बढ़ी सक्रियता , नितिन नवीन से मुलाकात के बाद राजनीति में आने की अटकलें तेज | mohammed - shami - meets - bjp - president - nitin - nabin - jayant - chaudhary - political - entry - speculation",
-   "u": "https://www.deshbandhu.co.in/uttarpardesh/mohammed-shami-meets-bjp-president-nitin-nabin-jayant-chaudhary-political-entry-speculation-333739",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259160-mohammed-shami-meet-nitin-naveen.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "ITC Hotels shares jump 7 % as BAT eyes full exit via ₹2 , 288 - cr block deal ; stock up 28 % in 6 months ; Buy , sell or hold ?",
+   "u": "https://www.livemint.com/market/itc-hotels-shares-jump-7-as-bat-eyes-full-exit-via-rs-2-288-cr-block-deal-stock-up-28-in-6-months-buy-sell-or-hold-11796011495374.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/ITC_Hotels_Jumps_7_Buy_Sell_or_Hold_1796013712029_cZT1_1796013716432_4ypx_1b505ee8-4651-4728-883d-6c8b29cdd449_F0oy.png",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "महिला आरक्षण बिल के समर्थन में उतरे अनुपम खेर | Anupam Kher comes out in support of the Women Reservation Bill",
-   "u": "https://www.deshbandhu.co.in/entertanment/anupam-kher-comes-out-in-support-of-the-womens-reservation-bill-333744",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259127-202611294028565.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Instead of trying to predict market - cap shifts , stick to diversified portfolios",
+   "u": "https://www.livemint.com/money/personal-finance/sankaran-naren-rajeev-thakkar-equity-market-outlook-mint-money-festival-2026-11795975837839.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/Q4_results_earning_today_April_21_Tata_Indraprasta_1745202511548_1796013582958_pZdP_da2875f9-8961-4a86-bbaa-7e150c95acbc_eqmq.jpg",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "ईयर एंडर 2026 :  हक  से  दायरा  तक इन फिल्मों को घर बैठे मिले करोड़ों व्यूज | Year Ender 2026 : From  Haq  to  Dayara , these films garnered millions of views at home",
-   "u": "https://www.deshbandhu.co.in/entertanment/year-ender-2026-from-haq-to-dayara-these-films-garnered-millions-of-views-at-home-333752",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259148-202611294028545.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "India Economy Is Good ; Im a Big Modi fan : Donald Trump",
+   "u": "https://www.oneindia.com/international/india-s-economy-is-good-im-a-big-modi-fan-donald-trump-8274075.html",
+   "img": "https://imagesvs.oneindia.com/img/2026/11/modi-trump-01-76561796004145.jpg",
+   "d": "oneindia.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "रिटायर्ड आईपीएस अधिकारी संजय सिंह का खुलासा ,  दबाव में काम न करने पर 8 साल में 8 जिलों में हुआ तबादला  | Retired IPS Sanjay Singh transferred 8 districts in 8 years pressure",
-   "u": "https://www.deshbandhu.co.in/uttarpardesh/retired-ips-sanjay-singh-transferred-8-districts-in-8-years-pressure-333759",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259209-202611294028785.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Airforce Agniveer Result 2027 at iafrecruitment . edcil . co . in : Download Intake 2 Merit List PDF Link shortly",
+   "u": "https://www.jagranjosh.com/articles/airforce-agniveer-result-2027-intake-2-at-iafrecruitment-edcil-co-in-download-intake-2-merit-list-pdf-link-1800019899-1",
+   "img": "https://img.jagranjosh.com/images/2026/11/30/template/image/IAF-Agniveervayu-Intake-2-Result-2027-1796015610159.webp",
+   "d": "jagranjosh.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "स्पेन : आम चुनाव के लिए मतदान शुरू | Spain : Voting begins for general elections",
-   "u": "https://www.deshbandhu.co.in/world/spain-voting-begins-for-general-elections-333764",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259193-202611294028786.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Allahabad high court lawyer alleges threats over wildlife filming pact",
+   "u": "https://timesofindia.indiatimes.com/city/allahabad/allahabad-high-court-lawyer-alleges-threats-over-wildlife-filming-pact/articleshow/136283444.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136283537,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "पवन सिंह ने परिवार से खत्म किया रिश्ता , बोले - बर्दाश्त की सीमा पार होने के बाद कर रहा हूं पोस्ट  | Pawan Singh ends relationship with family crossing limit of tolerance post",
-   "u": "https://www.deshbandhu.co.in/entertanment/pawan-singh-ends-relationship-with-family-crossing-limit-of-tolerance-post-333743",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259167-202611294028722.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Spain Election : Right - Wing Alliance Defeats PM Pedro Sánchez",
+   "u": "https://www.asianage.com/world/europe/spain-election-right-wing-alliance-defeats-pm-pedro-snchez-2009256",
+   "img": "https://www.deccanchronicle.com/h-upload/2026/11/30/2120034-saaaaa.jpg",
+   "d": "asianage.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "परिसीमन पर अंतिम फैसला स्टालिन लेंगे , तमिलनाडु के अधिकार सुरक्षित : उदयनिधि स्टालिन | Udhayanidhi Stalin delimitation final decision MK Stalin Tamil Nadu rights",
-   "u": "https://www.deshbandhu.co.in/tamilnadu/udhayanidhi-stalin-delimitation-final-decision-mk-stalin-tamil-nadu-rights-333745",
-   "img": "https://www.deshbandhu.co.in/h-upload/2026/11/29/259162-20261126030f.jpg",
-   "d": "deshbandhu.co.in",
-   "time": "20261129T143000Z",
-   "cat": "bharat-hi"
+   "t": "Kerala CM Satheesan seating reshuffle triggers discontent among Congress MLAs",
+   "u": "https://www.orissapost.com/kerala-cm-satheesans-seating-reshuffle-triggers-discontent-among-congress-mlas/",
+   "img": "https://www.orissapost.com/wp-content/uploads/2026/11/Kerala-Assembly.png",
+   "d": "orissapost.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "रोहित पवार ने सुप्रिया सुले से की अपील , कहा - NCP सांसद परिसीमन बिल के खिलाफ करें वोट - rohit pawar urges ncp to oppose delimitation bill wrote letter to supriya sule",
-   "u": "https://www.jagran.com/news/national-rohit-pawar-urges-ncp-to-oppose-delimitation-bill-wrote-letter-to-supriya-sule-40452499.html",
-   "img": "https://www.jagranimages.com/images/2026/11/29/template/image/rohit-pawar-wrote-letter-to-supriya-sule-1795958711040_v.webp",
-   "d": "jagran.com",
-   "time": "20261129T141500Z",
-   "cat": "bharat-hi"
+   "t": "687 School Principals Get  Pride of School Award  on Concluding Day of FAP National Awards 2026 at Chandigarh University",
+   "u": "https://www.business-standard.com/content/press-releases-ani/687-school-principals-get-pride-of-school-award-on-concluding-day-of-fap-national-awards-2026-at-chandigarh-university-126113000313_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/30/full/20261130104831.jpg",
+   "d": "business-standard.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "नवंबर में विदेशी निवेशकों का ₹1 . 54 लाख करोड़ का निवेश : 2020 का ₹60 , 358 करोड़ का पुराना रिकॉर्ड टूटा , 2026 की निकासी घटकर ₹1 . 41 लाख करोड़ पर आई - FPI Investment Record",
-   "u": "https://www.bhaskar.com/g/business/news/fpi-investment-record-india-stock-market-november-data-update-139835799.html",
-   "img": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/11/29/cover_1795958748612.jpg",
-   "d": "bhaskar.com",
-   "time": "20261129T141500Z",
-   "cat": "bharat-hi"
+   "t": "DSP posted in Panipat dies ; had been transferred a month ago",
+   "u": "https://timesofindia.indiatimes.com/city/gurgaon/dsp-posted-in-panipat-dies-had-been-transferred-a-month-ago/articleshow/136283554.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136283580,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "पटना में बवाल : भाजपा दफ्तर पर पथराव , आर्यन केल्विन मीट - अप",
-   "u": "https://www.prabhatkhabar.com/state/bihar/patna/protests-erupt-at-youtuber-aryan-kelvins-meet-up-in-patna-bjp-office-attacked",
-   "img": "https://wpmedia.prabhatkhabar.com/uploads/2026/11/29/1795957316533/sizes/0-61-34dcbb-hero.webp",
-   "d": "prabhatkhabar.com",
-   "time": "20261129T141500Z",
-   "cat": "bharat-hi"
+   "t": "ZentrumHub Acquires Techspian",
+   "u": "https://www.business-standard.com/content/press-releases-ani/zentrumhub-acquires-techspian-126113000314_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/30/full/20261130103147.jpg",
+   "d": "business-standard.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "Kota Accident : दिल्ली - मुंबई एक्सप्रेसवे पर भीषण सड़क हादसा , तीन बार पलटी खाकर नीचे गिरी कार , एक ही परिवार के 3 लोगों की मौत | Kota Delhi Mumbai Expressway Car Accident Three Killed",
-   "u": "https://www.patrika.com/kota-news/kota-delhi-mumbai-expressway-car-accident-three-killed-21102703",
-   "img": "https://cms.patrika.com/wp-content/uploads/2026/11/kota-accident-1.webp",
-   "d": "patrika.com",
-   "time": "20261129T141500Z",
-   "cat": "bharat-hi"
+   "t": "Madras HC clears way for Lakshmi Venu suit over TVS family assets",
+   "u": "https://www.livemint.com/companies/news/madras-hc-clears-way-for-lakshmi-venu-suit-over-family-assets-tvs-family-dispute-11796017293410.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/Madras_1796018019050_GCCm_1796018019404_oR6R_b2a363ad-b5ce-4b50-8af9-f508cd29dc10_nI0D.jpg",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "सुखेंद्र तोमर बागपत , अभिषेक गर्ग गाजियाबाद , SP ने घोषित किए 11 PDA विधानसभा प्रभारी , देखें पूरी लिस्ट",
-   "u": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/lucknow/sp-11-pda-assembly-incharge-sukhendra-tomar-baghpat-anil-kasana-loni-abhishek-garg-ghaziabad/articleshow/136267899.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136267962/akhilesh-yadav-pda-assembly-incharge.jpg?imgsize=89150&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261129T141500Z",
-   "cat": "bharat-hi"
+   "t": "PM Modi Reaffirms India Support for Palestine , Backs Two - State Solution",
+   "u": "https://www.asianage.com/nation/world/pm-modi-reaffirms-indias-support-for-palestine-backs-two-state-solution-2009254",
+   "img": "https://www.deccanchronicle.com/h-upload/2026/11/13/2112541-pm-modi.jpg",
+   "d": "asianage.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "Rep . Ro Khanna posts bizarre AI pic of Michigan - OSU game including a horrifically distorted family photo",
-   "u": "https://nypost.com/2026/11/29/us-news/rep-ro-khanna-posts-bizarre-ai-pic-of-michigan-osu-game-including-a-horrifically-distorted-family-photo/",
-   "img": "https://nypost.com/wp-content/uploads/sites/2/2026/11/ro-khanna-AI.jpg?quality=75&strip=all",
-   "d": "nypost.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
+   "t": "For the first time , Tukaram Mundhe suspends an FDA officer for failing to act on Goras Bhandar inspection reports",
+   "u": "https://www.livemint.com/news/india/for-the-first-time-tukaram-mundhe-suspends-an-fda-officer-for-failing-to-act-on-goras-bhandar-inspection-reports-11796017535278.html",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/ANI-20261118524-0_1796018057789_XXvn_1796018090578_sK99_80f1805c-bcdb-4753-8da4-1a1ce354ea68_gApv.jpg",
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "Giants vs . Colts prediction : NFL Week 12 odds , picks , best bets",
-   "u": "https://nypost.com/2026/11/29/betting/giants-vs-colts-prediction-nfl-week-12-odds-picks-best-bets/",
-   "img": "https://nypost.com/wp-content/uploads/sites/2/2026/11/giants-colts-prediction-1.jpg?quality=75&strip=all&1795805637",
-   "d": "nypost.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
+   "t": "7 . 5 Magnitude Earthquake Strikes Near Alaska , Tsunami Warning Issued",
+   "u": "https://www.oneindia.com/international/7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued-8274145.html",
+   "img": "https://imagesvs.oneindia.com/img/2026/11/earthquake-01-72901796017179.jpg",
+   "d": "oneindia.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "Betr promo code NYPBONUS : Get up to $200 back in bonus , four no - sweat tokens , plus a free pick for Falcons vs . Vikings",
-   "u": "https://nypost.com/2026/11/29/betting/betr-promo-code-nypbonus-get-up-to-200-back-in-bonus-four-no-sweat-tokens-plus-a-free-pick-for-falcons-vs-vikings/",
-   "img": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-jy4ani5tw-1795628158412.jpg?quality=75&strip=all&1795610215",
-   "d": "nypost.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "First Amendment at the crossroads",
-   "u": "https://gazette.com/2026/11/29/the-first-amendment-designed-by-geniuses-to-survive-idiots/",
-   "img": "https://gazette.com/wp-content/uploads/2026/11/movie-first-e1795636382752.png",
-   "d": "gazette.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Titans vs . Jaguars picks , best bets : Week 12 odds , predictions",
-   "u": "https://nypost.com/2026/11/29/betting/titans-vs-jaguars-picks-best-bets-week-12-odds-predictions/",
-   "img": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-aqyuc79i6-1795545581261.jpg?quality=75&strip=all&1795527696",
-   "d": "nypost.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Mohammed Shami meets BJP national president Nitin Nabin , Minority Morcha chief Kunwar Basit Ali",
-   "u": "http://www.bangladeshsun.com/news/279472713/mohammed-shami-meets-bjp-national-president-nitin-nabin-minority-morcha-chief-kunwar-basit-ali",
-   "img": "https://chitra-api.kreatio.com/api/v1/wps/74695e0/36d5f545-7da5-4be6-b8fe-9321acd8cdda/0/ANI-20261129103402-600x315.jpg",
-   "d": "bangladeshsun.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "AP News in Brief at 6 : 04 a . m . EST",
-   "u": "http://www.hngnews.com/nation_world/ap-news-in-brief-at-6-04-a-m-est/article_6a8c89dd-c6af-5fdb-9256-3b352ec8ded0.html",
-   "img": "https://bloximages.newyork1.vip.townnews.com/hngnews.com/content/tncms/custom/image/ab050ce8-ef00-11eb-9947-3fa732d15a79.jpg",
-   "d": "hngnews.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "3 bold predictions for Saints to pull off a massive upset over Bengals",
-   "u": "https://whodatdish.com/3-bold-predictions-for-saints-to-pull-off-a-massive-upset-over-bengals-01m8k3w0a37s",
-   "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4155,h_2337/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/15/01m8k8sma6zqvmj3qwgr.jpg",
-   "d": "whodatdish.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Redbrick Meets : Getdown Services | Redbrick Slider Front Page",
-   "u": "https://www.redbrick.me/redbrick-meets-getdown-services/",
-   "img": "http://www.redbrick.me/wp-content/uploads/2026/11/0045018918_10.jpg",
-   "d": "redbrick.me",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "26 Years Later , Gold Spot Returns to Bring Back the Zing ! - visionmp . com vision mp - Vision MP – MP Breaking News , Madhya Pradesh News , Live Updates",
-   "u": "https://visionmp.com/business/26-years-later-gold-spot-returns-to-bring-back-the-zing/",
-   "img": "https://visionmp.com/wp-content/uploads/2026/11/Untitled-Design-55.jpg",
-   "d": "visionmp.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Jets vs . Dolphins prediction : NFL Week 12 odds , picks , best bet",
-   "u": "https://nypost.com/2026/11/29/betting/jets-vs-dolphins-prediction-nfl-week-12-odds-picks-best-bet/",
-   "img": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-ip3zv8ao6-1795884227017.jpg?quality=75&strip=all&1795866356",
-   "d": "nypost.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Marsh ton goes in vain as England beat Australia in fourth T20I to clinch series",
-   "u": "https://www.geosuper.tv/latest/61671-marshs-ton-goes-in-vain-as-england-beat-australia-in-fourth-t20i-to-clinch-series",
-   "img": "https://www.geosuper.tv/assets/uploads/updates/2026-11-29/l_61671_051901_updates.jpg",
-   "d": "geosuper.tv",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "A magnitude 5 earthquake hits California , USGS says ; no immediate reports of injuries",
-   "u": "https://www.stcatharinesstandard.ca/news/world/united-states/a-5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-of-injuries/article_d8cf4965-e245-5391-823f-a308353e1496.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/stcatharinesstandard.ca/content/tncms/custom/image/7bb1336c-fbf7-11ed-83b5-abdade2690cb.png",
-   "d": "stcatharinesstandard.ca",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "EXPLAINER : Why The NPFL Banned Shooting Stars From Ibadan , Fined The Club N5mShooting Stars Stadium Ban : NPFL Fines Club N5m",
-   "u": "https://leadership.ng/explainer-why-the-npfl-banned-shooting-stars-from-ibadan-fined-the-club-n5m/",
-   "img": "https://leadership.ng/wp-content/uploads/2026/11/Screenshot_20261129_124700_Chrome.jpg",
-   "d": "leadership.ng",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Jurel describes contribution with lower order during Christchurch Test as",
-   "u": "http://www.bangladeshsun.com/news/279472874/jurel-describes-contribution-with-lower-order-during-christchurch-test-as-surreal-feeling",
-   "img": "https://chitra-api.kreatio.com/api/v1/wps/71f6147/1a47ceb8-41d0-4c96-aaf2-ce1c86c9304f/0/ANI-20261129124305-600x315.jpg",
-   "d": "bangladeshsun.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "QeAT : Peshawar , Sialkot and Karachi Blues finish fifth round with convincing wins",
-   "u": "https://www.geosuper.tv/latest/61673-qeat-peshawar-sialkot-and-karachi-blues-finish-fifth-round-with-convincing-wins",
-   "img": "https://www.geosuper.tv/assets/uploads/updates/2026-11-29/l_61673_065254_updates.jpg",
-   "d": "geosuper.tv",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Events Calendar - André Serraile Thanksgiving Weekend Show",
-   "u": "https://lasvegasweekly.com/events/2026/nov/29/61657/",
-   "img": "https://media.lasvegasweekly.com/events/2026/11/a86a8f1b-3be0-4e0b-b413-f88c791be469.jpg",
-   "d": "lasvegasweekly.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "5 pathetic observations from Alabama demoralizing Iron Bowl loss to Auburn",
-   "u": "https://bamahammer.com/5-pathetic-observations-from-alabama-s-demoralizing-iron-bowl-loss-to-auburn",
-   "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_111,w_5646,h_3175/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/187/01m8jwsybdzy5xvq5kge.jpg",
-   "d": "bamahammer.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Everton battle back to claim draw against Liverpool in frantic Merseyside derby",
-   "u": "https://www.aol.co.uk/articles/everton-battle-back-claim-draw-140852000.html",
-   "img": "https://hermes.media.static.aol.com/media/2026/11/29/2097eef6-0ffb-3599-b322-6c03cc3d001e/fa363ee8-2d0d-4b06-b465-d938c1ee974b.jpg",
-   "d": "aol.co.uk",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Shahzaib , Rohail steer Pakistan A to 216 in Rising Stars final",
-   "u": "https://tribune.com.pk/story/2642982/Pakistan-A-elect-to-bat-in-Asia-Cup-Rising-Stars-final",
-   "img": "https://i.tribune.com.pk/media/images/whatsapp-image-2026-11-29-at-7-51-32-am1795960346-0/whatsapp-image-2026-11-29-at-7-51-32-am1795960346-0-640x480.webp",
-   "d": "tribune.com.pk",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Police swarm Man Utd training ground after incident as Carrington on lockdown",
-   "u": "https://www.aol.co.uk/articles/police-swarm-man-utd-training-140300000.html",
-   "img": "https://hermes.media.transform.aol.com/6faaa987f32f1d4454f16bec540b2fec5f0cd794/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/29/fb8fd12a-6003-37ca-9d91-7f3714be4c6b/296864a4-2a6f-4e5c-ab60-70f9a7a4649b.jpg",
-   "d": "aol.co.uk",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "EDITORIAL : Colorado coming reckoning on data centers",
-   "u": "https://gazette.com/2026/11/29/editorial-colorados-coming-reckoning-on-data-centers/",
-   "img": "https://gazette.com/wp-content/uploads/2026/11/102726-dg-aurora-council.jpeg",
-   "d": "gazette.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "New Orleans Bowl 2026 : New Title Sponsor , Date and Kickoff Time",
-   "u": "https://973thedawg.com/ixp/37/p/new-orleans-bowl-new-name-awm/",
-   "img": "https://townsquare.media/site/37/files/2026/11/attachment-gettyimages-1195336053.jpg?&q=75&format=natural",
-   "d": "973thedawg.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Rockies are at least trying to fix the pitching | The Starting Lineup",
-   "u": "https://gazette.com/2026/11/29/rockies-are-at-least-trying-to-fix-the-pitching-the-starting-lineup/",
-   "img": "https://gazette.com/wp-content/uploads/2026/11/AP26274148086635.jpg",
-   "d": "gazette.com",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Column : A Chicago Bears player and a legendary writer bond",
-   "u": "https://www.chicagotribune.com/2026/11/29/chicago-bears-cubs-blackhawks-high-schools/",
-   "img": "https://www.chicagotribune.com/wp-content/uploads/2026/11/ctc-269511095.jpg",
-   "d": "chicagotribune.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "What happened to the cast of  The Dukes of Hazzard ? See the stars more than 40 years after the finale",
-   "u": "https://www.aol.com/articles/happened-cast-dukes-hazzard-see-133000000.html",
-   "img": "https://hermes.media.static.aol.com/media/2026/11/29/8acd531e-063e-3835-87da-e8ba76e084e8/2d181b11-47fd-4ae6-9604-363f1ce2e726.jpg",
-   "d": "aol.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "The Viking Top 3 Questions as Pivotal ATL Game Awaits",
-   "u": "https://vikingsterritory.com/2026/news/opinion/the-vikings-top-question-atl",
-   "img": "https://media.vikingsterritory.com/wp-content/uploads/2026/11/NFL-Minnesota-Vikings-at-San-Francisco-49ers-tagreuters-com2026newsml_mt1usatoday30429713127654633-1600x900.jpg",
-   "d": "vikingsterritory.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Abu Dhabi Approves Dh6 . 13 Billion Housing Package for 3 , 867 Emirati Citizens",
-   "u": "https://gulfnews.com/uae/government/abu-dhabi-approves-dh613-billion-housing-package-for-3867-citizens-1.500764918",
-   "img": "https://media.assettype.com/gulfnews%2F2026-11-11%2F5gbg1qdk%2Fnewsml_afp_com_20261111T123357Z_doc_d76m8z6.jpeg?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "d": "gulfnews.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Michigan postgame Chick - fil - A sandwiches catch fire after Ohio State loss to cap a nightmare week – The Oakland Press",
-   "u": "https://www.theoaklandpress.com/2026/11/29/michigans-postgame-chick-fil-a-sandwiches-catch-fire-after-ohio-state-loss-to-cap-a-nightmare-week/",
-   "img": "https://www.theoaklandpress.com/wp-content/uploads/2026/11/Michigan_Ohio_St_Football_68275_39d7b6-1.jpg",
-   "d": "theoaklandpress.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Walmart Black Friday Big Chill deals : Save up to 76 % on quilted puffer coats , now under $25",
-   "u": "https://www.lehighvalleylive.com/shopping/2026/11/these-big-chill-quilted-puffer-coats-are-up-to-76-off-for-black-friday-less-than-25-at-walmart.html",
-   "img": "https://www.lehighvalleylive.com/resizer/v2/IIIT4NUKAFGW3DCEHGJMRK7JDA.png?auth=6778ac637a059bbfd8cbd11bae153a33f963c424c3591d8c03e85db5d228472f&smart=true",
-   "d": "lehighvalleylive.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Im A Celebrity reveal first eviction date and one campmate should be | TV & Radio | Showbiz & TV",
-   "u": "https://www.express.co.uk/showbiz/tv-radio/2270208/im-a-celebrity-first-eviction",
-   "img": "https://cdn.images.express.co.uk/img/dynamic/20/1200x630/7253621.jpg",
-   "d": "express.co.uk",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Chirco : Defense is why Lion Super Bowl window is closing – The Oakland Press",
-   "u": "https://www.theoaklandpress.com/2026/11/29/defense-is-why-lions-super-bowl-window-is-closing/",
-   "img": "https://www.theoaklandpress.com/wp-content/uploads/2026/11/TMD-Z-APLionsBearsTGivingGallery-39.jpg",
-   "d": "theoaklandpress.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "🏈 Oklahoma State caps historic turnaround with 2OT win over Kansas",
-   "u": "https://salinapost.com/posts/3da77dbf-8c3b-40ab-a80f-aa5dcf8bace9",
-   "img": "https://media.eaglewebservices.com/public/2026/11/1795918427072.png",
-   "d": "salinapost.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Ontario village marks 50 years of Olde Fashioned Christmas",
-   "u": "https://www.niagarafallsreview.ca/things-to-do/travel/thornbury-ontario-olde-fashioned-christmas-2026/article_0010346b-9682-5b52-b078-b287172c268e.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/niagarafallsreview.ca/content/tncms/assets/v3/editorial/b/d4/bd4f723c-29e6-521c-b60c-637228bddd21/6b09f3b2c3c02.image.jpg?crop=1760%2C924%2C2%2C33",
-   "d": "niagarafallsreview.ca",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Dyson R3 Nurovi Robot Vacuum Review : A Gentle Giant",
-   "u": "https://gizmodo.com/dyson-r3-nurovi-review-2000841764",
-   "img": "https://gizmodo.com/app/uploads/2026/11/Dyson-R3-Nurovi-1200x675.jpg",
-   "d": "gizmodo.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Dallas Cowboys secondary was historically bad on Thanksgiving",
-   "u": "https://www.bloggingtheboys.com/dallas-cowboys-analysis/228564/historically-bad-secondary-joe-milton-thanksgiving",
-   "img": "https://platform.bloggingtheboys.com/wp-content/uploads/sites/39/2026/11/gettyimages-2306397437.jpg?quality=90&strip=all&crop=0%2C0.60464026247949%2C100%2C78.524638514269",
-   "d": "bloggingtheboys.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "पंजाब में प्रशासनिक फेरबदल , 3 IAS - 2 PCS के तबादले : वरुण रूजम को विजिलेंस का अतिरिक्त प्रभार , अभिनव त्रिखा बने स्वतंत्रता सेनानी विभाग के सचिव - Punjab Admin Reshuffle : Varun Rujam Gets Vigilance , Abhinav Trikha Posted",
-   "u": "https://www.bhaskar.com/local/chandigarh/news/punjab-ias-pcs-transfer-varun-rujam-abhinav-trikha-administrative-list-139835207.html",
+   "t": "Jindal Drilling shares surge 17 % after ONGC awards 2 rig contracts ; experts see further upside | Key levels to watch",
+   "u": "https://www.livemint.com/market/stock-market-news/jindal-drilling-shares-surge-17-after-ongc-awards-2-rig-contracts-experts-see-further-upside-key-levels-to-watch-11796015621915.html",
    "img": "",
-   "d": "bhaskar.com",
-   "time": "20261129T141500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "राजस्थान दिनभर , 10 बड़ी खबरें : मैरिज एनिवर्सरी के दिन युवक की मौत ; लिव - इन पार्टनर के साथ रह रही युवती को घसीटा ; टाइगर ने किया शिकार - Rajasthan Top News Headlines : Anniversary Death , Live - In Partner Woman Beaten",
-   "u": "https://www.bhaskar.com/local/rajasthan/news/rajasthan-top-news-headlines-anniversary-death-live-in-partner-woman-beaten-tiger-attack-139835807.html",
-   "img": "",
-   "d": "bhaskar.com",
-   "time": "20261129T141500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "पंजाब - चंडीगढ़ दिनभर , 10 बड़ी खबरें : शादी से 2 महीने पहले दूल्हे की मौत ; साढ़े 43 लाख लूट की फर्जी कहानी ; CM को हराने वाले MLA ने AAP छोड़ी - Punjab News",
-   "u": "https://www.bhaskar.com/local/punjab/news/punjab-chandigarh-news-aap-mla-charanjit-singh-resigns-top-stories-139833024.html",
-   "img": "",
-   "d": "bhaskar.com",
-   "time": "20261129T141500Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "Ghana reaffirms commitment to hosting 2027 U - 20 Africa Cup of Nations - Xinhua",
-   "u": "https://english.news.cn/africa/20261129/add883832fd54a819f2d534612394d7d/c.html",
-   "img": "",
-   "d": "english.news.cn",
-   "time": "20261129T144500Z",
-   "cat": "khel"
-  },
-  {
-   "t": "IHEARTRADIO : BRAD GUSHU +  TRIVIAL PURSUIT  CO - FOUNDER JOHN HANEY « Richard Crouse",
-   "u": "https://richardcrouse.ca/iheartradio-brad-gushu-trivial-pursuit-co-founder-john-haney/",
-   "img": "",
-   "d": "richardcrouse.ca",
-   "time": "20261129T143000Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Boss Wants To Know How Leeds Managing Calvert - Lewin",
-   "u": "http://insidefutbol.com/2026/11/29/i-want-to-know-experienced-boss-questions-how-leeds-managing-striker-compared-to-how-everton-did/733609/",
-   "img": "",
-   "d": "insidefutbol.com",
-   "time": "20261129T143000Z",
-   "cat": "khel"
+   "d": "livemint.com",
+   "time": "20261130T064500Z",
+   "cat": "bharat-en"
   }
  ]
 }
