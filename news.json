@@ -1,186 +1,185 @@
 {
- "edition": "मंगलवार, 1 दिसंबर 2026 — सुबह 9 बजे",
- "updated_at": "2026-12-01T09:00:00+05:30",
+ "edition": "मंगलवार, 1 दिसंबर 2026 — दोपहर 1 बजे",
+ "updated_at": "2026-12-01T13:00:00+05:30",
  "stories": [
   {
-   "body_en": "The Lok Sabha will vote at 4 pm today on the delimitation-linked Bills in Parliament's special session, including the 132nd Constitution Amendment Bill, which is said to pave the way for women's reservation by 2029. The debate on Monday ran late into the night, with sharp exchanges between the government and the opposition.\n\nThe opposition has raised questions over the use of old census data, the representation of Scheduled Castes and Tribes, and the proposal to expand the Lok Sabha from 543 to 850 seats. Leaders of the opposition INDIA bloc are also reaching out to individual MPs, urging them to vote against the Bills.",
-   "body_hi": "संसद के विशेष सत्र में परिसीमन से जुड़े विधेयकों पर आज शाम 4 बजे लोकसभा में मतदान होगा। इनमें 132वां संविधान संशोधन विधेयक भी शामिल है, जिसके ज़रिए 2029 तक महिला आरक्षण लागू करने का रास्ता खुलने की बात कही जा रही है। सोमवार को इस पर देर रात तक चली चर्चा में सरकार और विपक्ष के बीच तीखी बहस हुई।\n\nविपक्ष ने पुरानी जनगणना के आंकड़ों के इस्तेमाल, अनुसूचित जाति-जनजाति के प्रतिनिधित्व और लोकसभा की सीटें 543 से बढ़ाकर 850 करने पर सवाल उठाए हैं। विपक्षी INDIA गठबंधन के नेता अलग-अलग सांसदों से संपर्क कर विधेयक के खिलाफ मतदान की अपील भी कर रहे हैं।",
+   "id": "2026-12-01-13-bharat-1",
    "cat": "bharat",
-   "id": "2026-12-01-09-bharat-1",
-   "img": "https://th-i.thgim.com/public/incoming/szk1o1/article71763582.ece/alternates/LANDSCAPE_1200/20261130448L.jpg",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-   "tags": [
-    "#परिसीमन",
-    "#LokSabha",
-    "#MahilaArakshan",
-    "#TaazaKhabar"
-   ],
-   "title_en": "Lok Sabha to vote on delimitation Bills at 4 pm today, clearing path for women's quota",
-   "title_hi": "परिसीमन विधेयक पर आज शाम 4 बजे लोकसभा में मतदान, महिला आरक्षण का रास्ता खुलेगा",
-   "page": "khabar/2026-12-01-09-bharat-1.html"
-  },
-  {
-   "body_en": "Workers from across the country are converging on Delhi's Ramlila Maidan today for a large rally. More than one lakh workers are expected to join the nationwide mobilisation called by the Centre of Indian Trade Unions (CITU).\n\nDelhi Police has granted permission for the rally at the ground between 10 am and 5 pm, but has barred any march or procession outside the venue or anywhere in Central Delhi. An overnight stay at the ground has also not been allowed.",
-   "body_hi": "देशभर से आए मज़दूर आज दिल्ली के रामलीला मैदान में एक बड़ी रैली में जुट रहे हैं। सेंटर ऑफ इंडियन ट्रेड यूनियंस (CITU) के आह्वान पर हो रहे इस राष्ट्रव्यापी आंदोलन में एक लाख से ज़्यादा मज़दूरों के शामिल होने की उम्मीद है।\n\nदिल्ली पुलिस ने सुबह 10 बजे से शाम 5 बजे तक मैदान में रैली की अनुमति दी है, लेकिन मैदान के बाहर या मध्य दिल्ली में कहीं भी मार्च या जुलूस निकालने पर रोक लगा दी है। रात में मैदान में रुकने की भी अनुमति नहीं दी गई है।",
-   "cat": "bharat",
-   "id": "2026-12-01-09-bharat-2",
-   "img": "https://th-i.thgim.com/public/incoming/on99q1/article71763563.ece/alternates/LANDSCAPE_1200/CITU%20meeting.jpeg",
+   "title_hi": "भारत की अर्थव्यवस्था जुलाई-सितंबर तिमाही में 7.9% बढ़ी, अनुमान से बेहतर प्रदर्शन",
+   "title_en": "India's economy grows 7.9% in July-September quarter, beats estimates",
+   "body_hi": "भारत की अर्थव्यवस्था ने वित्त वर्ष 2026-27 की दूसरी तिमाही में 7.9 प्रतिशत की रफ्तार से बढ़ोतरी दर्ज की है। जुलाई से सितंबर 2026 के बीच सकल घरेलू उत्पाद (GDP) की यह वृद्धि पहली तिमाही के 7.8 प्रतिशत से भी ज़्यादा रही और विश्लेषकों के अनुमानों से ऊपर निकली।\n\nआधिकारिक आंकड़ों के मुताबिक इस दौरान नाममात्र वृद्धि 12.5 प्रतिशत रही, जबकि निवेश में 10.4 प्रतिशत की बढ़ोतरी हुई। हालांकि सरकारी खर्च में 0.9 प्रतिशत की गिरावट आई। यह वृद्धि भारतीय रिज़र्व बैंक के 7.2 प्रतिशत के अनुमान से भी बेहतर है, जिससे अर्थव्यवस्था की मज़बूत गति का संकेत मिलता है।",
+   "body_en": "India's economy grew by 7.9 per cent in the July-September 2026 quarter, the second quarter of financial year 2026-27. The growth was higher than the 7.8 per cent recorded in the first quarter and beat analysts' estimates, according to official data released on Monday.\n\nNominal growth stood at 12.5 per cent during the quarter, while investment grew by 10.4 per cent. Government spending, however, fell by 0.9 per cent. The figure also came in above the Reserve Bank of India's projection of 7.2 per cent, signalling that the economy's momentum remains strong.",
    "source": "The Hindu",
    "source_url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-1-2026/article71762597.ece",
+   "img": "https://indiabusinessjournal.com///website/images/featured_image/cdbd82b784f3321941552fb695a6eb751ceadeb4.jpg",
    "tags": [
-    "#Mazdoor",
-    "#RamlilaMaidan",
-    "#Delhi",
+    "#GDP",
+    "#IndianEconomy",
+    "#Arthvyavastha",
     "#TaazaKhabar"
    ],
-   "title_en": "Over one lakh workers expected at Ramlila Maidan rally today",
-   "title_hi": "रामलीला मैदान में आज मज़दूरों की बड़ी रैली, एक लाख से ज़्यादा लोग जुटने की उम्मीद",
-   "page": "khabar/2026-12-01-09-bharat-2.html"
+   "page": "khabar/2026-12-01-13-bharat-1.html"
   },
   {
-   "body_en": "The India Meteorological Department (IMD) has said that nights in most parts of the country are likely to stay warmer than normal this winter, with fewer cold wave days. The reason is what is being described as arguably the strongest El Nino in three decades.\n\nAccording to the department, minimum temperatures are expected to remain above normal across most parts of India between December 2026 and February 2027. The effect is likely to be felt in north India as well as in central and southern parts of the country.",
-   "body_hi": "भारत मौसम विज्ञान विभाग (IMD) ने कहा है कि इस बार सर्दियों में देश के ज़्यादातर हिस्सों में रातें सामान्य से गर्म रहेंगी और शीत लहर के दिन भी कम पड़ेंगे। इसकी वजह तीन दशक का सबसे मज़बूत अल नीनो माना जा रहा है।\n\nविभाग के मुताबिक दिसंबर 2026 से फरवरी 2027 के बीच न्यूनतम तापमान देश के अधिकांश हिस्सों में सामान्य से ऊपर रहने की संभावना है। इसका असर उत्तर भारत के साथ-साथ मध्य और दक्षिण भारत के मौसम पर भी दिख सकता है।",
+   "id": "2026-12-01-13-bharat-2",
    "cat": "bharat",
-   "id": "2026-12-01-09-bharat-3",
-   "img": "https://cf-img-a-in.tosshub.com/lingo/gnt/images/story/202601/696d855775ce4-weather-update-191353770-16x9.jpg?size=948:533",
-   "source": "Edex Live",
-   "source_url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-1-2026-headlines-business-sports-thought-word-gk",
+   "title_hi": "दिल्ली मतदाता सूची: चुनाव आयोग ने फॉर्म जमा करने की समय-सीमा 7 दिसंबर तक बढ़ाई",
+   "title_en": "Delhi electoral roll revision: Election Commission extends form deadline to December 7",
+   "body_hi": "भारत निर्वाचन आयोग ने दिल्ली में मतदाता सूची के विशेष गहन पुनरीक्षण (SIR) के तहत मसौदा सूची से बाहर किए गए मतदाताओं के लिए फॉर्म जमा करने की समय-सीमा बढ़ा दी है। अब ऐसे मतदाता 7 दिसंबर 2026 तक दोबारा छपे गणना फॉर्म और ज़रूरी दस्तावेज़ जमा कर सकेंगे।\n\nआयोग के कार्यक्रम के अनुसार दावों और आपत्तियों का निपटारा 15 दिसंबर तक किया जाएगा, और अंतिम मतदाता सूची 22 दिसंबर को प्रकाशित की जाएगी।",
+   "body_en": "The Election Commission of India has extended the deadline for electors excluded from the draft electoral roll in Delhi to submit reprinted enumeration forms and supporting documents. The revised deadline is now December 7, 2026, as part of the Special Intensive Revision (SIR) of the electoral roll.\n\nUnder the Commission's schedule, claims and objections will be disposed of by December 15, and the final electoral roll is scheduled to be published on December 22.",
+   "source": "Samata IAS Academy",
+   "source_url": "https://samataiasacademy.in/daily-current-affairs-1-december-2026/",
+   "img": "https://samataiasacademy.in/wp-content/uploads/2026/12/UPSC-Daily-Current-Affairs-scaled.jpg",
    "tags": [
-    "#Mausam",
-    "#ElNino",
-    "#Sardi",
+    "#DelhiSIR",
+    "#ElectionCommission",
+    "#MatdataSoochi",
     "#TaazaKhabar"
    ],
-   "title_en": "Warmer winter ahead as strongest El Nino in three decades sets in, says IMD",
-   "title_hi": "इस बार सर्दी कम सताएगी: तीन दशक का सबसे मज़बूत अल नीनो, रातें सामान्य से गर्म रहेंगी",
-   "page": "khabar/2026-12-01-09-bharat-3.html"
+   "page": "khabar/2026-12-01-13-bharat-2.html"
   },
   {
-   "body_en": "China and North Korea have announced that North Korean leader Kim Jong Un will undertake a state visit to China at the invitation of Chinese President Xi Jinping. The visit is being seen as an important step towards strengthening ties between the two countries.\n\nAnalysts say attention will also be on possible discussions between Xi Jinping and US President Donald Trump on the Korean peninsula around the time of the visit.",
-   "body_hi": "चीन और उत्तर कोरिया ने घोषणा की है कि उत्तर कोरियाई नेता किम जोंग उन चीन की राजकीय यात्रा पर जाएंगे। यह दौरा चीनी राष्ट्रपति शी जिनपिंग के निमंत्रण पर होगा। दोनों देशों के बीच संबंध मज़बूत करने की दिशा में इसे अहम कदम माना जा रहा है।\n\nविश्लेषकों का कहना है कि इस दौरे के दौरान कोरियाई प्रायद्वीप को लेकर शी जिनपिंग और अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के बीच संभावित बातचीत पर भी नज़र रहेगी।",
-   "cat": "duniya",
-   "id": "2026-12-01-09-duniya-1",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2019/01/f32667d0dacd4de98e3e8a13a909d10b_18.jpeg?resize=1200%2C675",
-   "source": "Business Standard",
-   "source_url": "https://www.business-standard.com/amp/world-news",
-   "tags": [
-    "#KimJongUn",
-    "#China",
-    "#NorthKorea",
-    "#WorldNews"
-   ],
-   "title_en": "Kim Jong Un to make state visit to China at Xi Jinping's invitation",
-   "title_hi": "किम जोंग उन चीन की राजकीय यात्रा पर जाएंगे, शी जिनपिंग के निमंत्रण पर होगा दौरा",
-   "page": "khabar/2026-12-01-09-duniya-1.html"
-  },
-  {
-   "body_en": "A powerful earthquake with a preliminary magnitude of 7.4 struck Alaska in the United States on Tuesday. The epicentre was reported near the Rat Islands region of southwestern Alaska.\n\nAccording to initial information, the quake struck in an area near the sea. Local authorities are monitoring the situation and assessing any damage.",
-   "body_hi": "अमेरिका के अलास्का राज्य में मंगलवार को 7.4 तीव्रता का शक्तिशाली भूकंप आया। भूकंप का केंद्र दक्षिण-पश्चिमी अलास्का के रैट द्वीप समूह के पास बताया गया है।\n\nशुरुआती जानकारी के मुताबिक यह भूकंप समुद्र के पास के इलाके में आया है। स्थानीय प्रशासन स्थिति पर नज़र रख रहा है और नुकसान का आकलन किया जा रहा है।",
-   "cat": "duniya",
-   "id": "2026-12-01-09-duniya-2",
-   "img": "https://jhelpern.edublogs.org/files/2018/01/42267706_303-2f2yted-rymtwv.jpg",
+   "id": "2026-12-01-13-bharat-3",
+   "cat": "bharat",
+   "title_hi": "NHAI ने हाईवे निर्माण पर सख्ती बढ़ाई, अनुमान से 30% कम बोली की होगी अनिवार्य जांच",
+   "title_en": "NHAI tightens highway construction norms, bids 30% below estimate to face mandatory scrutiny",
+   "body_hi": "राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) ने हाईवे निर्माण की गुणवत्ता सुनिश्चित करने के लिए सख्त कदम उठाए हैं। अब ऐसी परियोजना बोलियों की अनिवार्य जांच की जाएगी जो अनुमानित लागत से 30 प्रतिशत से ज़्यादा कम हों।\n\nप्राधिकरण का मानना है कि बेहद कम कीमत पर ठेके लेने से निर्माण की गुणवत्ता पर असर पड़ता है। नए नियमों का मकसद सड़कों के निर्माण में मानकों का पालन सुनिश्चित करना है।",
+   "body_en": "The National Highways Authority of India (NHAI) has introduced stricter measures to ensure the quality of highway construction projects. Project bids that are more than 30 per cent below the estimated cost will now face mandatory scrutiny.\n\nThe authority's move aims to check the practice of quoting abnormally low prices to win contracts, which can affect construction quality. The new rules are intended to ensure that standards are followed in road building.",
    "source": "Edex Live",
    "source_url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-1-2026-headlines-business-sports-thought-word-gk",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/02/20260216060434_NH-2.jpg",
    "tags": [
-    "#Alaska",
-    "#Earthquake",
-    "#Bhookamp",
-    "#WorldNews"
-   ],
-   "title_en": "Powerful 7.4 magnitude earthquake strikes southwestern Alaska",
-   "title_hi": "अलास्का में 7.4 तीव्रता का शक्तिशाली भूकंप, रैट द्वीप समूह के पास आया झटका",
-   "page": "khabar/2026-12-01-09-duniya-2.html"
-  },
-  {
-   "body_en": "A French appeals court has upheld the prison sentence of former President Nicolas Sarkozy in a case concerning Libyan financing of his presidential election campaign.\n\nThe ruling has stirred debate in French politics. Sarkozy is among the few former French presidents to have received a prison sentence from a court.",
-   "body_hi": "फ्रांस की एक अपील अदालत ने पूर्व राष्ट्रपति निकोलस सरकोज़ी की जेल की सज़ा को बरकरार रखा है। यह मामला उनके राष्ट्रपति चुनाव अभियान के लिए लीबिया से धन लेने के आरोपों से जुड़ा है।\n\nअदालत के इस फैसले के बाद फ्रांस की राजनीति में हलचल मच गई है। सरकोज़ी फ्रांस के उन चुनिंदा पूर्व राष्ट्रपतियों में शामिल हैं, जिन्हें अदालत से सज़ा मिली है।",
-   "cat": "duniya",
-   "id": "2026-12-01-09-duniya-3",
-   "img": "https://cassette.sphdigital.com.sg/image/straitstimes/cc3c522f12d22ab35948c1cd7c8052dd2106ad6053d62876e2457be89021d942",
-   "source": "The Straits Times",
-   "source_url": "https://www.straitstimes.com/world/europe/frances-sarkozy-found-guilty-of-illegal-campaign-financing-appeals-court-confirms",
-   "tags": [
-    "#Sarkozy",
-    "#France",
-    "#Court",
-    "#WorldNews"
-   ],
-   "title_en": "French court upholds former President Sarkozy's jail sentence",
-   "title_hi": "फ्रांस: पूर्व राष्ट्रपति सरकोज़ी की जेल की सज़ा बरकरार, अपील अदालत ने फैसला सुनाया",
-   "page": "khabar/2026-12-01-09-duniya-3.html"
-  },
-  {
-   "body_en": "India's defending world champion D Gukesh has suffered a second consecutive defeat at the World Chess Championship. Challenger Javokhir Sindarov of Uzbekistan won the sixth game in just 25 moves to take a 4-2 lead in the match.\n\nSindarov played a bold exchange sacrifice on move 13, which Magnus Carlsen described as 'modern chess'. Gukesh now trails by two points and will need wins in the coming games to fight his way back.",
-   "body_hi": "भारत के विश्व चैंपियन डी गुकेश को विश्व शतरंज चैंपियनशिप में लगातार दूसरी हार का सामना करना पड़ा है। उज़्बेकिस्तान के चैलेंजर जावोखिर सिंदारोव ने छठी बाज़ी सिर्फ 25 चालों में जीतकर मुकाबले में 4-2 की बढ़त बना ली है।\n\nसिंदारोव ने 13वीं चाल पर एक साहसिक बलिदान खेला, जिसे दिग्गज मैग्नस कार्लसन ने 'आधुनिक शतरंज' कहा। गुकेश अब मुकाबले में दो अंक पीछे हैं और वापसी के लिए उन्हें आने वाली बाज़ियों में जीत की ज़रूरत होगी।",
-   "cat": "khel",
-   "id": "2026-12-01-09-khel-1",
-   "img": "https://www.expresskerala.com/news/wp-content/uploads/2024/12/D-Gukesh.jpg",
-   "source": "Edex Live",
-   "source_url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-1-2026-headlines-business-sports-thought-word-gk",
-   "tags": [
-    "#Gukesh",
-    "#Chess",
-    "#WorldChampionship",
+    "#NHAI",
+    "#Highway",
+    "#SadakNirman",
     "#TaazaKhabar"
    ],
-   "title_en": "World Chess Championship: Gukesh loses Game 6, Sindarov leads 4-2",
-   "title_hi": "विश्व शतरंज चैंपियनशिप: गुकेश को छठी बाज़ी में भी हार, सिंदारोव 4-2 से आगे",
-   "page": "khabar/2026-12-01-09-khel-1.html"
+   "page": "khabar/2026-12-01-13-bharat-3.html"
   },
   {
-   "body_en": "South African all-rounder Marco Jansen has announced his retirement from the Indian Premier League with immediate effect. He said he will continue representing South Africa in international cricket and focus on his other commitments.\n\nJansen is known for his tall frame, fast bowling and handy lower-order batting. His decision could also affect team strategies ahead of the IPL auction.",
-   "body_hi": "दक्षिण अफ्रीका के ऑलराउंडर मार्को यानसन ने इंडियन प्रीमियर लीग (IPL) से तत्काल प्रभाव से संन्यास की घोषणा कर दी है। उन्होंने कहा है कि वह दक्षिण अफ्रीका के लिए अंतरराष्ट्रीय क्रिकेट खेलना जारी रखेंगे और अपनी अन्य प्रतिबद्धताओं पर ध्यान देंगे।\n\nयानसन अपनी लंबी कद-काठी, तेज़ गेंदबाज़ी और निचले क्रम की उपयोगी बल्लेबाज़ी के लिए जाने जाते हैं। उनके इस फैसले से IPL की नीलामी से पहले टीमों की रणनीति पर भी असर पड़ सकता है।",
-   "cat": "khel",
-   "id": "2026-12-01-09-khel-2",
-   "img": "https://cf-images.assettype.com/outlookindia/2026-10-29/sigaygop/Marco-Jansen-2.jpg?w=768&auto=format%2Ccompress&fit=max&format=webp&quality=75&dpr=1.0",
-   "source": "Edex Live",
-   "source_url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-1-2026-headlines-business-sports-thought-word-gk",
+   "id": "2026-12-01-13-duniya-1",
+   "cat": "duniya",
+   "title_hi": "स्पेन चुनाव: दक्षिणपंथी गठबंधन को बहुमत, प्रधानमंत्री सांचेज़ ने पार्टी नेता पद से इस्तीफा दिया",
+   "title_en": "Spain election: Right-wing bloc wins majority as PM Sanchez resigns as Socialist leader",
+   "body_hi": "स्पेन में 29 नवंबर को हुए आम चुनाव में रूढ़िवादी पीपुल्स पार्टी (PP) ने 350 सीटों वाली संसद में 132 सीटें जीतीं। चरम दक्षिणपंथी वॉक्स (52 सीटें) और UPN (2 सीटें) के साथ इस गठबंधन के पास 186 सीटें हो गईं, जो 176 के बहुमत से ज़्यादा है।\n\nहार के बाद प्रधानमंत्री पेड्रो सांचेज़ ने अपनी समाजवादी पार्टी के नेता पद से इस्तीफा दे दिया। उनकी पार्टी की सीटें घटकर 116 रह गईं। चुनाव में मतदान 79.52 प्रतिशत दर्ज किया गया।",
+   "body_en": "Spain's conservative People's Party (PP) won 132 of 350 seats in the general election held on November 29. Together with far-right Vox (52 seats) and UPN (2 seats), the bloc holds 186 seats — above the 176 needed for a majority in the lower house of Parliament.\n\nFollowing the defeat, Prime Minister Pedro Sanchez conceded and resigned as leader of the Socialist Party. His party's tally fell to 116 seats. Voter turnout in the election was 79.52 per cent.",
+   "source": "Saachi Baat",
+   "source_url": "https://saachibaat.com/international-news/international-world-news-01-december-2026/",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2023/07/11579391-1689329585.jpg?resize=1200%2C675",
    "tags": [
-    "#MarcoJansen",
-    "#IPL",
+    "#SpainElection",
+    "#PedroSanchez",
+    "#WorldNews"
+   ],
+   "page": "khabar/2026-12-01-13-duniya-1.html"
+  },
+  {
+   "id": "2026-12-01-13-duniya-2",
+   "cat": "duniya",
+   "title_hi": "अमेरिकी सेना ने कैरेबियन सागर में संदिग्ध नशा-तस्कर नाव उड़ाई, 6 लोगों की मौत",
+   "title_en": "US military blows up suspected drug boat in Caribbean Sea, 6 killed",
+   "body_hi": "अमेरिकी सेना ने कैरेबियन सागर में एक संदिग्ध नशा-तस्कर नाव पर हमला कर उसे नष्ट कर दिया, जिसमें 6 लोगों की मौत हो गई। अमेरिकी दक्षिणी कमान (SOUTHCOM) मध्य और दक्षिण अमेरिका में सैन्य सुरक्षा सहयोग और अभियानों की ज़िम्मेदारी संभालती है।\n\nयह कार्रवाई अमेरिका के समुद्र में नशा-तस्करी के खिलाफ चल रहे अभियान का हिस्सा है।",
+   "body_en": "The United States military blew up a suspected drug boat in the Caribbean Sea, killing six people on board. The US Southern Command (SOUTHCOM) is responsible for military security cooperation and contingency operations across Central America and South America.\n\nThe strike is part of the US campaign against drug trafficking at sea.",
+   "source": "Times Now",
+   "source_url": "https://www.timesnownews.com/world/amp",
+   "img": "https://images.timesnownews.com/photo/msid-94553609/94553609.jpg?quality=100",
+   "tags": [
+    "#USMilitary",
+    "#Caribbean",
+    "#DrugBoat",
+    "#WorldNews"
+   ],
+   "page": "khabar/2026-12-01-13-duniya-2.html"
+  },
+  {
+   "id": "2026-12-01-13-duniya-3",
+   "cat": "duniya",
+   "title_hi": "कनाडा में सरकार के नेटवर्क पर AI-सक्षम साइबर हमला, सार्वजनिक वेबसाइटें बंद हो सकती हैं",
+   "title_en": "Canada detects AI-enabled cyber intrusion on government networks, public websites may go offline",
+   "body_hi": "कनाडा ने अपने सरकारी नेटवर्क पर AI-सक्षम साइबर हमले का पता लगाया है। अधिकारियों के अनुसार खतरे को देखते हुए कुछ सार्वजनिक वेबसाइटों को अस्थायी रूप से बंद करना पड़ सकता है।\n\nयह घटना सरकारी प्रणालियों पर बढ़ते साइबर खतरों को दर्शाती है, जहां हमलावर अब कृत्रिम बुद्धिमत्ता का इस्तेमाल कर रहे हैं।",
+   "body_en": "Canada has detected an AI-enabled cyber intrusion on government networks, officials said on Tuesday. Public websites may have to be taken offline as a precaution while the threat is dealt with.\n\nThe incident highlights the growing cyber threat to government systems, with attackers now using artificial intelligence in their operations.",
+   "source": "Deccan Chronicle",
+   "source_url": "https://www.deccanchronicle.com/world",
+   "img": "https://files.mstd.ink/cache/preview_cards/images/002/126/140/original/df3c3993de3a9c14.webp",
+   "tags": [
+    "#Canada",
+    "#CyberAttack",
+    "#CyberSecurity",
+    "#WorldNews"
+   ],
+   "page": "khabar/2026-12-01-13-duniya-3.html"
+  },
+  {
+   "id": "2026-12-01-13-khel-1",
+   "cat": "khel",
+   "title_hi": "बारिश ने छीनी भारत की जीत, क्राइस्टचर्च टेस्ट ड्रॉ; सीरीज़ 0-0, WTC की राह मुश्किल हुई",
+   "title_en": "Rain denies India win as Christchurch Test ends in draw, series shared 0-0 and WTC race gets tougher",
+   "body_hi": "भारत और न्यूज़ीलैंड के बीच क्राइस्टचर्च में खेला गया दूसरा टेस्ट बारिश के कारण ड्रॉ हो गया। पांचवें दिन के पहले सत्र के बाद भारी बारिश ने आगे का खेल धुल दिया और 418 रन के लक्ष्य का पीछा कर रही भारतीय टीम 150/1 पर ही रुक गई।\n\nकेएल राहुल 62 और देवदत्त पडिक्कल 59 रन बनाकर नाबाद रहे और दोनों ने 107 रन की साझेदारी की। दोनों टेस्ट ड्रॉ होने से सीरीज़ 0-0 रही। इस नतीजे से भारत के विश्व टेस्ट चैंपियनशिप फाइनल की उम्मीदों को झटका लगा है — अब भारत 76 अंकों के साथ 48.72 प्रतिशत पर चौथे स्थान पर है।",
+   "body_en": "The second Test between India and New Zealand at Hagley Oval in Christchurch ended in a draw on Tuesday after rain washed out play on the fifth day. India were 150 for 1, chasing a record 418 for victory, when the showers arrived an hour into the first session and no further play was possible.\n\nKL Rahul remained unbeaten on 62 and Devdutt Padikkal on 59, the pair having shared an unbroken 107-run partnership. With both Tests drawn, the two-match series finished 0-0. The result hurt India's World Test Championship hopes — India now have 76 points and a percentage of 48.72, sitting fourth in the table.",
+   "source": "Deccan Herald",
+   "source_url": "https://www.deccanherald.com/sports/cricket/india-vs-new-zealand-rain-has-the-last-laugh-as-series-is-drawn-4237388",
+   "img": "https://media.assettype.com/deccanherald%2F2026-12-01%2Fndp95qmw%2FLatahm-gill.jpg?rect=0%2C47%2C4023%2C2112&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+   "tags": [
+    "#INDvsNZ",
     "#Cricket",
+    "#WTC",
     "#TaazaKhabar"
    ],
-   "title_en": "Marco Jansen announces retirement from the IPL",
-   "title_hi": "मार्को यानसन ने IPL से संन्यास लिया, दक्षिण अफ्रीका के लिए खेलना जारी रखेंगे",
-   "page": "khabar/2026-12-01-09-khel-2.html"
+   "page": "khabar/2026-12-01-13-khel-1.html"
   },
   {
-   "body_en": "The Tata Sons board on Monday approved, by a majority vote, a proposal to submit the company's listing implementation plan to the Reserve Bank of India (RBI). The move comes ahead of the December 11 compliance deadline under the upper-layer NBFC norms.\n\nTata Trusts chairman and nominee director Noel Tata voted against the resolution, with his dissent formally recorded. The resolution was passed after chairman N Chandrasekaran exercised his casting vote.",
-   "body_hi": "टाटा संस के बोर्ड ने सोमवार को कंपनी की लिस्टिंग की कार्यान्वयन योजना को भारतीय रिज़र्व बैंक (RBI) को सौंपने के प्रस्ताव को बहुमत से मंज़ूरी दे दी है। यह कदम 11 दिसंबर की समय-सीमा से पहले उठाया गया है, जो ऊपरी स्तर की गैर-बैंकिंग वित्तीय कंपनी के नियमों के तहत तय है।\n\nटाटा ट्रस्ट्स के अध्यक्ष और नामित निदेशक नोएल टाटा ने प्रस्ताव के खिलाफ मतदान किया और उनकी असहमति औपचारिक रूप से दर्ज की गई। अध्यक्ष एन चंद्रशेखरन के निर्णायक मत से प्रस्ताव पारित हुआ।",
-   "cat": "vyapar",
-   "id": "2026-12-01-09-vyapar-1",
-   "img": "https://im.rediff.com/money/2025/oct/10bombay-house-tata-sons-1.jpg",
-   "source": "The Hindu BusinessLine",
-   "source_url": "https://www.thehindubusinessline.com/incoming/bl-morning-report-top-business-amp-market-headlines-today-december-01-2026/article71762038.ece",
+   "id": "2026-12-01-13-khel-2",
+   "cat": "khel",
+   "title_hi": "कायरन पोलार्ड बने टी20 क्रिकेट के सबसे ज़्यादा रन बनाने वाले बल्लेबाज़, बटलर को पीछे छोड़ा",
+   "title_en": "Kieron Pollard becomes leading run-scorer in T20 cricket history, goes past Jos Buttler",
+   "body_hi": "वेस्टइंडीज़ के दिग्गज बल्लेबाज़ कायरन पोलार्ड टी20 क्रिकेट के इतिहास में सबसे ज़्यादा रन बनाने वाले खिलाड़ी बन गए हैं। उन्होंने अबू धाबी में ILT20 2026 के मुकाबले में अबू धाबी नाइट राइडर्स के खिलाफ खेलते हुए यह मुकाम हासिल किया।\n\nपोलार्ड ने सिर्फ पांच गेंदों पर नाबाद 25 रन बनाए, जिसमें चार छक्के शामिल थे, और अपने कुल टी20 रन 15,066 तक पहुंचा दिए। इस तरह उन्होंने जोस बटलर (15,062 रन) को पीछे छोड़ दिया।",
+   "body_en": "West Indies power-hitter Kieron Pollard has become the highest run-scorer in T20 cricket history. The MI Emirates batter achieved the milestone during an ILT20 2026 match against Abu Dhabi Knight Riders in Abu Dhabi on November 30.\n\nPollard smashed an unbeaten 25 runs from just five deliveries, hitting four sixes, to take his overall T20 tally to 15,066 runs. In doing so, he went past England's Jos Buttler, who has 15,062 runs.",
+   "source": "MyKhel",
+   "source_url": "https://www.mykhel.com/more-sports/december-1-sports-bulletin-rain-washes-out-christchurch-test-pollard-creates-t20-history-gukesh-s-460539.html",
+   "img": "https://e0.365dm.com/22/01/1600x900/skysports-kieron-pollard-t20-cricket_5657325.jpg?20220130212147",
    "tags": [
-    "#TataSons",
-    "#IPO",
-    "#RBI",
+    "#KieronPollard",
+    "#T20Cricket",
+    "#CricketRecord",
     "#TaazaKhabar"
    ],
-   "title_en": "Tata Sons board clears listing plan despite Noel Tata's dissent",
-   "title_hi": "टाटा संस के बोर्ड ने लिस्टिंग योजना को मंज़ूरी दी, नोएल टाटा ने जताया विरोध",
-   "page": "khabar/2026-12-01-09-vyapar-1.html"
+   "page": "khabar/2026-12-01-13-khel-2.html"
   },
   {
-   "body_en": "The Adani Group plans a major expansion into nuclear energy and commercial aircraft manufacturing. Chairman Gautam Adani has announced investments of over Rs 2.5 lakh crore in nuclear projects and Rs 12 lakh crore across businesses over the next five to six years.\n\nThe announcement comes at a time when India's energy demand is rising fast and the role of the private sector is being widely discussed. The move is expected to bring fresh activity to the energy and aviation sectors.",
-   "body_hi": "अदाणी समूह परमाणु ऊर्जा और वाणिज्यिक विमान निर्माण के क्षेत्र में बड़ा विस्तार करने की योजना बना रहा है। समूह के अध्यक्ष गौतम अदाणी ने परमाणु परियोजनाओं में ₹2.5 लाख करोड़ से ज़्यादा और अगले पांच से छह साल में विभिन्न कारोबारों में कुल ₹12 लाख करोड़ के निवेश की घोषणा की है।\n\nयह घोषणा ऐसे समय में आई है जब भारत में ऊर्जा की मांग तेज़ी से बढ़ रही है और निजी क्षेत्र की भूमिका पर चर्चा चल रही है। समूह के इस कदम से ऊर्जा और विमानन क्षेत्र में नई गतिविधियों की उम्मीद है।",
+   "id": "2026-12-01-13-vyapar-1",
    "cat": "vyapar",
-   "id": "2026-12-01-09-vyapar-2",
-   "img": "https://static.thelallantop.com/images/post/202512/1766154112890_1200x675_(52).webp",
-   "source": "The Hindu BusinessLine",
-   "source_url": "https://www.thehindubusinessline.com/incoming/bl-morning-report-top-business-amp-market-headlines-today-december-01-2026/article71762038.ece",
+   "title_hi": "सेंसेक्स 721 अंक गिरा, निफ्टी 25,900 से नीचे; नवंबर की रिकॉर्ड रैली के बाद मुनाफावसूली",
+   "title_en": "Sensex falls 721 points, Nifty slips below 25,900 as investors book profits after record November",
+   "body_hi": "भारतीय शेयर बाज़ार में मंगलवार को गिरावट रही। दोपहर तक सेंसेक्स 721 अंक गिरकर 84,299.83 पर और निफ्टी 264.60 अंक गिरकर 25,885.95 पर कारोबार कर रहा था। निवेशकों ने नवंबर की रिकॉर्ड रैली के बाद मुनाफा बुक किया।\n\nसोमवार को सेंसेक्स 1,681 अंक चढ़कर 11 महीने के उच्च स्तर पर बंद हुआ था। बाज़ार पर इस हफ्ते भारतीय रिज़र्व बैंक की मौद्रिक नीति समिति की बैठक (2 से 4 दिसंबर) का भी असर दिख रहा है, जिसमें ब्याज़ दर बढ़ने की संभावना जताई जा रही है। ब्रेंट कच्चा तेल 92 डॉलर प्रति बैरल के करीब रहा, जबकि रुपया डॉलर के मुकाबले 91.83 पर मज़बूत रहा।",
+   "body_en": "Indian equity markets declined on Tuesday as investors booked profits after November's record rally. By noon, the Sensex had slumped 721.19 points to 84,299.83, while the Nifty 50 shed 264.60 points to 25,885.95.\n\nOn Monday, the Sensex had jumped 1,681 points to an 11-month high. Markets are also cautious ahead of the Reserve Bank of India's Monetary Policy Committee meeting from December 2 to 4, where a rate hike is expected. Brent crude traded near 92 US dollars a barrel, while the rupee strengthened to 91.83 against the dollar.",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/news/business/markets/sensex-falls-200-pts-nifty-near-26-000-profit-booking-among-key-factors-behind-market-decline-14092347.html",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/11/20261121025213_sensex_nifty_sensexdown.jpg",
    "tags": [
-    "#Adani",
-    "#NuclearEnergy",
-    "#Nivesh",
+    "#Sensex",
+    "#ShareBazaar",
+    "#StockMarket",
     "#TaazaKhabar"
    ],
-   "title_en": "Adani Group to enter nuclear energy with over Rs 2.5 lakh crore investment",
-   "title_hi": "अदाणी समूह परमाणु ऊर्जा में उतरेगा, ₹2.5 लाख करोड़ का निवेश; विमान निर्माण में भी कदम",
-   "page": "khabar/2026-12-01-09-vyapar-2.html"
+   "page": "khabar/2026-12-01-13-vyapar-1.html"
+  },
+  {
+   "id": "2026-12-01-13-vyapar-2",
+   "cat": "vyapar",
+   "title_hi": "UPI ने नवंबर में रचा रिकॉर्ड, 24.72 अरब लेन-देन हुए",
+   "title_en": "UPI processes record 24.72 billion transactions in November",
+   "body_hi": "भारत की डिजिटल भुगतान व्यवस्था UPI ने नवंबर 2026 में नया रिकॉर्ड बनाया। इस महीने UPI के ज़रिए कुल 24.72 अरब लेन-देन हुए, जो अब तक का सबसे ऊंचा आंकड़ा है।\n\nविशेषज्ञों के मुताबिक UPI की अगली वृद्धि ग्रामीण भारत में डिजिटल भुगतान के विस्तार और छोटे व्यापारियों को जोड़ने से आएगी। क्रेडिट-ऑन-UPI भी भुगतान व्यवस्था के विकास का अगला चरण माना जा रहा है।",
+   "body_en": "India's Unified Payments Interface (UPI) set a new record in November 2026, processing 24.72 billion transactions during the month — the highest ever.\n\nAccording to industry voices, UPI's next phase of growth lies in expanding digital payments to rural India and empowering small merchants. Credit on UPI is also seen as the next driver of growth for the payments system.",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-december-2026/article71761799.ece",
+   "img": "https://inc42.com/cdn-cgi/image/quality=75/https://asset.inc42.com/2024/02/UPI-Web.jpg",
+   "tags": [
+    "#UPI",
+    "#DigitalPayment",
+    "#Fintech",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-01-13-vyapar-2.html"
   }
  ]
 }
