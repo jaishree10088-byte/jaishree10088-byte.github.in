@@ -1,185 +1,186 @@
 {
- "edition": "मंगलवार, 1 दिसंबर 2026 — दोपहर 1 बजे",
- "updated_at": "2026-12-01T13:00:00+05:30",
+ "edition": "मंगलवार, 1 दिसंबर 2026 — शाम 5 बजे",
+ "updated_at": "2026-12-01T17:00:00+05:30",
  "stories": [
   {
-   "id": "2026-12-01-13-bharat-1",
+   "body_en": "Voting on the delimitation-linked Constitution amendment Bills will be taken up in the Lok Sabha at 4 pm on Tuesday, Parliamentary Affairs Minister Kiren Rijiju announced after a discussion that ran late into the night on the first day of the special session. Fourteen hours have been allotted for the debate on the Bills, which propose raising the maximum strength of the Lok Sabha from 550 to 850 seats and rolling out women's reservation by 2029.\n\nHome Minister Amit Shah told the House that the share of seats for states will continue to be based on the 1971 census till 2051. He thanked leaders including DMK's M K Stalin and NCP(SP)'s Sharad Pawar for supporting the Bills. During the debate, two RJD MPs tore up copies of the proposed Bill inside the House, while the Opposition accused the government of prioritising delimitation over vacant jobs.",
+   "body_hi": "लोकसभा में परिसीमन से जुड़े संविधान संशोधन विधेयकों पर मंगलवार शाम 4 बजे मतदान होगा। संसदीय कार्य मंत्री किरेन रिजिजू ने बताया कि विशेष सत्र के पहले दिन देर रात तक चली चर्चा के बाद मतदान का समय तय किया गया है। इन विधेयकों पर चर्चा के लिए 14 घंटे का समय रखा गया है। संविधान (132वां संशोधन) विधेयक में लोकसभा की अधिकतम सदस्य संख्या 550 से बढ़ाकर 850 करने और 2029 तक महिला आरक्षण लागू करने का प्रस्ताव है।\n\nगृह मंत्री अमित शाह ने सदन में कहा कि राज्यों के बीच सीटों का बंटवारा 1971 की जनगणना के आधार पर 2051 तक जारी रहेगा। उन्होंने विधेयक का समर्थन करने के लिए डीएमके के एम के स्टालिन और एनसीपी (एसपी) के शरद पवार समेत कई नेताओं का आभार जताया। चर्चा के दौरान राजद के दो सांसदों ने सदन में विधेयक की प्रतियां फाड़ दीं, जबकि विपक्ष ने सरकार पर खाली पदों की बजाय परिसीमन को तरजीह देने का आरोप लगाया।",
    "cat": "bharat",
-   "title_hi": "भारत की अर्थव्यवस्था जुलाई-सितंबर तिमाही में 7.9% बढ़ी, अनुमान से बेहतर प्रदर्शन",
-   "title_en": "India's economy grows 7.9% in July-September quarter, beats estimates",
-   "body_hi": "भारत की अर्थव्यवस्था ने वित्त वर्ष 2026-27 की दूसरी तिमाही में 7.9 प्रतिशत की रफ्तार से बढ़ोतरी दर्ज की है। जुलाई से सितंबर 2026 के बीच सकल घरेलू उत्पाद (GDP) की यह वृद्धि पहली तिमाही के 7.8 प्रतिशत से भी ज़्यादा रही और विश्लेषकों के अनुमानों से ऊपर निकली।\n\nआधिकारिक आंकड़ों के मुताबिक इस दौरान नाममात्र वृद्धि 12.5 प्रतिशत रही, जबकि निवेश में 10.4 प्रतिशत की बढ़ोतरी हुई। हालांकि सरकारी खर्च में 0.9 प्रतिशत की गिरावट आई। यह वृद्धि भारतीय रिज़र्व बैंक के 7.2 प्रतिशत के अनुमान से भी बेहतर है, जिससे अर्थव्यवस्था की मज़बूत गति का संकेत मिलता है।",
-   "body_en": "India's economy grew by 7.9 per cent in the July-September 2026 quarter, the second quarter of financial year 2026-27. The growth was higher than the 7.8 per cent recorded in the first quarter and beat analysts' estimates, according to official data released on Monday.\n\nNominal growth stood at 12.5 per cent during the quarter, while investment grew by 10.4 per cent. Government spending, however, fell by 0.9 per cent. The figure also came in above the Reserve Bank of India's projection of 7.2 per cent, signalling that the economy's momentum remains strong.",
+   "id": "2026-12-01-17-bharat-1",
+   "img": "https://bl-i.thgim.com/public/incoming/1itw73/article71763849.ece/alternates/LANDSCAPE_1200/TH30-Sobhana-GoGOGGSC9VS.5.jpg.jpg",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/news/parliament-delimitation-bill-session-live-updates-december-01/article71763861.ece",
+   "tags": [
+    "#Delimitation",
+    "#LokSabha",
+    "#Parliament",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Lok Sabha to vote on Delimitation Bills at 4 pm today; seat share frozen on 1971 census till 2051",
+   "title_hi": "परिसीमन विधेयक पर लोकसभा में आज शाम 4 बजे मतदान, 1971 की जनगणना पर सीट बंटवारा 2051 तक",
+   "page": "khabar/2026-12-01-17-bharat-1.html"
+  },
+  {
+   "body_en": "The Tata Sons board on Monday approved, by a majority vote, a proposal to submit the company's listing implementation plan to the Reserve Bank of India (RBI), setting the stage for the long-awaited listing of the holding company of the Tata group. Chairman N Chandrasekaran used his casting vote to carry the resolution, while Tata Trusts chairman Noel Tata voted against it and his dissent was formally recorded.\n\nThe board also rejected Noel Tata's alternative restructuring plan, which proposed merging Tata Electronics Systems Solutions and Tata Consulting Engineers with Tata Sons to avoid the listing requirement. The board felt the plan lacked business viability. Separately, it approved a capital infusion of Rs 11,500 crore into Air India and agreed to address the liquidity needs of the Shapoorji Pallonji Group. The decisions remain subject to final court orders, with the Bombay High Court set to hear the matter on January 21.",
+   "body_hi": "टाटा संस के बोर्ड ने सोमवार को बहुमत से कंपनी की लिस्टिंग कार्यान्वयन योजना भारतीय रिज़र्व बैंक (RBI) को सौंपने के प्रस्ताव को मंज़ूरी दे दी। इससे टाटा समूह की होल्डिंग कंपनी की बहुप्रतीक्षित लिस्टिंग की प्रक्रिया आगे बढ़ेगी। चेयरमैन एन चंद्रशेखरन ने अपने निर्णायक मत (कास्टिंग वोट) से प्रस्ताव पारित कराया, जबकि टाटा ट्रस्ट्स के चेयरमैन नोएल टाटा ने इसके खिलाफ मतदान किया और उनकी असहमति औपचारिक रूप से दर्ज की गई।\n\nबोर्ड ने नोएल टाटा के वैकल्पिक पुनर्गठन प्रस्ताव को भी खारिज कर दिया, जिसमें लिस्टिंग की ज़रूरत से बचने के लिए टाटा इलेक्ट्रॉनिक्स सिस्टम्स सॉल्यूशंस और टाटा कंसल्टिंग इंजीनियर्स का टाटा संस में विलय करने की बात थी। बोर्ड का मानना था कि इस योजना में व्यावसायिक व्यवहार्यता नहीं है। बोर्ड ने एयर इंडिया में 11,500 करोड़ रुपये की पूंजी डालने और शापूरजी पल्लोनजी समूह की तरलता की ज़रूरतों को पूरा करने पर भी सहमति जताई। ये फैसले अंतिम अदालती आदेशों के अधीन हैं; बॉम्बे हाई कोर्ट 21 जनवरी को इस मामले की सुनवाई करेगा।",
+   "cat": "bharat",
+   "id": "2026-12-01-17-bharat-2",
+   "img": "https://th-i.thgim.com/public/incoming/fl1858/article71762209.ece/alternates/LANDSCAPE_1200/PTI11_30_2026_000310A.jpg",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece",
+   "tags": [
+    "#TataSons",
+    "#IPO",
+    "#RBI",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Tata Sons board clears listing plan, rejects Noel Tata's restructuring proposal",
+   "title_hi": "टाटा संस बोर्ड ने लिस्टिंग योजना को मंज़ूरी दी, नोएल टाटा का पुनर्गठन प्रस्ताव खारिज",
+   "page": "khabar/2026-12-01-17-bharat-2.html"
+  },
+  {
+   "body_en": "More than one lakh workers from across the country reached Ramlila Maidan in Delhi on Tuesday for a nationwide mobilisation organised by the Centre of Indian Trade Unions (CITU). The Delhi Police granted permission for the rally at Ramlila Maidan but barred any march or procession outside the venue or anywhere in Central Delhi.\n\nThe workers had converged on the capital to press their demands before Parliament, which is in the middle of a special session. The police permission, granted on Monday, allows the gathering at the Maidan while keeping the march to Parliament off the table.",
+   "body_hi": "देश भर से एक लाख से ज़्यादा मज़दूर मंगलवार को दिल्ली के रामलीला मैदान पहुंचे। सेंटर ऑफ इंडियन ट्रेड यूनियंस (CITU) के आह्वान पर यह राष्ट्रव्यापी जुटान संसद के विशेष सत्र के बीच अपनी मांगों को लेकर आयोजित की गई। दिल्ली पुलिस ने रामलीला मैदान में रैली की इजाज़त दी, लेकिन मैदान के बाहर या मध्य दिल्ली में कहीं भी मार्च या जुलूस निकालने पर रोक लगा दी।\n\nपुलिस की यह अनुमति सोमवार को दी गई थी। इसके तहत मज़दूर मैदान में इकट्ठा हो सकते हैं, लेकिन संसद तक मार्च नहीं निकाल सकते।",
+   "cat": "bharat",
+   "id": "2026-12-01-17-bharat-3",
+   "img": "https://th-i.thgim.com/public/incoming/on99q1/article71763563.ece/alternates/LANDSCAPE_1200/CITU%20meeting.jpeg",
    "source": "The Hindu",
    "source_url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-1-2026/article71762597.ece",
-   "img": "https://indiabusinessjournal.com///website/images/featured_image/cdbd82b784f3321941552fb695a6eb751ceadeb4.jpg",
    "tags": [
-    "#GDP",
-    "#IndianEconomy",
-    "#Arthvyavastha",
+    "#MazdoorRally",
+    "#RamlilaMaidan",
+    "#CITU",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-01-13-bharat-1.html"
+   "title_en": "Over one lakh workers reach Ramlila Maidan; police bar march to Parliament",
+   "title_hi": "एक लाख से ज़्यादा मज़दूर रामलीला मैदान पहुंचे, संसद तक मार्च की इजाज़त नहीं",
+   "page": "khabar/2026-12-01-17-bharat-3.html"
   },
   {
-   "id": "2026-12-01-13-bharat-2",
-   "cat": "bharat",
-   "title_hi": "दिल्ली मतदाता सूची: चुनाव आयोग ने फॉर्म जमा करने की समय-सीमा 7 दिसंबर तक बढ़ाई",
-   "title_en": "Delhi electoral roll revision: Election Commission extends form deadline to December 7",
-   "body_hi": "भारत निर्वाचन आयोग ने दिल्ली में मतदाता सूची के विशेष गहन पुनरीक्षण (SIR) के तहत मसौदा सूची से बाहर किए गए मतदाताओं के लिए फॉर्म जमा करने की समय-सीमा बढ़ा दी है। अब ऐसे मतदाता 7 दिसंबर 2026 तक दोबारा छपे गणना फॉर्म और ज़रूरी दस्तावेज़ जमा कर सकेंगे।\n\nआयोग के कार्यक्रम के अनुसार दावों और आपत्तियों का निपटारा 15 दिसंबर तक किया जाएगा, और अंतिम मतदाता सूची 22 दिसंबर को प्रकाशित की जाएगी।",
-   "body_en": "The Election Commission of India has extended the deadline for electors excluded from the draft electoral roll in Delhi to submit reprinted enumeration forms and supporting documents. The revised deadline is now December 7, 2026, as part of the Special Intensive Revision (SIR) of the electoral roll.\n\nUnder the Commission's schedule, claims and objections will be disposed of by December 15, and the final electoral roll is scheduled to be published on December 22.",
-   "source": "Samata IAS Academy",
-   "source_url": "https://samataiasacademy.in/daily-current-affairs-1-december-2026/",
-   "img": "https://samataiasacademy.in/wp-content/uploads/2026/12/UPSC-Daily-Current-Affairs-scaled.jpg",
-   "tags": [
-    "#DelhiSIR",
-    "#ElectionCommission",
-    "#MatdataSoochi",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-01-13-bharat-2.html"
-  },
-  {
-   "id": "2026-12-01-13-bharat-3",
-   "cat": "bharat",
-   "title_hi": "NHAI ने हाईवे निर्माण पर सख्ती बढ़ाई, अनुमान से 30% कम बोली की होगी अनिवार्य जांच",
-   "title_en": "NHAI tightens highway construction norms, bids 30% below estimate to face mandatory scrutiny",
-   "body_hi": "राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) ने हाईवे निर्माण की गुणवत्ता सुनिश्चित करने के लिए सख्त कदम उठाए हैं। अब ऐसी परियोजना बोलियों की अनिवार्य जांच की जाएगी जो अनुमानित लागत से 30 प्रतिशत से ज़्यादा कम हों।\n\nप्राधिकरण का मानना है कि बेहद कम कीमत पर ठेके लेने से निर्माण की गुणवत्ता पर असर पड़ता है। नए नियमों का मकसद सड़कों के निर्माण में मानकों का पालन सुनिश्चित करना है।",
-   "body_en": "The National Highways Authority of India (NHAI) has introduced stricter measures to ensure the quality of highway construction projects. Project bids that are more than 30 per cent below the estimated cost will now face mandatory scrutiny.\n\nThe authority's move aims to check the practice of quoting abnormally low prices to win contracts, which can affect construction quality. The new rules are intended to ensure that standards are followed in road building.",
-   "source": "Edex Live",
-   "source_url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-1-2026-headlines-business-sports-thought-word-gk",
-   "img": "https://images.moneycontrol.com/static-mcnews/2026/02/20260216060434_NH-2.jpg",
-   "tags": [
-    "#NHAI",
-    "#Highway",
-    "#SadakNirman",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-01-13-bharat-3.html"
-  },
-  {
-   "id": "2026-12-01-13-duniya-1",
+   "body_en": "North Korean leader Kim Jong Un arrived in Beijing on Tuesday afternoon for his first state visit to China, travelling by his personal armoured train. Chinese President Xi Jinping hosted a welcome ceremony for Kim, followed by talks between the two leaders on bilateral relations and issues of mutual interest, according to China's Xinhua news agency.\n\nThe visit comes weeks after Kim snubbed US President Donald Trump's overtures to resume face-to-face talks, and less than two weeks after Xi hosted Trump and Russia's Vladimir Putin for three-way talks in Shenzhen. Analysts say Kim is likely to use Xi as an intermediary to gauge the conditions under which the US would be willing to negotiate with North Korea. It is Kim's seventh trip to China since assuming power in 2011.",
+   "body_hi": "उत्तर कोरिया के नेता किम जोंग उन मंगलवार दोपहर अपनी पहली राजकीय यात्रा पर बीजिंग पहुंचे। वे अपनी निजी बख्तरबंद ट्रेन से चीन आए। चीन के राष्ट्रपति शी जिनपिंग ने उनके लिए स्वागत समारोह आयोजित किया, जिसके बाद दोनों नेताओं के बीच द्विपक्षीय संबंधों और साझा हितों के मुद्दों पर बातचीत हुई।\n\nयह यात्रा ऐसे समय हो रही है जब कुछ हफ्ते पहले ही किम ने अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के आमने-सामने बातचीत के प्रस्ताव को ठंडा जवाब दिया था। इससे दो हफ्ते से भी कम समय पहले शी ने शेनझेन में ट्रंप और रूस के राष्ट्रपति व्लादिमीर पुतिन के साथ त्रिपक्षीय बातचीत की मेज़बानी की थी। विश्लेषकों का कहना है कि किम, शी के ज़रिए यह जानना चाहेंगे कि अमेरिका उत्तर कोरिया से बातचीत के लिए किन शर्तों पर तैयार होगा। 2011 में सत्ता संभालने के बाद से यह किम की चीन की सातवीं यात्रा है।",
    "cat": "duniya",
-   "title_hi": "स्पेन चुनाव: दक्षिणपंथी गठबंधन को बहुमत, प्रधानमंत्री सांचेज़ ने पार्टी नेता पद से इस्तीफा दिया",
-   "title_en": "Spain election: Right-wing bloc wins majority as PM Sanchez resigns as Socialist leader",
-   "body_hi": "स्पेन में 29 नवंबर को हुए आम चुनाव में रूढ़िवादी पीपुल्स पार्टी (PP) ने 350 सीटों वाली संसद में 132 सीटें जीतीं। चरम दक्षिणपंथी वॉक्स (52 सीटें) और UPN (2 सीटें) के साथ इस गठबंधन के पास 186 सीटें हो गईं, जो 176 के बहुमत से ज़्यादा है।\n\nहार के बाद प्रधानमंत्री पेड्रो सांचेज़ ने अपनी समाजवादी पार्टी के नेता पद से इस्तीफा दे दिया। उनकी पार्टी की सीटें घटकर 116 रह गईं। चुनाव में मतदान 79.52 प्रतिशत दर्ज किया गया।",
-   "body_en": "Spain's conservative People's Party (PP) won 132 of 350 seats in the general election held on November 29. Together with far-right Vox (52 seats) and UPN (2 seats), the bloc holds 186 seats — above the 176 needed for a majority in the lower house of Parliament.\n\nFollowing the defeat, Prime Minister Pedro Sanchez conceded and resigned as leader of the Socialist Party. His party's tally fell to 116 seats. Voter turnout in the election was 79.52 per cent.",
-   "source": "Saachi Baat",
-   "source_url": "https://saachibaat.com/international-news/international-world-news-01-december-2026/",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2023/07/11579391-1689329585.jpg?resize=1200%2C675",
+   "id": "2026-12-01-17-duniya-1",
+   "img": "https://img8.yna.co.kr/etc/inner/EN/2026/12/01/AEN20261201000357315_07_i_P4.jpg",
+   "source": "Yonhap News Agency",
+   "source_url": "https://en.yna.co.kr/view/AEN20261201000357315",
    "tags": [
-    "#SpainElection",
-    "#PedroSanchez",
+    "#KimJongUn",
+    "#XiJinping",
+    "#China",
     "#WorldNews"
    ],
-   "page": "khabar/2026-12-01-13-duniya-1.html"
+   "title_en": "Kim Jong Un arrives in Beijing on first state visit, holds talks with Xi Jinping",
+   "title_hi": "किम जोंग उन पहली राजकीय यात्रा पर बीजिंग पहुंचे, शी जिनपिंग से बातचीत",
+   "page": "khabar/2026-12-01-17-duniya-1.html"
   },
   {
-   "id": "2026-12-01-13-duniya-2",
+   "body_en": "Bangladesh witnessed a fresh wave of arson and crude bomb attacks early on Tuesday, with three coaches of an intercity train and five parked buses set ablaze in separate incidents. Three coaches of the Simanta Express, running on the Khulna-Chilahati route, were gutted after unidentified miscreants set fire to the train at Khulna's old railway station around 1:45 am. Firefighters brought the blaze under control by 2:50 am.\n\nIn Dhaka, five buses parked in the Beribadh area were set on fire, four of them belonging to Manarat International University. A crude bomb also exploded on the premises of the Sylhet District and Sessions Judge Court. The attacks come amid escalating unrest, with at least 22 districts witnessing political violence, arson and bomb explosions over the last two days. Police data cited by local media says 114 vehicles were set on fire and crude bomb explosions were recorded at 132 locations between November 7 and 29.",
+   "body_hi": "बांग्लादेश में मंगलवार तड़के आगज़नी और देसी बम हमलों की नई लहर देखी गई। खुलना में एक इंटरसिटी ट्रेन के तीन डिब्बे और ढाका में खड़ी पांच बसें अलग-अलग घटनाओं में जला दी गईं। खुलना-चिलाहाटी मार्ग पर चलने वाली सीमांत एक्सप्रेस के तीन डिब्बों में रात करीब 1:45 बजे खुलना के पुराने रेलवे स्टेशन पर अज्ञात बदमाशों ने आग लगा दी। दमकल कर्मियों ने सुबह 2:50 बजे तक आग पर काबू पा लिया।\n\nढाका के बेरीबांध इलाके में खड़ी पांच बसों में आग लगा दी गई, जिनमें से चार मनारत इंटरनेशनल यूनिवर्सिटी की थीं। सिलहट जिला एवं सत्र न्यायाधीश अदालत परिसर में भी एक देसी बम फटा। ये हमले बढ़ती अशांति के बीच हुए हैं — पिछले दो दिनों में कम से कम 22 ज़िलों में राजनीतिक हिंसा, आगज़नी और बम विस्फोट दर्ज किए गए हैं। स्थानीय मीडिया के हवाले से पुलिस आंकड़ों के अनुसार 7 से 29 नवंबर के बीच 114 वाहन जलाए गए और 132 जगहों पर देसी बम विस्फोट हुए।",
    "cat": "duniya",
-   "title_hi": "अमेरिकी सेना ने कैरेबियन सागर में संदिग्ध नशा-तस्कर नाव उड़ाई, 6 लोगों की मौत",
-   "title_en": "US military blows up suspected drug boat in Caribbean Sea, 6 killed",
-   "body_hi": "अमेरिकी सेना ने कैरेबियन सागर में एक संदिग्ध नशा-तस्कर नाव पर हमला कर उसे नष्ट कर दिया, जिसमें 6 लोगों की मौत हो गई। अमेरिकी दक्षिणी कमान (SOUTHCOM) मध्य और दक्षिण अमेरिका में सैन्य सुरक्षा सहयोग और अभियानों की ज़िम्मेदारी संभालती है।\n\nयह कार्रवाई अमेरिका के समुद्र में नशा-तस्करी के खिलाफ चल रहे अभियान का हिस्सा है।",
-   "body_en": "The United States military blew up a suspected drug boat in the Caribbean Sea, killing six people on board. The US Southern Command (SOUTHCOM) is responsible for military security cooperation and contingency operations across Central America and South America.\n\nThe strike is part of the US campaign against drug trafficking at sea.",
-   "source": "Times Now",
-   "source_url": "https://www.timesnownews.com/world/amp",
-   "img": "https://images.timesnownews.com/photo/msid-94553609/94553609.jpg?quality=100",
+   "id": "2026-12-01-17-duniya-2",
+   "img": "https://theasianobserver.com/wp-content/uploads/2026/12/images-45.jpg",
+   "source": "The Asian Observer",
+   "source_url": "https://theasianobserver.com/bangladesh-witnesses-new-spate-of-arson-bombings-and-transport-attacks/",
    "tags": [
-    "#USMilitary",
-    "#Caribbean",
-    "#DrugBoat",
+    "#Bangladesh",
+    "#Arson",
+    "#Dhaka",
     "#WorldNews"
    ],
-   "page": "khabar/2026-12-01-13-duniya-2.html"
+   "title_en": "Fresh arson wave in Bangladesh: three train coaches and five buses set ablaze",
+   "title_hi": "बांग्लादेश में आगज़नी की नई लहर: ट्रेन के तीन डिब्बे और पांच बसें जलाई गईं",
+   "page": "khabar/2026-12-01-17-duniya-2.html"
   },
   {
-   "id": "2026-12-01-13-duniya-3",
+   "body_en": "A Houthi missile attack killed 60 Yemeni soldiers and wounded more than 150, in a major strike reported from West Asia on Tuesday. The attack targeted Yemeni forces and caused heavy casualties in a single strike.\n\nThe strike comes at a time when tensions across West Asia remain high, with several flashpoints active across the region. The heavy toll makes it one of the deadliest single attacks on Yemeni government forces in recent months.",
+   "body_hi": "यमन में हूती मिसाइल हमले में 60 यमनी सैनिक मारे गए और 150 से ज़्यादा घायल हो गए। मंगलवार को पश्चिम एशिया से सामने आए इस बड़े हमले में एक ही झटके में भारी जान-माल का नुकसान हुआ।\n\nयह हमला ऐसे समय हुआ है जब पूरे पश्चिम एशिया में तनाव पहले से बढ़ा हुआ है और क्षेत्र के कई हिस्सों में टकराव जारी है। इतनी बड़ी संख्या में हताहतों के साथ यह हाल के महीनों में यमनी सरकारी बलों पर हुए सबसे घातक हमलों में से एक है।",
    "cat": "duniya",
-   "title_hi": "कनाडा में सरकार के नेटवर्क पर AI-सक्षम साइबर हमला, सार्वजनिक वेबसाइटें बंद हो सकती हैं",
-   "title_en": "Canada detects AI-enabled cyber intrusion on government networks, public websites may go offline",
-   "body_hi": "कनाडा ने अपने सरकारी नेटवर्क पर AI-सक्षम साइबर हमले का पता लगाया है। अधिकारियों के अनुसार खतरे को देखते हुए कुछ सार्वजनिक वेबसाइटों को अस्थायी रूप से बंद करना पड़ सकता है।\n\nयह घटना सरकारी प्रणालियों पर बढ़ते साइबर खतरों को दर्शाती है, जहां हमलावर अब कृत्रिम बुद्धिमत्ता का इस्तेमाल कर रहे हैं।",
-   "body_en": "Canada has detected an AI-enabled cyber intrusion on government networks, officials said on Tuesday. Public websites may have to be taken offline as a precaution while the threat is dealt with.\n\nThe incident highlights the growing cyber threat to government systems, with attackers now using artificial intelligence in their operations.",
+   "id": "2026-12-01-17-duniya-3",
+   "img": "https://gccnews24.com/upload/blog/2026/09/17/_Yemens_Houthi.jpg",
    "source": "Deccan Chronicle",
    "source_url": "https://www.deccanchronicle.com/world",
-   "img": "https://files.mstd.ink/cache/preview_cards/images/002/126/140/original/df3c3993de3a9c14.webp",
    "tags": [
-    "#Canada",
-    "#CyberAttack",
-    "#CyberSecurity",
+    "#Yemen",
+    "#Houthi",
+    "#WestAsia",
     "#WorldNews"
    ],
-   "page": "khabar/2026-12-01-13-duniya-3.html"
+   "title_en": "Houthi missile attack kills 60 Yemeni soldiers, wounds over 150",
+   "title_hi": "हूती मिसाइल हमले में यमन के 60 सैनिक मारे गए, 150 से ज़्यादा घायल",
+   "page": "khabar/2026-12-01-17-duniya-3.html"
   },
   {
-   "id": "2026-12-01-13-khel-1",
+   "body_en": "Defending champion D Gukesh suffered a second successive defeat in the World Chess Championship in Geneva, resigning after just 25 moves against Uzbek challenger Javokhir Sindarov in Game 6 on Monday. Playing with the white pieces, Gukesh was caught off guard in the opening and never recovered as Sindarov seized control with a rook sacrifice on move 13, giving up his rook for a knight.\n\nThe defeat handed Sindarov a commanding 4-2 lead in the 14-game match, with eight games remaining. Gukesh admitted he had rushed his moves and could not recall his preparation. After a rest day on Tuesday, Game 7 will be played on Wednesday. Sindarov now needs 3.5 points from the remaining eight games to become world champion, with the first player to 7.5 points winning the title.",
+   "body_hi": "गत चैंपियन डी गुकेश को जिनेवा में चल रही विश्व शतरंज चैंपियनशिप में लगातार दूसरी हार मिली। सोमवार को छठी बाज़ी में वे उज़्बेकिस्तान के चुनौतीकर्ता जावोखिर सिंदारोव के खिलाफ सिर्फ 25 चालों में हार मान गए। सफेद मोहरों से खेलते हुए गुकेश शुरुआती चालों में ही पिछड़ गए और वापसी नहीं कर सके — सिंदारोव ने 13वीं चाल पर अपना रुख़ (rook) देकर घोड़ा (knight) लेने का दांव खेला और बाज़ी पर कब्ज़ा कर लिया।\n\nइस हार से 14 बाज़ियों के मुकाबले में सिंदारोव 4-2 से आगे हो गए हैं और आठ बाज़ियां बाकी हैं। गुकेश ने माना कि उन्होंने जल्दबाज़ी में चालें चलीं और अपनी तैयारी याद नहीं रख सके। मंगलवार को विश्राम के बाद बुधवार को सातवीं बाज़ी खेली जाएगी। सिंदारोव को विश्व चैंपियन बनने के लिए बाकी आठ बाज़ियों से 3.5 अंक चाहिए; 7.5 अंक तक पहुंचने वाला खिलाड़ी खिताब जीतेगा।",
    "cat": "khel",
-   "title_hi": "बारिश ने छीनी भारत की जीत, क्राइस्टचर्च टेस्ट ड्रॉ; सीरीज़ 0-0, WTC की राह मुश्किल हुई",
-   "title_en": "Rain denies India win as Christchurch Test ends in draw, series shared 0-0 and WTC race gets tougher",
-   "body_hi": "भारत और न्यूज़ीलैंड के बीच क्राइस्टचर्च में खेला गया दूसरा टेस्ट बारिश के कारण ड्रॉ हो गया। पांचवें दिन के पहले सत्र के बाद भारी बारिश ने आगे का खेल धुल दिया और 418 रन के लक्ष्य का पीछा कर रही भारतीय टीम 150/1 पर ही रुक गई।\n\nकेएल राहुल 62 और देवदत्त पडिक्कल 59 रन बनाकर नाबाद रहे और दोनों ने 107 रन की साझेदारी की। दोनों टेस्ट ड्रॉ होने से सीरीज़ 0-0 रही। इस नतीजे से भारत के विश्व टेस्ट चैंपियनशिप फाइनल की उम्मीदों को झटका लगा है — अब भारत 76 अंकों के साथ 48.72 प्रतिशत पर चौथे स्थान पर है।",
-   "body_en": "The second Test between India and New Zealand at Hagley Oval in Christchurch ended in a draw on Tuesday after rain washed out play on the fifth day. India were 150 for 1, chasing a record 418 for victory, when the showers arrived an hour into the first session and no further play was possible.\n\nKL Rahul remained unbeaten on 62 and Devdutt Padikkal on 59, the pair having shared an unbroken 107-run partnership. With both Tests drawn, the two-match series finished 0-0. The result hurt India's World Test Championship hopes — India now have 76 points and a percentage of 48.72, sitting fourth in the table.",
-   "source": "Deccan Herald",
-   "source_url": "https://www.deccanherald.com/sports/cricket/india-vs-new-zealand-rain-has-the-last-laugh-as-series-is-drawn-4237388",
-   "img": "https://media.assettype.com/deccanherald%2F2026-12-01%2Fndp95qmw%2FLatahm-gill.jpg?rect=0%2C47%2C4023%2C2112&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+   "id": "2026-12-01-17-khel-1",
+   "img": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWJjNGE3NGMwLWVjZTgtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+   "source": "The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/sports/rook-sacrifice-by-sindarov-turns-tables-as-defending-champion-gukesh-sinks-deep/amp/",
    "tags": [
-    "#INDvsNZ",
-    "#Cricket",
-    "#WTC",
+    "#Gukesh",
+    "#Chess",
+    "#WorldChessChampionship",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-01-13-khel-1.html"
+   "title_en": "Gukesh loses Game 6 as well, Sindarov leads 4-2; title defence in danger",
+   "title_hi": "गुकेश को छठी बाज़ी में भी हार, सिंदारोव 4-2 से आगे; खिताब की रक्षा खतरे में",
+   "page": "khabar/2026-12-01-17-khel-1.html"
   },
   {
-   "id": "2026-12-01-13-khel-2",
+   "body_en": "Mohun Bagan Super Giant beat arch-rivals East Bengal FC 1-0 in the Kolkata Derby at the Vivekananda Yuba Bharati Krirangan on Sunday. Australian striker Jamie Maclaren scored the only goal of the match in the 67th minute, finishing a move created by Mehtab Singh's cross and a headed cushion from substitute Liston Colaco.\n\nThe win was Mohun Bagan's sixth in a row in the Indian Super League and took them five points clear at the top of the table. East Bengal, meanwhile, remained ninth with seven points, and their wait for a first ISL win against their arch-rivals continued.",
+   "body_hi": "मोहन बागान सुपर जायंट ने रविवार को विवेकानंद युवा भारती क्रीड़ांगन में कोलकाता डर्बी में चिर-प्रतिद्वंद्वी ईस्ट बंगाल एफसी को 1-0 से हरा दिया। ऑस्ट्रेलियाई स्ट्राइकर जेमी मैक्लारेन ने 67वें मिनट में मैच का इकलौता गोल दागा — मेहताब सिंह के क्रॉस और स्थानापन्न लिस्टन कोलाको के हेडर से बनी चाल को उन्होंने गोल में बदला।\n\nयह जीत इंडियन सुपर लीग में मोहन बागान की लगातार छठी जीत रही और टीम तालिका में शीर्ष पर पांच अंक आगे हो गई। वहीं ईस्ट बंगाल सात अंकों के साथ नौवें स्थान पर बना रहा, और अपने चिर-प्रतिद्वंद्वी के खिलाफ आईएसएल में पहली जीत का उसका इंतज़ार जारी रहा।",
    "cat": "khel",
-   "title_hi": "कायरन पोलार्ड बने टी20 क्रिकेट के सबसे ज़्यादा रन बनाने वाले बल्लेबाज़, बटलर को पीछे छोड़ा",
-   "title_en": "Kieron Pollard becomes leading run-scorer in T20 cricket history, goes past Jos Buttler",
-   "body_hi": "वेस्टइंडीज़ के दिग्गज बल्लेबाज़ कायरन पोलार्ड टी20 क्रिकेट के इतिहास में सबसे ज़्यादा रन बनाने वाले खिलाड़ी बन गए हैं। उन्होंने अबू धाबी में ILT20 2026 के मुकाबले में अबू धाबी नाइट राइडर्स के खिलाफ खेलते हुए यह मुकाम हासिल किया।\n\nपोलार्ड ने सिर्फ पांच गेंदों पर नाबाद 25 रन बनाए, जिसमें चार छक्के शामिल थे, और अपने कुल टी20 रन 15,066 तक पहुंचा दिए। इस तरह उन्होंने जोस बटलर (15,062 रन) को पीछे छोड़ दिया।",
-   "body_en": "West Indies power-hitter Kieron Pollard has become the highest run-scorer in T20 cricket history. The MI Emirates batter achieved the milestone during an ILT20 2026 match against Abu Dhabi Knight Riders in Abu Dhabi on November 30.\n\nPollard smashed an unbeaten 25 runs from just five deliveries, hitting four sixes, to take his overall T20 tally to 15,066 runs. In doing so, he went past England's Jos Buttler, who has 15,062 runs.",
+   "id": "2026-12-01-17-khel-2",
+   "img": "https://images.mykhel.com/img/2026/11/kolkata-derby1-35101795979143.jpg",
    "source": "MyKhel",
-   "source_url": "https://www.mykhel.com/more-sports/december-1-sports-bulletin-rain-washes-out-christchurch-test-pollard-creates-t20-history-gukesh-s-460539.html",
-   "img": "https://e0.365dm.com/22/01/1600x900/skysports-kieron-pollard-t20-cricket_5657325.jpg?20220130212147",
+   "source_url": "https://www.mykhel.com/football/mohun-bagan-beat-east-bengal-1-0-in-kolkata-derby-as-jamie-maclaren-extends-winning-run-460423.html",
    "tags": [
-    "#KieronPollard",
-    "#T20Cricket",
-    "#CricketRecord",
+    "#KolkataDerby",
+    "#MohunBagan",
+    "#ISL",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-01-13-khel-2.html"
+   "title_en": "Mohun Bagan beat East Bengal 1-0 in Kolkata Derby as Maclaren scores winner",
+   "title_hi": "कोलकाता डर्बी में मोहन बागान ने ईस्ट बंगाल को 1-0 से हराया, मैक्लारेन ने दागा विजयी गोल",
+   "page": "khabar/2026-12-01-17-khel-2.html"
   },
   {
-   "id": "2026-12-01-13-vyapar-1",
+   "body_en": "Indian equity markets closed lower on Tuesday as investors booked profits after November's record rally. The BSE Sensex fell 537.94 points, or 0.63 per cent, to settle at 84,483.08, after touching an intraday low of 84,231.87. The NSE Nifty 50 declined 257.30 points, or 0.98 per cent, to end at 25,893.25.\n\nAuto, realty and banking shares led the decline, with Bajaj Auto, Power Grid, Sun Pharma and Tech Mahindra among the top losers. Markets are now watching the Reserve Bank of India's Monetary Policy Committee meeting from December 2 to 4, where a rate hike is expected. The rupee ended 0.2 per cent lower at 92.5 per US dollar, while Brent crude traded near 93 dollars a barrel.",
+   "body_hi": "भारतीय शेयर बाज़ार मंगलवार को गिरावट के साथ बंद हुआ, क्योंकि निवेशकों ने नवंबर की रिकॉर्ड रैली के बाद मुनाफा बुक किया। बीएसई सेंसेक्स 537.94 अंक यानी 0.63 प्रतिशत गिरकर 84,483.08 पर बंद हुआ; दिन के दौरान यह 84,231.87 के निचले स्तर तक गया था। एनएसई निफ्टी 50 भी 257.30 अंक यानी 0.98 प्रतिशत गिरकर 25,893.25 पर बंद हुआ।\n\nऑटो, रियल्टी और बैंकिंग शेयरों में सबसे ज़्यादा गिरावट रही; बजाज ऑटो, पावर ग्रिड, सन फार्मा और टेक महिंद्रा सबसे ज़्यादा गिरने वाले शेयरों में रहे। अब बाज़ार की नज़र 2 से 4 दिसंबर तक चलने वाली भारतीय रिज़र्व बैंक की मौद्रिक नीति समिति की बैठक पर है, जिसमें ब्याज़ दर बढ़ने की संभावना जताई जा रही है। रुपया डॉलर के मुकाबले 0.2 प्रतिशत गिरकर 92.5 पर बंद हुआ, जबकि ब्रेंट कच्चा तेल 93 डॉलर प्रति बैरल के करीब रहा।",
    "cat": "vyapar",
-   "title_hi": "सेंसेक्स 721 अंक गिरा, निफ्टी 25,900 से नीचे; नवंबर की रिकॉर्ड रैली के बाद मुनाफावसूली",
-   "title_en": "Sensex falls 721 points, Nifty slips below 25,900 as investors book profits after record November",
-   "body_hi": "भारतीय शेयर बाज़ार में मंगलवार को गिरावट रही। दोपहर तक सेंसेक्स 721 अंक गिरकर 84,299.83 पर और निफ्टी 264.60 अंक गिरकर 25,885.95 पर कारोबार कर रहा था। निवेशकों ने नवंबर की रिकॉर्ड रैली के बाद मुनाफा बुक किया।\n\nसोमवार को सेंसेक्स 1,681 अंक चढ़कर 11 महीने के उच्च स्तर पर बंद हुआ था। बाज़ार पर इस हफ्ते भारतीय रिज़र्व बैंक की मौद्रिक नीति समिति की बैठक (2 से 4 दिसंबर) का भी असर दिख रहा है, जिसमें ब्याज़ दर बढ़ने की संभावना जताई जा रही है। ब्रेंट कच्चा तेल 92 डॉलर प्रति बैरल के करीब रहा, जबकि रुपया डॉलर के मुकाबले 91.83 पर मज़बूत रहा।",
-   "body_en": "Indian equity markets declined on Tuesday as investors booked profits after November's record rally. By noon, the Sensex had slumped 721.19 points to 84,299.83, while the Nifty 50 shed 264.60 points to 25,885.95.\n\nOn Monday, the Sensex had jumped 1,681 points to an 11-month high. Markets are also cautious ahead of the Reserve Bank of India's Monetary Policy Committee meeting from December 2 to 4, where a rate hike is expected. Brent crude traded near 92 US dollars a barrel, while the rupee strengthened to 91.83 against the dollar.",
-   "source": "Moneycontrol",
-   "source_url": "https://www.moneycontrol.com/news/business/markets/sensex-falls-200-pts-nifty-near-26-000-profit-booking-among-key-factors-behind-market-decline-14092347.html",
-   "img": "https://images.moneycontrol.com/static-mcnews/2026/11/20261121025213_sensex_nifty_sensexdown.jpg",
+   "id": "2026-12-01-17-vyapar-1",
+   "img": "https://th-i.thgim.com/public/incoming/afrw9d/article71764961.ece/alternates/LANDSCAPE_1200/iStock-1028826792.jpg",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/business/markets/stock-markets-decline-amid-profit-taking-after-november-rally-sensex-falls-538-points/article71764942.ece",
    "tags": [
     "#Sensex",
+    "#Nifty",
     "#ShareBazaar",
-    "#StockMarket",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-01-13-vyapar-1.html"
+   "title_en": "Sensex closes 538 points down at 84,483, Nifty at 25,893 as profit-booking follows November rally",
+   "title_hi": "सेंसेक्स 538 अंक गिरकर 84,483 पर बंद, निफ्टी 25,893; नवंबर की रैली के बाद मुनाफावसूली",
+   "page": "khabar/2026-12-01-17-vyapar-1.html"
   },
   {
-   "id": "2026-12-01-13-vyapar-2",
+   "body_en": "India's gross GST collections rose 27.2 per cent year-on-year in November to over Rs 2.16 lakh crore, indicating healthy economic activity and consumption. The strong mop-up comes alongside the economy's 7.9 per cent growth in the July-September quarter reported earlier this week.\n\nThe robust collections reflect rising consumption and compliance, and they give the government more fiscal room at a time when the focus is on sustaining growth momentum into the second half of the financial year.",
+   "body_hi": "भारत का सकल GST संग्रह नवंबर में साल-दर-साल 27.2 प्रतिशत बढ़कर 2.16 लाख करोड़ रुपये से ज़्यादा हो गया। यह मज़बूत आंकड़ा आर्थिक गतिविधि और खपत की अच्छी सेहत को दर्शाता है। यह बढ़ोतरी इस हफ्ते पहले आई जुलाई-सितंबर तिमाही की 7.9 प्रतिशत GDP वृद्धि के साथ मेल खाती है।\n\nमज़बूत संग्रह बढ़ती खपत और बेहतर अनुपालन को दर्शाता है, और ऐसे समय में सरकार को ज़्यादा राजकोषीय गुंजाइश देता है जब वित्त वर्ष की दूसरी छमाही में विकास की रफ्तार बनाए रखने पर ज़ोर है।",
    "cat": "vyapar",
-   "title_hi": "UPI ने नवंबर में रचा रिकॉर्ड, 24.72 अरब लेन-देन हुए",
-   "title_en": "UPI processes record 24.72 billion transactions in November",
-   "body_hi": "भारत की डिजिटल भुगतान व्यवस्था UPI ने नवंबर 2026 में नया रिकॉर्ड बनाया। इस महीने UPI के ज़रिए कुल 24.72 अरब लेन-देन हुए, जो अब तक का सबसे ऊंचा आंकड़ा है।\n\nविशेषज्ञों के मुताबिक UPI की अगली वृद्धि ग्रामीण भारत में डिजिटल भुगतान के विस्तार और छोटे व्यापारियों को जोड़ने से आएगी। क्रेडिट-ऑन-UPI भी भुगतान व्यवस्था के विकास का अगला चरण माना जा रहा है।",
-   "body_en": "India's Unified Payments Interface (UPI) set a new record in November 2026, processing 24.72 billion transactions during the month — the highest ever.\n\nAccording to industry voices, UPI's next phase of growth lies in expanding digital payments to rural India and empowering small merchants. Credit on UPI is also seen as the next driver of growth for the payments system.",
-   "source": "The Hindu BusinessLine",
-   "source_url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-december-2026/article71761799.ece",
-   "img": "https://inc42.com/cdn-cgi/image/quality=75/https://asset.inc42.com/2024/02/UPI-Web.jpg",
+   "id": "2026-12-01-17-vyapar-2",
+   "img": "https://media.andhrajyothy.com/appimg/galleries/2021030212483369/03022021005617n19.jpg",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-01-12-2026-alpha-liveblog-14092215.html",
    "tags": [
-    "#UPI",
-    "#DigitalPayment",
-    "#Fintech",
+    "#GST",
+    "#Economy",
+    "#Tax",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-01-13-vyapar-2.html"
+   "title_en": "November GST collections rise 27.2% to over Rs 2.16 lakh crore",
+   "title_hi": "नवंबर में GST संग्रह 27.2% बढ़कर ₹2.16 लाख करोड़ से ज़्यादा",
+   "page": "khabar/2026-12-01-17-vyapar-2.html"
   }
  ]
 }
