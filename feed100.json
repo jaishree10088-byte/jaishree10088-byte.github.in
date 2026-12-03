@@ -1,326 +1,318 @@
 {
- "updated_at": "2026-12-03T09:05:32+05:30",
- "count": 40,
+ "updated_at": "2026-12-03T13:08:20+05:30",
+ "count": 39,
  "items": [
   {
-   "t": "15 - year - old detained for driving 100 mph in Tenino with younger brother in vehicle",
-   "u": "http://www.chronline.com/stories/15-year-old-detained-for-driving-100-mph-in-tenino-with-younger-brother-in-vehicle,412671",
-   "img": "https://cdn3.creativecirclemedia.com/lafromboise/original/20261202-162010-347-Screenshot%202026-12-02%20at%204.18.51%E2%80%AFPM.png.jpg",
+   "t": "Derby day  rule for St Jame Stack with crowds expected for Newcastle v Sunderland match",
+   "u": "https://www.chroniclelive.co.uk/whats-on/whats-on-news/derby-day-rules-st-james-35001294",
+   "img": "https://i2-prod.chroniclelive.co.uk/article33640141.ece/ALTERNATES/s1200d/0_CCP_NEC_220326_TYNEWEARDERBY145JPG.jpg",
+   "d": "chroniclelive.co.uk",
+   "time": "20261203T033000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "What to stream : Blade Runner 2099 and Sweetpea season two | Glen Innes Examiner",
+   "u": "https://www.gleninnesexaminer.com.au/story/9401936/what-to-stream-blade-runner-2099-and-sweetpea-season-two/",
+   "img": "https://www.gleninnesexaminer.com.au/images/transform/v1/crop/frm/Fd5uVpbrX8JfWMnDvsnePi/a299f256-8bb6-4a82-b3c6-e6e83ef09dae.jpg/r0_212_3000_1787_w1200_h630_fmax.jpg",
+   "d": "gleninnesexaminer.com.au",
+   "time": "20261203T033000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Delaware and Miami ( OH ) to play in inaugural Puerto Rico Bowl",
+   "u": "https://www.underdogdynasty.com/conference-usa/48247/delaware-and-miami-oh-to-play-in-inaugural-puerto-rico-bowl",
+   "img": "https://platform.underdogdynasty.com/wp-content/uploads/sites/172/2026/10/gettyimages-2296768026.jpg?quality=90&strip=all&crop=0%2C10.737841066936%2C100%2C78.524317866128",
+   "d": "underdogdynasty.com",
+   "time": "20261203T033000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "The NFL Needs a Free Speech Encroachment Rule",
+   "u": "https://hotair.com/headlines/2026/12/02/the-nfl-needs-a-free-speech-encroachment-rule-n3821493",
+   "img": "https://cdn.townhall.com/web/thm/hotair-opengraph-default.jpg",
+   "d": "hotair.com",
+   "time": "20261203T033000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Fired CSU athletic director sues school , alleges retaliation",
+   "u": "https://www.westword.com/news/fired-csu-athletic-director-sues-school-alleges-retaliation-40969985/",
+   "img": "https://www.westword.com/wp-content/uploads/sites/2/2026/12/932943222_1460020186279765_8036482971346568488_n.jpeg",
+   "d": "westword.com",
+   "time": "20261203T033000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Texas Tech vs . Utah Big 12 Championship Prediction & Odds",
+   "u": "https://ticket760.iheart.com/content/2026-12-03-texas-tech-vs-utah-big-12-championship-prediction-odds/",
+   "img": "https://media.gettyimages.com/id/2306669668/photo/salt-lake-city-utah-devon-dampier-of-the-utah-utes-throws-a-touchdown-pass-against-the-west.jpg?b=1&s=612x612&k=20&c=UJwC0DTsOUvLUcjPdf9W5l3pUyeT-sPjut8e3n_2Ev8=",
+   "d": "ticket760.iheart.com",
+   "time": "20261203T033000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "What to stream : Blade Runner 2099 and Sweetpea season two | Daily Liberal",
+   "u": "https://www.dailyliberal.com.au/story/9401936/what-to-stream-blade-runner-2099-and-sweetpea-season-two/",
+   "img": "https://www.dailyliberal.com.au/images/transform/v1/crop/frm/Fd5uVpbrX8JfWMnDvsnePi/a299f256-8bb6-4a82-b3c6-e6e83ef09dae.jpg/r0_212_3000_1787_w1200_h630_fmax.jpg",
+   "d": "dailyliberal.com.au",
+   "time": "20261203T033000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "The 10 Best Epic Movies in Film History , Ranked",
+   "u": "https://collider.com/best-epic-movies-film-history/",
+   "img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/gladiator-2000-4.jpg?&fit=crop",
+   "d": "collider.com",
+   "time": "20261203T033000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Gaelic Football In Ulster In The 1990s : The Revolution Years",
+   "u": "https://www.balls.ie/gaa/340889-340889",
+   "img": "https://i.resized.co/balls_ie/eyJkYXRhIjoie1widXJsXCI6XCJodHRwczpcXFwvXFxcL21lZGlhLmJhbGxzLmllXFxcL3VwbG9hZHNcXFwvMjAxNlxcXC8wN1xcXC8yODE0NTMwNFxcXC9kb3duOTEuanBnXCIsXCJ3aWR0aFwiOjEyMDAsXCJoZWlnaHRcIjo2MjcsXCJkZWZhdWx0XCI6XCJodHRwczpcXFwvXFxcL3d3dy5iYWxscy5pZVxcXC9pbWFnZXNcXFwvYnJhbmQtaW1hZ2UuanBnXCIsXCJvcHRpb25zXCI6W119IiwiaGFzaCI6ImVkZjNlNDI4ZDQ0OGVhYWQ1MDMyZWEyYmFhYzIyNzc0ZGU3NmVmNmQifQ==/gaelicfootballinulsterinthe1990stherevolutionyearsballsie.jpg",
+   "d": "balls.ie",
+   "time": "20261203T033000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Noah Kahan  Great Divide  World Tour | FOH | Front of House Magazine",
+   "u": "https://fohonline.com/articles/production-profile/noah-kahans-great-divide-world-tour/",
+   "img": "https://fohonline.com/site/wp-content/uploads/Screenshot-2026-12-02-at-1.16.16-PM.png",
+   "d": "fohonline.com",
+   "time": "20261203T023000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Finding the right fit is No . 1 priority in recruiting for Penn State head coach Matt Campbell [ opinion ]",
+   "u": "https://www.thereporteronline.com/2026/12/02/finding-the-right-fit-is-no-1-priority-in-recruiting-for-penn-state-head-coach-matt-campbell-opinion/",
+   "img": "https://www.thereporteronline.com/wp-content/uploads/2026/12/REG-Z-PennStateCampbell-1203-01.jpg",
+   "d": "thereporteronline.com",
+   "time": "20261203T023000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Braun Northwest in Chehalis wins Washington Workforce Award as AWB honors employers",
+   "u": "http://www.chronline.com/stories/braun-northwest-in-chehalis-wins-washington-workforce-award-as-awb-honors-employers,412662",
+   "img": "https://cdn3.creativecirclemedia.com/lafromboise/original/20261202-154153-8ab-1braun.jpg",
    "d": "chronline.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "West Seattle Blog … | PREVIEW : Discover K - 5 Tilden School during open house this Saturday",
-   "u": "https://westseattleblog.com/2026/12/preview-discover-k-5-tilden-school-during-open-house-this-saturday/",
-   "img": "https://westseattleblog-assets.s3.amazonaws.com/uploads/2026/12/tildenowl-e1796261691456.png",
-   "d": "westseattleblog.com",
+   "t": "From Fantasy to Reality - Nassau Weekly",
+   "u": "https://nassauweekly.com/from-fantasy-to-reality/",
+   "img": "https://i0.wp.com/nassauweekly.com/wp-content/uploads/2014/10/seitz.png?fit=500%2C325",
+   "d": "nassauweekly.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Chloe Bailey Joins 50 Cent  Power : Legacy  As A Series Regular",
-   "u": "https://allhiphop.com/news/chloe-bailey-joins-50-cents-power-legacy-as-a-series-regular/",
-   "img": "https://allhiphop.com/wp-content/uploads/2023/04/Chloe-Bailey-1.jpg",
-   "d": "allhiphop.com",
+   "t": "Macon storage unit thefts : Investigator urges stronger locks , saved video - 41NBC News",
+   "u": "https://www.41nbc.com/macon-storage-unit-break-ins-security-tips/",
+   "img": "https://www.41nbc.com/content/uploads/2026/12/c/q/999-1024x576.png",
+   "d": "41nbc.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Filmmakers aim to release Val Kilmer AI - generated performance next year",
-   "u": "https://froggyweb.com/2026/12/02/filmmakers-aim-to-release-val-kilmer-ai-generated-performance-next-year/",
-   "img": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/02/2026-12-02T224227Z_1_LYNXMPEMB1256_RTROPTP_3_REUTERS-NEXT.JPG",
-   "d": "froggyweb.com",
+   "t": "John Harbaugh noncommittal on Tyrone Tracy Jr . being back in Giant lineup vs . Niners",
+   "u": "https://www.trentonian.com/2026/12/02/john-harbaugh-noncommittal-on-tyrone-tracy-jr-being-back-in-giants-lineup-vs-niners/",
+   "img": "https://www.trentonian.com/wp-content/uploads/2026/12/AP26300346392588.jpg",
+   "d": "trentonian.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "People come ready : New Main Street businesses preparing for MainX24 - Chattanooga Times Free Press",
-   "u": "https://www.timesfreepress.com/news/2026/dec/02/people-come-ready-new-main-street-businesses-preparing-for-mainx24/",
-   "img": "https://www.timesfreepress.com/wp-content/uploads/2026/12/MainX24-Parade009.jpg",
+   "t": "Signing day notebook : Tyner tackle to Western Kentucky ; Austin Peay lands Chattanooga - area trio",
+   "u": "https://www.timesfreepress.com/news/2026/dec/02/signing-day-notebook-tyners-peoples-inks-with-wku-austin-peay-lands-local-trio/",
+   "img": "https://www.timesfreepress.com/wp-content/uploads/2026/12/120326-Carmello-Peoples-FILE.jpg",
    "d": "timesfreepress.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "El - Sayed And VP Vance Meet In Washington | NewsRadio 1000 KTOK",
-   "u": "https://ktok.iheart.com/content/2026-12-02-el-sayed-and-vp-vance-meet-in-washington/",
-   "img": "https://i.iheart.com/v3/re/assets.getty/6b10927ada848a48c0933406?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "d": "ktok.iheart.com",
+   "t": "Three Meridian Wildcats Sign the Dotted Line",
+   "u": "https://www.wtok.com/2026/12/03/three-meridian-wildcats-sign-dotted-line/",
+   "img": "https://gray-wtok-prod.gtv-cdn.com/resizer/v2/NDFBCTED7JGIPKWMOLW5KYWZPM.png?auth=75dae65cbcea404cb75fdd0ed417cc405ed730b1dfced3c2d158385ee47ed294&smart=true",
+   "d": "wtok.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Oregon Lottery Return Up $45 Million | 105 . 9 The Brew",
-   "u": "https://1059thebrew.iheart.com/content/2026-12-02-oregon-lottery-return-up-45-million/",
-   "img": "https://i.iheart.com/v3/re/new_assets/6b10a5bcbf716c077bb4419e?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "d": "1059thebrew.iheart.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Trump Administration Defines Ultra - Processed Food , Rolls Out Updated School Meal Guidelines",
-   "u": "https://ktok.iheart.com/content/2026-12-02-trump-administration-defines-ultra-processed-food-rolls-out-updated-school-meal-guidelines/",
-   "img": "https://i.iheart.com/v3/re/assets.getty/6b1094dd41b0aadc59edf3e9?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "d": "ktok.iheart.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "US appeals court allows Fort Hood gunman Nidal Hasan execution to proceed , reversing judge order",
-   "u": "https://www.firstcoastnews.com/article/news/nation-world/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-to-proceed/507-91ee70ea-a7a5-410c-bbfb-72eba48634b9",
-   "img": "https://media.firstcoastnews.com/assets/CCT/images/dcaaa013-8465-407f-9a49-7b4eadff0194/20261006T100716/dcaaa013-8465-407f-9a49-7b4eadff0194_1920x1080.jpg",
-   "d": "firstcoastnews.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Detroit Red Wings vs . Colorado Avalanche - December 03 , 2026 | Live Scores , Updates , Odds , Injury News and Recaps",
-   "u": "https://bleacherreport.com/game/colorado-avalanche-vs-detroit-red-wings-2026-12-3-18-00",
-   "img": "https://publish-bleacher-report-gsp-cms.wmsports.io/sites/bleacher-report/files/styles/media_library/todays_newsletter.png",
-   "d": "bleacherreport.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Georgia extends gas tax suspension , saving drivers 33 cents per gallon - Chattanooga Times Free Press",
-   "u": "https://www.timesfreepress.com/news/2026/dec/02/georgia-extends-33-3-cents-per-gallon-gas-tax-suspension/",
-   "img": "https://www.timesfreepress.com/wp-content/uploads/2026/12/Gas-Drop001.jpg",
-   "d": "timesfreepress.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Zonta Club opens applications for three 2027 awards",
-   "u": "https://www.oleantimesherald.com/2026/12/02/zonta-club-opens-applications-three-2027-awards/",
-   "img": "https://www.oleantimesherald.com/oleantimesherald/news/wp-content/uploads/sites/4/2025/10/Zonta-Club.jpg",
-   "d": "oleantimesherald.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Congressman Chip Roy Votes NO on BAAJA , Warns of Threat to Texas Landowners and Property Rights",
-   "u": "https://www.texasgopvote.com/government/congressman-chip-roy-votes-no-baaja-warns-threat-texas-landowners-and-property-0017276",
-   "img": "https://www.texasgopvote.com/sites/default/files/US-Capitol1_6.jpg",
-   "d": "texasgopvote.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Law enforcement and Roseburg Optimist Club set Dec . 5 Shop with a Cop at Walmart",
-   "u": "https://nbc16.com/news/douglas-county-oregon/law-enforcement-and-roseburg-optimist-club-set-dec-5-shop-with-a-cop-at-walmart",
-   "img": "https://nbc16.com/resources/media2/16x9/3771/1320/0x196/90/13a8fa55-caaf-470a-86bd-148abb01abda-SantaGivesKidCandyCane121424.JPG",
-   "d": "nbc16.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "FORT HOOD SHOOTER : Appeals court clears way for Nidal Hasan execution by firing squad",
-   "u": "https://abcnews4.com/news/nation-world/fort-hood-shooter-appeals-court-clears-way-for-nidal-hasans-execution-by-firing-squad-death-penalty-united-states-army-military-pete-hegseth-president-donald-trump",
-   "img": "https://abcnews4.com/resources/media2/16x9/4286/1320/0x1/90/6b5bd205-d593-4880-83f8-cb31671214fc-AP26328678871562.jpg",
-   "d": "abcnews4.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Stowe man admits stealing nearly $100 , 000 from care - dependent Pottstown man",
-   "u": "https://www.thereporteronline.com/2026/12/02/stowe-man-admits-stealing-nearly-100000-from-care-dependent-pottstown-man/",
-   "img": "https://www.thereporteronline.com/wp-content/uploads/2026/12/christopherjohnson.jpg",
-   "d": "thereporteronline.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Hours after MLB starts lockout , union head vows players will not be bullied into salary cap",
-   "u": "https://www.morningjournal.com/2026/12/02/hours-after-mlb-starts-lockout-union-head-vows-players-will-not-be-bullied-into-salary-cap/",
-   "img": "https://www.morningjournal.com/wp-content/uploads/2026/12/Lockout_Baseball_81_35.jpg",
-   "d": "morningjournal.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "USDA proposal could put SNAP eligibility at risk for up to 20 , 500 North Dakotans",
-   "u": "https://www.kfyrtv.com/2026/12/03/usda-proposal-could-put-snap-eligibility-risk-up-20500-north-dakotans/",
-   "img": "https://gray-kfyr-prod.gtv-cdn.com/resizer/v2/IBMEWPVVFNFT3HWITDTF5FE7WU.png?auth=34c1d6e762246f522cbf877cee90596f2925316a7c60413daf3fa17d2983dd99&smart=true",
-   "d": "kfyrtv.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "LFG !: Secy . Howard Lutnick agrees to testify in public before Senate committee",
-   "u": "https://wtov9.com/news/nation-world/howard-lutnick-to-sit-for-closed-door-sworn-senate-banking-interview-on-nvidia-oversight-department-of-commerce-chairman-tim-scott-megaspeed-jensen-huang-congress-republicans-democrats-subpoena",
-   "img": "https://wtov9.com/resources/media2/16x9/6005/1320/0x617/90/202b8797-0710-439c-9081-4a9cb5097a34-GettyImages2217968774.jpg",
-   "d": "wtov9.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Salem Man Pleads Guilty To Tesla Dealership Firebombing",
-   "u": "https://1059thebrew.iheart.com/content/2026-12-02-salem-man-pleads-guilty-to-tesla-dealership-firebombing/",
-   "img": "https://i.iheart.com/v3/re/new_assets/6b10b506bf716c077bb441c2?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "d": "1059thebrew.iheart.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Carles Gil wonder strike in the 89th sends Revolution past Union",
-   "u": "https://www.thereporteronline.com/2026/12/02/carles-gils-wonder-strike-in-the-89th-sends-revolution-past-union/",
-   "img": "https://www.thereporteronline.com/wp-content/uploads/2026/12/AP26337045073898.jpg",
-   "d": "thereporteronline.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Michael Jackson  Thriller  Jacket Expected to Sell for $10M or More at Dec . 7 Auction",
-   "u": "https://wild941.com/2026/12/02/michael-jacksons-thriller-jacket-expected-to-sell-for-10m-or-more-at-dec-7-auction/",
-   "img": "https://wild941.com/uploads/2026/12/GettyImages-88688332-e1796247481858.jpg?auto=webp",
-   "d": "wild941.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Crazy  November record heat was so far above normal , it hit levels not expected until the 2030s",
-   "u": "https://whmp.com/news/030030-crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
-   "img": "https://news.sagacom.com/wp-content/blogs.dir/3/files/2026/12/AP26336681014001-620x400.jpg",
+   "t": "Puerto Rico welcomes newly crowned Miss Universe back to her island",
+   "u": "https://whmp.com/news/030030-puerto-rico-welcomes-newly-crowned-miss-universe-back-to-her-island/",
+   "img": "https://news.sagacom.com/wp-content/blogs.dir/3/files/2026/12/AP26336693708749-620x400.jpg",
    "d": "whmp.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "NYPD Tisch warns of risks as Supreme Court weighs assault weapons bans",
-   "u": "https://gothamist.com/news/nypds-tisch-warns-of-risks-as-supreme-court-weighs-assault-weapons-bans",
-   "img": "https://api-prod.gothamist.com/images/362710/fill-1200x650%7Cformat-webp%7Cwebpquality-85/",
-   "d": "gothamist.com",
+   "t": "Having meltdowns : how top WBBL signing turned it around",
+   "u": "https://www.easternriverinachronicle.com.au/story/9402619/having-meltdowns-how-top-wbbl-signing-turned-it-around/",
+   "img": "https://www.easternriverinachronicle.com.au/images/transform/v1/crop/frm/silverstone-feed-data/88c51b0a-eb16-42de-99c3-44c6a7a78212.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+   "d": "easternriverinachronicle.com.au",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Police : 17 - year - old arrested after gun found at Central Crossing High School in Grove City",
-   "u": "https://www.10tv.com/article/news/local/police-17-year-old-arrested-gun-found-at-central-crossing-high-school-in-grove-city/530-640400fb-2d41-438b-8835-d89429dc1a9e",
-   "img": "https://media.tegna-media.com/assets/WBNS/images/d6884ce9-f1b9-405b-a000-c0c496737565/20240617T202236/d6884ce9-f1b9-405b-a000-c0c496737565_1920x1080.jpg",
-   "d": "10tv.com",
+   "t": "What to stream : Blade Runner 2099 and Sweetpea season two | Eastern Riverina Chronicle",
+   "u": "https://www.easternriverinachronicle.com.au/story/9401936/what-to-stream-blade-runner-2099-and-sweetpea-season-two/",
+   "img": "https://www.easternriverinachronicle.com.au/images/transform/v1/crop/frm/Fd5uVpbrX8JfWMnDvsnePi/a299f256-8bb6-4a82-b3c6-e6e83ef09dae.jpg/r0_212_3000_1787_w1200_h630_fmax.jpg",
+   "d": "easternriverinachronicle.com.au",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "The Dig : Vanderbilt Volleyball hosts Belmont in first round of NCAA Tournament",
-   "u": "https://vanderbilthustler.com/2026/12/02/the-dig-vanderbilt-volleyball-hosts-belmont-in-first-round-of-ncaa-tournament/",
-   "img": "https://vanderbilthustler.com/wp-content/uploads/2026/12/oZcPzj73tMexKA8pDXhmwnFIw0dCSFh0CpMC2naI.webp",
-   "d": "vanderbilthustler.com",
+   "t": "Shedeur Sanders takes over Browns with chance to lead drive to playoffs",
+   "u": "https://www.morningjournal.com/2026/12/02/shedeur-sanders-takes-over-browns-with-chance-to-lead-drive-to-playoffs/",
+   "img": "https://www.morningjournal.com/wp-content/uploads/2026/12/TNH-L-Browns-Sanders-1202.jpg",
+   "d": "morningjournal.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Signing Day 2027 : USC class is smaller than last year , but just as loaded – Daily News",
-   "u": "https://www.dailynews.com/2026/12/02/signing-day-2027-uscs-class-is-smaller-than-last-year-but-just-as-loaded/",
-   "img": "https://www.dailynews.com/wp-content/uploads/2026/09/SUT-L-prepscene-082903.jpg",
-   "d": "dailynews.com",
+   "t": "India coach Gambhir under fire as pundits hit back after outburst",
+   "u": "https://dailytimes.com.pk/1590575/india-coach-gambhir-under-fire-as-pundits-hit-back-after-outburst/",
+   "img": "https://dailytimes.com.pk/assets/uploads/2026/12/India-coach-Gambhir-under-fire-as-pundits.jpg",
+   "d": "dailytimes.com.pk",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Pasadena City Council declines chance to recount Measure PFD results",
-   "u": "https://www.dailynews.com/2026/12/02/pasadena-city-council-declines-chance-to-recount-measure-pfd-results/",
-   "img": "https://www.dailynews.com/wp-content/uploads/2026/03/PAS-L-CITYCOUNCIL-710-0401-02.jpg",
-   "d": "dailynews.com",
+   "t": "An open letter to Tennant Creek",
+   "u": "https://www.collingwoodfc.com.au/news/2172513/an-open-letter-to-tennant-creek",
+   "img": "https://resources.collingwoodfc.com.au/photo-resources/2026/12/02/22a8496d-9822-43de-aa40-b1002ca2e439/ThankYouTennantCreek.jpg",
+   "d": "collingwoodfc.com.au",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Gunsmith worries assault weapons ban could cost him business and connections",
-   "u": "https://www.wdbj7.com/2026/12/02/local-gunsmith-worries-assault-weapons-ban-could-cost-him-businessand-connections/",
-   "img": "https://gray-wdbj-prod.gtv-cdn.com/resizer/v2/VI257XEQDFAA5AHBV5BXXD7FOQ.png?auth=7d6740f0f5da16de408bc5d5db3cd6dba9ac610ca8509ec6cc37dc7766b5a0dd&smart=true",
-   "d": "wdbj7.com",
+   "t": "Saints plug in QB2 as Packers plot run game revival",
+   "u": "http://www.milwaukeesun.com/news/279480417/saints-plug-in-qb2-as-packers-plot-run-game-revival",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/db7a925/d46ac4f5-cecd-4bde-96a8-6e73c4ad330f/0/YWVkYTFlYjItNjY-600x315.jpg",
+   "d": "milwaukeesun.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Minnesota woman finds missing dog was shot after being mistaken for a wolf",
-   "u": "https://www.wzzm13.com/article/news/nation-world/minnesota-missing-dog-shot-mistaken-for-wolf/507-167505dd-aed9-472c-aeb8-d8001a6313fe",
-   "img": "https://media.wzzm13.com/assets/CCT/images/d33adfec-d958-4e2c-962a-7342e2e47638/20261202T191201/d33adfec-d958-4e2c-962a-7342e2e47638_1920x1080.jpg",
-   "d": "wzzm13.com",
+   "t": "Event : Sports Club - SteinbachOnline . com - Local news , Weather , Sports , Free Classifieds and Job Listings for Steinbach , Manitoba",
+   "u": "https://steinbachonline.com/events/237501",
+   "img": "https://steinbachonline.com/assets/steinbach/thumb-default-3a2f5a03bdb06ac9c29a29dbebdd3a79aafdaf6880a58517dcbf62370b1aff84.png",
+   "d": "steinbachonline.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "In The Paddock Column |  Thank You and Good Night",
-   "u": "https://www.cyclenews.com/2026/12/article/in-the-paddock-column-thank-you-and-good-night/",
-   "img": "https://www.cyclenews.com/wp-content/uploads/2026/12/Marc-Marquez-MotoGP-Champion-2026-retires.jpg",
-   "d": "cyclenews.com",
+   "t": "What is rhabdomyolysis , the disease blamed for 2 marathon runner recent deaths ?",
+   "u": "https://www.fox32chicago.com/news/what-is-rhabdomyolysis-disease-blamed-2-marathon-runners-recent-deaths",
+   "img": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/gettyimages-2304541894-2026-nyc-marathon-runners.jpg?ve=1&tl=1",
+   "d": "fox32chicago.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Letter : Big money failed in November election",
-   "u": "https://www.citizensvoice.com/2026/12/02/letter-big-money-failed-in-november-election/",
-   "img": "https://www.citizensvoice.com/wp-content/uploads/2024/10/Citizens-Voice2-1.jpg",
-   "d": "citizensvoice.com",
+   "t": "Home state honour for McCreery in AAMI AFL Origin",
+   "u": "https://www.collingwoodfc.com.au/news/2172465/home-state-honour-for-mccreery-in-aami-afl-origin",
+   "img": "https://resources.collingwoodfc.com.au/photo-resources/2026/12/02/fe8fc3ac-3c3d-499b-8b36-21a665fbd09f/BEAU-WEB-THUMB.png",
+   "d": "collingwoodfc.com.au",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Oregon to get first campaign finance limits in January , but officials warn rollout could be messy",
-   "u": "https://portlandtribune.com/2026/12/02/oregon-to-get-first-campaign-finance-limits-in-january-but-officials-warn-rollout-could-be-messy/",
-   "img": "https://portlandtribune.com/wp-content/uploads/sites/20/2026/12/137550293_l.jpg",
-   "d": "portlandtribune.com",
+   "t": "Treasure Valley Weekend Events , Dec . 2 – 6 , 2026",
+   "u": "https://liteonline.com/treasure-valley-weekend-events-december-2026/",
+   "img": "https://townsquare.media/site/660/files/2026/11/attachment-img_0040-1.jpg?&q=75&format=natural",
+   "d": "liteonline.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "The Landing MN welcomes community back after closure",
-   "u": "https://www.kimt.com/news/the-landing-mn-welcomes-community-back-after-closure/article_15b60cf1-a69a-4f50-a134-03da97c3126a.html",
-   "img": "https://bloximages.newyork1.vip.townnews.com/kimt.com/content/tncms/assets/v3/editorial/7/f9/7f9110fc-2413-42c1-886f-28f16bdcef69/6b109ab07e41f.image.jpg?crop=1662%2C873%2C0%2C187",
-   "d": "kimt.com",
+   "t": "Chicago Stars name Milan Ivanovic as new coach",
+   "u": "https://www.chicagotribune.com/2026/12/02/chicago-stars-milan-ivanovic-head-coach/",
+   "img": "https://www.chicagotribune.com/wp-content/uploads/2026/11/CTC-CHICAGO-STARS-04_234640319.jpg",
+   "d": "chicagotribune.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Chi McBride , actor on  Hawaii Five - 0  and  Boston Public , has died , reports say",
-   "u": "https://www.wltx.com/article/news/nation-world/chi-mcbride-actor-hawaii-five-0-boston-public-has-died/507-690a67cd-8655-461d-b0a4-4b2c9285571e",
-   "img": "https://media.wltx.com/assets/CCT/images/a74a79ca-5992-41ea-bb3d-936bee7a8231/20261202T230711/a74a79ca-5992-41ea-bb3d-936bee7a8231_1920x1080.jpg",
-   "d": "wltx.com",
+   "t": "America Reacts To A Potential Boise State Playoff Game",
+   "u": "https://liteonline.com/ixp/737/p/boise-state-playoff-reactions-2026/",
+   "img": "https://townsquare.media/site/737/files/2026/12/attachment-gettyimages-2193354575.jpg?&q=75&format=natural",
+   "d": "liteonline.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Police Are Responding To Fatal Crash - Yass",
-   "u": "https://www.miragenews.com/police-are-responding-to-fatal-crash-yass-1787668/",
-   "img": "https://cdn1.miragenews.com/wp-content/uploads/2019/03/policecrimescenepixab850054.jpg",
-   "d": "miragenews.com",
+   "t": "What to stream : Blade Runner 2099 and Sweetpea season two | The Singleton Argus",
+   "u": "https://www.singletonargus.com.au/story/9401936/what-to-stream-blade-runner-2099-and-sweetpea-season-two/",
+   "img": "https://www.singletonargus.com.au/images/transform/v1/crop/frm/Fd5uVpbrX8JfWMnDvsnePi/a299f256-8bb6-4a82-b3c6-e6e83ef09dae.jpg/r0_212_3000_1787_w1200_h630_fmax.jpg",
+   "d": "singletonargus.com.au",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "Incoming House Speaker Hakeem Jeffries bumps into  legend  Spike Lee on Capitol Hill",
-   "u": "https://nypost.com/2026/12/02/us-news/incoming-house-speaker-hakeem-jeffries-bumps-into-legend-spike-lee-on-capitol-hill/",
-   "img": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150770196.jpg?quality=75&strip=all",
-   "d": "nypost.com",
+   "t": "Minot State Brandon Hines Jr . headed to Hula Bowl",
+   "u": "https://www.kfyrtv.com/2026/12/03/minot-states-brandon-hines-jr-headed-hula-bowl/",
+   "img": "https://gray-kfyr-prod.gtv-cdn.com/resizer/v2/AB5VK7DNIZFNPMD6ZDWB6BDEP4.png?auth=afc4f95cf2abae34a3a12b3db203665f43aa5e0f95e788960b82009b37b671c4&smart=true",
+   "d": "kfyrtv.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   },
   {
-   "t": "The proper way to handle being pulled over by the police , share for the people who think theyre above the law",
-   "u": "https://www.investmentwatchblog.com/the-proper-way-to-handle-being-pulled-over-by-the-police-share-for-the-people-who-think-theyre-above-the-law/",
+   "t": "National Signing Day : 12 / 2",
+   "u": "https://www.ktbs.com/news/incaseyoumissedit/national-signing-day-12-2/article_ea8ed781-fa1d-4534-beb2-2dd854ae4a9b.html",
+   "img": "https://bloximages.newyork1.vip.townnews.com/ktbs.com/content/tncms/assets/v3/editorial/5/9a/59aef7b6-6f03-5058-99db-c8f2ae2d6976/6b10ce3c6dfd0.image.jpg?crop=1280%2C672%2C0%2C23",
+   "d": "ktbs.com",
+   "time": "20261203T023000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Blackhawks vs . Predators Time , TV & Live Stream – 12 / 3 / 2026",
+   "u": "https://foxsports1070.iheart.com/content/2026-12-03-blackhawks-vs-predators-time-tv-live-stream-1232026/",
+   "img": "https://i.iheart.com/v3/re/assets.getty/6b10c6288c134fe25ebf4e03?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+   "d": "foxsports1070.iheart.com",
+   "time": "20261203T023000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "This is your brain on contact sports : Teen  brain gain  impact | Health",
+   "u": "https://www.bransontrilakesnews.com/lifestyles/health/article_cba354eb-3ca5-55e3-ab15-432a9a918289.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/bransontrilakesnews.com/content/tncms/assets/v3/editorial/c/47/c47c52bb-eac7-55cb-9732-3af3b22e9a71/6b1047e3307fb.image.jpg?crop=1280%2C672%2C0%2C23",
+   "d": "bransontrilakesnews.com",
+   "time": "20261203T023000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Boise Madsen Wants Idaho To Give Back",
+   "u": "https://liteonline.com/ixp/658/p/maddux-madsen-boise-state-leader/",
+   "img": "https://townsquare.media/site/658/files/2026/12/attachment-gettyimages-2232604484.jpg?&q=75&format=natural",
+   "d": "liteonline.com",
+   "time": "20261203T023000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Why was Warren Sapp arrested at a Florida sheriff office ?",
+   "u": "https://attackofthefanboy.com/news/warren-sapp-went-to-a-florida-sheriffs-office-for-public-records-and-body-cam-shows-a-friendly-chat-end-with-him-flipping-off-a-deputy/",
+   "img": "https://attackofthefanboy.com/wp-content/uploads/2026/12/Gamurs-Imager-12-02-2026-23-07-an-officer-wearing-his-outfit.jpg",
+   "d": "attackofthefanboy.com",
+   "time": "20261203T023000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Olmsted Fall Mason Cerovac , Chloe Hughes sign with Toledo , Minnesota – Morning Journal",
+   "u": "https://www.morningjournal.com/2026/12/02/olmsted-falls-standouts-mason-cerovac-chloe-hughes-sign-d-i-letters-of-intent-to-toledo-minnesota/",
+   "img": "https://www.morningjournal.com/wp-content/uploads/2026/12/MJE-L-HFB-OFallsSigning-04.jpg",
+   "d": "morningjournal.com",
+   "time": "20261203T023000Z",
+   "cat": "khel"
+  },
+  {
+   "t": "Colorado State fires athletic director John Weber for cause a day after dismissing coach Jim Mora – Winnipeg Free Press",
+   "u": "https://www.winnipegfreepress.com/uncategorized/2026/12/02/colorado-state-fires-athletic-director-john-weber-for-cause-a-day-after-dismissing-coach-jim-mora",
    "img": "",
-   "d": "investmentwatchblog.com",
+   "d": "winnipegfreepress.com",
    "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Chi McBride ,  Boston Public  and  Hawaii Five - 0  star , dead at 65",
-   "u": "https://nbc16.com/news/entertainment/chi-mcbride-boston-public-and-hawaii-five-0-star-dead-at-65",
-   "img": "",
-   "d": "nbc16.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Daily blogging",
-   "u": "https://freethoughtblogs.com/atrivialknot/2026/12/02/daily-blogging/",
-   "img": "",
-   "d": "freethoughtblogs.com",
-   "time": "20261203T023000Z",
-   "cat": "duniya"
+   "cat": "khel"
   }
  ]
 }
