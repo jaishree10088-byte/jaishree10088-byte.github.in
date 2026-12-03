@@ -1,154 +1,177 @@
 {
- "edition": "गुरुवार, 3 दिसंबर 2026 — रात 9 बजे",
- "updated_at": "2026-12-03T21:00:00+05:30",
+ "edition": "शुक्रवार, 4 दिसंबर 2026 — सुबह 5 बजे",
+ "updated_at": "2026-12-04T05:00:00+05:30",
  "stories": [
   {
-   "body_en": "Hours after Parliament cleared the three delimitation and women's reservation bills, Prime Minister Narendra Modi reached the BJP headquarters on Thursday evening, where party workers gave him a grand welcome. Modi declared 'we have done it', calling the passage historic for Nari Shakti, and said this is only the beginning — the whole sky lies ahead for women.\n\nModi launched a sharp attack on the Opposition, calling the Congress a 'parasite' consuming its own allies. He accused the Samajwadi Party of trying to divide Uttar Pradesh and said delimitation would bring more than 2,000 new MLAs and over 250 new MPs across the country. He also noted that December 3 marks the birth anniversary of India's first President, Dr Rajendra Prasad.",
-   "body_hi": "परिसीमन और महिला आरक्षण से जुड़े तीनों विधेयकों के संसद से पारित होने के कुछ ही घंटों बाद प्रधानमंत्री नरेंद्र मोदी गुरुवार शाम भाजपा मुख्यालय पहुँचे, जहाँ कार्यकर्ताओं ने उनका भव्य स्वागत किया। मोदी ने कहा, 'हमने कर दिखाया' और इस जीत को नारी शक्ति के लिए ऐतिहासिक बताया। उन्होंने कहा कि यह तो सिर्फ शुरुआत है, आगे पूरा आसमान महिलाओं के सामने है।\n\nमोदी ने विपक्ष पर तीखा हमला बोलते हुए कांग्रेस को 'परजीवी' बताया जो अपने ही सहयोगियों को खा रही है। उन्होंने समाजवादी पार्टी पर उत्तर प्रदेश के बँटवारे की कोशिश का आरोप लगाया और कहा कि परिसीमन से देशभर में 2,000 से ज़्यादा नए विधायक और 250 से ज़्यादा नए सांसद आएँगे। उन्होंने यह भी याद दिलाया कि 3 दिसंबर पहले राष्ट्रपति डॉ. राजेंद्र प्रसाद की जयंती है।",
+   "body_en": "Four tigers — a tiger, a tigress and two cubs — were found dead within two days at the Umred-Pauni-Karhandla Wildlife Sanctuary near Nagpur in Maharashtra. The tiger, identified as PT-1, was found during patrolling on December 1, while the tigress T-36 and her two cubs were recovered from the Ranai beat area the next day.\n\nForest officials suspect poisoning in the deaths of the tigress and the cubs, while the tiger is believed to have died in a territorial fight with another big cat. All organs of the animals were found intact, and samples have been sent for forensic examination. The Forest Department is investigating whether the deaths are connected and has not ruled out organised hunting.",
+   "body_hi": "नागपुर के पास उमरेड-पौनी-करहांडला वन्यजीव अभयारण्य में दो दिनों के भीतर चार बाघों — एक बाघ, एक बाघिन और दो शावकों — के शव मिले हैं। वन विभाग के अनुसार 1 दिसंबर को गश्त के दौरान बाघ पीटी-1 का शव मिला, जबकि अगले दिन रानई बीट इलाके में बाघिन टी-36 और उसके दो शावकों के शव बरामद हुए।\n\nप्राथमिक जाँच में बाघिन और शावकों की मौत में ज़हर की आशंका जताई गई है, जबकि बाघ की मौत किसी दूसरे बाघ से इलाके की लड़ाई में हुई मानी जा रही है। सभी जानवरों के अंग सही-सलामत मिले हैं और नमूने फोरेंसिक जाँच के लिए भेजे गए हैं। वन विभाग ने संगठित शिकार की आशंका से भी इनकार नहीं किया है और जाँच जारी है।",
    "cat": "bharat",
-   "id": "2026-12-03-21-bharat-1",
-   "img": "https://imagesvs.oneindia.com/img/2026/12/pmmodiexposesaap-88771796305581.jpg",
-   "source": "Oneindia",
-   "source_url": "https://www.oneindia.com/india/we-have-done-it-pm-modis-big-message-after-delimitation-bills-pass-targets-congress-sp-aap-8278419.html",
+   "id": "2026-12-04-05-bharat-1",
+   "img": "https://th-i.thgim.com/public/incoming/ndyaoh/article71771692.ece/alternates/LANDSCAPE_1200/Tiger_04.jpg",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/national/maharashtra/four-tigers-including-two-cubs-found-dead-in-maharashtras-wildlife-sanctuary/article71770980.ece",
    "tags": [
-    "#नरेंद्रमोदी",
+    "#बाघ",
+    "#महाराष्ट्र",
+    "#वन्यजीव",
+    "#UmredKarhandla",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Four tigers found dead in two days in Maharashtra sanctuary, poisoning suspected",
+   "title_hi": "महाराष्ट्र के अभयारण्य में दो दिन में चार बाघों की मौत, ज़हर की आशंका",
+   "page": "khabar/2026-12-04-05-bharat-1.html"
+  },
+  {
+   "body_en": "Bank employees across India went on a nationwide strike on Thursday to protest against the proposed sale of IDBI Bank to Canada's Fairfax Financial Holdings. The strike was called jointly by the All India Bank Employees' Association, the All India Bank Officers' Association and the Bank Employees Federation of India.\n\nBanking services were hit at many branches during the day as employees stayed away from work. The unions are opposing the privatisation of IDBI Bank and have demanded that the government reconsider the sale decision.",
+   "body_hi": "आईडीबीआई बैंक को कनाडा की फेयरफैक्स फाइनेंशियल होल्डिंग्स को बेचने के प्रस्ताव के विरोध में गुरुवार को देशभर में बैंक कर्मचारियों ने हड़ताल की। ऑल इंडिया बैंक एम्प्लॉइज़ एसोसिएशन, ऑल इंडिया बैंक ऑफिसर्स एसोसिएशन और बैंक एम्प्लॉइज़ फेडरेशन ऑफ इंडिया ने मिलकर इस हड़ताल का आह्वान किया था।\n\nहड़ताल के चलते गुरुवार को कई शाखाओं में बैंकिंग सेवाएँ प्रभावित रहीं। बैंक कर्मचारी संगठन आईडीबीआई बैंक के निजीकरण का विरोध कर रहे हैं और सरकार से इस बिक्री के फैसले पर पुनर्विचार की माँग कर रहे हैं।",
+   "cat": "bharat",
+   "id": "2026-12-04-05-bharat-2",
+   "img": "https://images.forbesindia.com/blog/wp-content/uploads/media/images/2021/Jun/img_162151_bankstrike-1231755192_bg.jpg",
+   "source": "Observer Voice",
+   "source_url": "https://observervoice.com/todays-school-assembly-news-headlines-04-december-2026-256006/",
+   "tags": [
+    "#बैंकहड़ताल",
+    "#IDBI",
+    "#बैंककर्मचारी",
+    "#निजीकरण",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Nationwide bank strike over IDBI sale hits branch services across India",
+   "title_hi": "IDBI बैंक की बिक्री के विरोध में देशभर में बैंक हड़ताल, शाखाओं में काम ठप",
+   "page": "khabar/2026-12-04-05-bharat-2.html"
+  },
+  {
+   "body_en": "The Supreme Court has refused to bar seven former Aam Aadmi Party MPs, who have since joined the BJP, from voting on the delimitation bills. The court's decision clears the way for the seven MPs to vote on the legislation in the Rajya Sabha.\n\nThe delimitation bills have already triggered a political storm — the Rajya Sabha passed the legislation by 177 votes to 65. The court's order has also sharpened the political sparring over cross-voting by MPs from opposition parties during the vote.",
+   "body_hi": "सुप्रीम कोर्ट ने उन सात पूर्व आम आदमी पार्टी सांसदों को परिसीमन विधेयक पर मतदान से रोकने से इनकार कर दिया है, जो अब भाजपा में शामिल हो चुके हैं। अदालत के इस फैसले के बाद इन सांसदों का राज्यसभा में विधेयक पर वोट देना साफ़ हो गया है।\n\nपरिसीमन विधेयक को लेकर पहले से ही राजनीतिक घमासान जारी है — राज्यसभा में यह विधेयक 177 के मुकाबले 65 वोटों से पारित हुआ था। इस फैसले के बाद विपक्षी दलों की ओर से क्रॉस-वोटिंग को लेकर भी सियासी बयानबाज़ी तेज़ हो गई है।",
+   "cat": "bharat",
+   "id": "2026-12-04-05-bharat-3",
+   "img": "https://www.rlklegals.com/images/supreme_court.jpg",
+   "source": "ABP Live",
+   "source_url": "https://news.abplive.com/education/school-assembly-news-headlines-today-december-4-top-national-international-sports-business-news-1878659/amp",
+   "tags": [
+    "#सुप्रीमकोर्ट",
     "#परिसीमन",
-    "#नारीशक्ति",
-    "#BJP",
+    "#AAP",
+    "#राज्यसभा",
     "#TaazaKhabar"
    ],
-   "title_en": "'We have done it': PM Modi celebrates delimitation win at BJP headquarters, calls Congress a 'parasite'",
-   "title_hi": "मोदी बोले — 'हमने कर दिखाया': BJP मुख्यालय में जश्न, कांग्रेस को 'परजीवी' कहा",
-   "page": "khabar/2026-12-03-21-bharat-1.html"
+   "title_en": "Supreme Court refuses to bar seven former AAP MPs from voting on delimitation bills",
+   "title_hi": "सुप्रीम कोर्ट ने 7 पूर्व AAP सांसदों को परिसीमन विधेयक पर वोट से रोकने से इनकार किया",
+   "page": "khabar/2026-12-04-05-bharat-3.html"
   },
   {
-   "body_en": "The Opposition reacted sharply on Thursday evening after the delimitation bills were passed. Congress leader Rahul Gandhi said DMK chief M. K. Stalin had done a full U-turn, referring to the Justice Kurian report, which says the Lok Sabha should remain at 543 seats.\n\nCongress MP Shashi Tharoor told NDTV that the passage of delimitation was a setback for the country. Meanwhile, NCP (Sharadchandra Pawar) leader Fahad Ahmad resigned from the party over its support for the delimitation bill. With both Houses adjourned sine die, the special session of Parliament came to an end.",
-   "body_hi": "परिसीमन विधेयकों के पारित होने के बाद विपक्ष ने गुरुवार शाम तीखी प्रतिक्रिया दी। कांग्रेस नेता राहुल गांधी ने कहा कि डीएमके प्रमुख एम. के. स्टालिन ने पूरा यू-टर्न लिया है — उन्होंने न्यायमूर्ति कुरियन की रिपोर्ट का हवाला दिया, जिसमें लोकसभा की सीटें 543 पर ही रखने की बात कही गई है।\n\nकांग्रेस सांसद शशि थरूर ने एनडीटीवी से कहा कि परिसीमन का पारित होना देश के लिए एक झटका है। इस बीच, एनसीपी (शरद पवार गुट) के नेता फहाद अहमद ने पार्टी के परिसीमन विधेयक के समर्थन के विरोध में इस्तीफ़ा दे दिया। दोनों सदनों के अनिश्चितकाल के लिए स्थगित होने के साथ संसद का विशेष सत्र समाप्त हो गया।",
-   "cat": "bharat",
-   "id": "2026-12-03-21-bharat-2",
-   "img": "https://www.navajivan.in/wp-content/uploads/2026/07/RAHUL-GANDHI-IN-PARLIAMENT-696x365.jpg",
-   "source": "NDTV",
-   "source_url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-voting-live-parliament-session-amit-shah-pm-modi-delimitation-bill-congress-india-bloc-12410126",
-   "tags": [
-    "#राहुलगांधी",
-    "#शशिथरूर",
-    "#परिसीमन",
-    "#विपक्ष",
-    "#TaazaKhabar"
-   ],
-   "title_en": "Opposition hits back: Rahul Gandhi says Stalin took a full U-turn, Tharoor calls passage a setback",
-   "title_hi": "विपक्ष का पलटवार: राहुल बोले — स्टालिन ने पूरा यू-टर्न लिया, थरूर ने कहा 'देश के लिए झटका'",
-   "page": "khabar/2026-12-03-21-bharat-2.html"
-  },
-  {
-   "body_en": "The India Meteorological Department on Thursday issued weather warnings for several parts of the country. Tamil Nadu, Puducherry and Karaikal are likely to see heavy rainfall of 64.5 to 115.5 mm with thunderstorms and lightning, while Kerala and Mahe may see thunderstorms until December 6. Fishermen have been advised not to venture into the south Bay of Bengal from December 2 to 5 due to a low-pressure area.\n\nNorth India will face dense fog — Delhi, Punjab, Haryana, Chandigarh and parts of Uttar Pradesh may see poor morning visibility, affecting road and rail travel. An active western disturbance will bring rain and snow to Himachal Pradesh and Uttarakhand between December 3 and 5, and to Jammu and Kashmir and Ladakh on December 4 and 5. Delhi is expected to see a maximum of 23–25°C and a minimum of 10–12°C.",
-   "body_hi": "भारतीय मौसम विभाग ने गुरुवार को देश के कई हिस्सों के लिए मौसम चेतावनी जारी की है। तमिलनाडु, पुडुचेरी और कराईकल में गरज-चमक के साथ भारी बारिश (64.5 से 115.5 मिमी) का अनुमान है, जबकि केरल और माहे में 6 दिसंबर तक आँधी-तूफ़ान जारी रह सकता है। बंगाल की खाड़ी में बने निम्न दबाव के चलते मछुआरों को 2 से 5 दिसंबर तक समुद्र में न जाने की सलाह दी गई है।\n\nउत्तर भारत में घने कोहरे का असर रहेगा — दिल्ली, पंजाब, हरियाणा, चंडीगढ़ और उत्तर प्रदेश के कई हिस्सों में सुबह दृश्यता कम रह सकती है, जिससे सड़क और रेल यातायात प्रभावित हो सकता है। एक सक्रिय पश्चिमी विक्षोभ से 3 से 5 दिसंबर के बीच हिमाचल प्रदेश और उत्तराखंड में बारिश व बर्फबारी होगी, जबकि जम्मू-कश्मीर और लद्दाख में 4 और 5 दिसंबर को मौसम बदलेगा। दिल्ली में अधिकतम तापमान 23–25 डिग्री और न्यूनतम 10–12 डिग्री रहने का अनुमान है।",
-   "cat": "bharat",
-   "id": "2026-12-03-21-bharat-3",
-   "img": "https://images.cnbctv18.com/uploads/2026/12/fog-2026-12-fd0bf4008be25f398dd17b933c078486.jpg?im=FitAndFill,width=1200,height=675",
-   "source": "CNBC TV18",
-   "source_url": "https://www.cnbctv18.com/india/tamil-nadu-on-heavy-rain-alert-delhi-punjab-odisha-under-dense-fog-warning-20046184.htm",
-   "tags": [
-    "#मौसम",
-    "#बारिश",
-    "#कोहरा",
-    "#IMD",
-    "#TaazaKhabar"
-   ],
-   "title_en": "Weather alert: heavy rain in the south, dense fog in the north, snowfall likely in the Himalayas",
-   "title_hi": "मौसम अलर्ट: दक्षिण में भारी बारिश, उत्तर में घना कोहरा, हिमालय में बर्फबारी की चेतावनी",
-   "page": "khabar/2026-12-03-21-bharat-3.html"
-  },
-  {
-   "body_en": "Russia launched large-scale drone and missile attacks across Ukraine on Wednesday, December 2, killing at least 24 people and injuring more than 90. Ukrainian Interior Minister Ivan Vyhivskyi said 10 people were killed in the Kyiv region and six in a strike on a bus terminal in Kharkiv. The historic centre of Kyiv near the National Opera was also hit, and the German embassy was damaged.\n\nPresident Volodymyr Zelensky called the strikes 'horrific' and took a jab at US President Donald Trump's efforts to improve ties with Vladimir Putin, saying 'friendship' with a murderer will not change anything for the better. US Secretary of State Marco Rubio has warned that the risk of the war spreading is growing, while attacks on energy infrastructure have cut power and heating to millions.",
-   "body_hi": "रूस ने बुधवार 2 दिसंबर को यूक्रेन भर में बड़े पैमाने पर ड्रोन और मिसाइल हमले किए, जिनमें कम से कम 24 लोगों की मौत हो गई और 90 से ज़्यादा घायल हुए। यूक्रेन के गृह मंत्री इवान विहिवस्की के अनुसार कीव क्षेत्र में 10 और खारकीव के एक बस टर्मिनल पर हुए हमले में 6 लोगों की जान गई। कीव के ऐतिहासिक केंद्र और राष्ट्रीय ओपेरा के पास भी हमले हुए, जिसमें जर्मन दूतावास क्षतिग्रस्त हो गया।\n\nराष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने हमलों को 'भयावह' बताते हुए अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप के पुतिन से मेल-जोल के प्रयासों पर तंज कसा और कहा कि 'हत्यारे से दोस्ती' कुछ भी बेहतर नहीं करेगी। अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी है कि युद्ध के फैलने का खतरा बढ़ रहा है, जबकि ऊर्जा ढाँचे पर हमलों से लाखों लोगों की बिजली और हीटिंग ठप हो गई है।",
+   "body_en": "North Korean leader Kim Jong Un's first state visit to China, from December 1 to 3, concluded on Thursday. Kim arrived in Beijing aboard his armoured train with his wife Ri Sol Ju, where he received a grand welcome at the Great Hall of the People and held talks with Chinese President Xi Jinping.\n\nKim told Xi that ties with China are his 'first strategic task', while Xi said the two leaders had reached 'important' agreements. It is the first state visit to China by a North Korean leader since Kim's grandfather Kim Il Sung in 1982. Kim also held tea talks with Xi at Zhongnanhai on December 2 and toured Tianjin on December 3 before returning home.",
+   "body_hi": "उत्तर कोरिया के नेता किम जोंग उन की चीन की पहली राजकीय यात्रा 1 से 3 दिसंबर तक चली और गुरुवार को पूरी हो गई। किम अपनी पत्नी री सोल जू के साथ बख़्तरबंद ट्रेन से बीजिंग पहुँचे, जहाँ ग्रेट हॉल ऑफ द पीपल में उनका भव्य स्वागत हुआ और शी जिनपिंग से बातचीत हुई।\n\nकिम ने शी से कहा कि चीन के साथ संबंध उनकी 'पहली रणनीतिक प्राथमिकता' हैं। शी ने बताया कि दोनों नेताओं के बीच 'अहम समझौते' हुए हैं। यह 1982 के बाद किसी उत्तर कोरियाई नेता की चीन की पहली राजकीय यात्रा है — किम ने 2 दिसंबर को झोंगनानहाई में शी के साथ चाय पर भी बातचीत की और 3 दिसंबर को तियानजिन का दौरा किया।",
    "cat": "duniya",
-   "id": "2026-12-03-21-duniya-1",
-   "img": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796258490730-b1ef480844011dea.jpg",
-   "source": "Arab News",
-   "source_url": "https://www.arabnews.com/world/russian-strikes-on-ukraine-leave-24-dead-german-embassy-hit-3014928",
+   "id": "2026-12-04-05-duniya-1",
+   "img": "https://dam.mediacorp.sg/image/upload/s--f0HEChGQ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/02/afp_20261202_d98b3wh_v2_highres_chinankoreadiplomacy.jpg?itok=AUVC1taO",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-north-korea-steadfast-support-visit-6597826",
    "tags": [
-    "#यूक्रेन",
-    "#रूस",
-    "#कीव",
+    "#किमजोंगउन",
+    "#चीन",
+    "#शीजिनपिंग",
+    "#उत्तरकोरिया",
     "#WorldNews"
    ],
-   "title_en": "Russia's massive strikes on Ukraine kill 24, German embassy in Kyiv damaged",
-   "title_hi": "यूक्रेन पर रूस का बड़ा हमला: 24 लोगों की मौत, कीव में जर्मन दूतावास भी क्षतिग्रस्त",
-   "page": "khabar/2026-12-03-21-duniya-1.html"
+   "title_en": "Kim Jong Un wraps up first state visit to China, reaches key agreements with Xi Jinping",
+   "title_hi": "किम जोंग उन की चीन की पहली राजकीय यात्रा पूरी: शी जिनपिंग से मिले, अहम समझौते",
+   "page": "khabar/2026-12-04-05-duniya-1.html"
   },
   {
-   "body_en": "US President Donald Trump has said he will not support an Israeli attack on Iran until Israel has a new government, a public signal that could constrain Israel's immediate military planning. The statement comes amid heightened tensions between Iran and Israel and confrontation over the Strait of Hormuz.\n\nMeanwhile, a US House committee held a closed-door session on December 2 to question NVIDIA senior vice president Tim Teter about allegations of advanced-chip transfers to China. In a separate development, more than 100 members split from PEN America and formed a new group called Pen Rights US after long-running disputes over the organisation's response to the Gaza war.",
-   "body_hi": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा है कि इज़राइल में नई सरकार बनने तक वह ईरान पर किसी इज़राइली हमले का समर्थन नहीं करेंगे। यह बयान ऐसे समय आया है जब ईरान और इज़राइल के बीच तनाव और होर्मुज़ जलडमरूमध्य को लेकर टकराव बढ़ा हुआ है। ट्रंप के इस रुख को इज़राइल की तत्काल सैन्य योजनाओं पर लगाम के तौर पर देखा जा रहा है।\n\nइस बीच, अमेरिकी संसद की एक समिति ने 2 दिसंबर को बंद कमरे में एनवीडिया के वरिष्ठ उपाध्यक्ष टिम टेटर से चीन को उन्नत चिप्स भेजे जाने के आरोपों पर पूछताछ की। साथ ही, गाज़ा युद्ध पर संगठन की प्रतिक्रिया को लेकर लंबे विवाद के बाद 100 से ज़्यादा सदस्यों ने पेन अमेरिका छोड़कर 'पेन राइट्स यूएस' नाम का नया समूह बना लिया है।",
+   "body_en": "The Nepal government has officially declared 3,915 people dead after they went missing in the devastating flash floods in the Trishuli-Bhotekoshi river system in August. The toll includes 213 Indian nationals who were among those reported missing.\n\nThe declaration is an important step for the families of the missing, as it allows relief and compensation processes to move forward. The August floods are counted among Nepal's worst natural disasters in recent times.",
+   "body_hi": "नेपाल सरकार ने अगस्त में त्रिशूली-भोटेकोशी नदी क्षेत्र में आई भीषण बाढ़ में लापता हुए 3,915 लोगों को आधिकारिक रूप से मृत घोषित कर दिया है। इनमें 213 भारतीय नागरिक भी शामिल हैं। बाढ़ के बाद से ये लोग लापता थे और अब तक उनका कोई पता नहीं चला था।\n\nयह फैसला लापता लोगों के परिजनों के लिए राहत और मुआवज़े की प्रक्रिया को आगे बढ़ाने के लिहाज़ से अहम माना जा रहा है। अगस्त की इस बाढ़ को नेपाल की हाल की सबसे भयानक प्राकृतिक आपदाओं में से एक माना जाता है।",
    "cat": "duniya",
-   "id": "2026-12-03-21-duniya-2",
-   "img": "https://storage.googleapis.com/uploads.mongoosehq.com/url/media/206192840/a87c59d08c85803675af025c80a624ddd5d0749c0470a2e629e713fd8a22daf9",
-   "source": "Particle News",
-   "source_url": "https://particle.news/story/us-signals-restraint-on-israeli-strike-as-russias-drone-and-missile-attacks-kill-24-in-ukraine",
+   "id": "2026-12-04-05-duniya-2",
+   "img": "https://cdn.abcotvs.com/dip/images/19765803_083026-kgo-ap-nepal-img.jpg",
+   "source": "Mathrubhumi",
+   "source_url": "https://english.mathrubhumi.com/education/school-assembly-headlines-4-december-2026-national-world-news-alvf27ex",
    "tags": [
-    "#ट्रंप",
-    "#ईरान",
-    "#इजराइल",
+    "#नेपाल",
+    "#बाढ़",
+    "#त्रिशूली",
+    "#आपदा",
     "#WorldNews"
    ],
-   "title_en": "Trump signals restraint: no support for an Israeli strike on Iran until a new government is in place",
-   "title_hi": "ट्रंप का इज़राइल को साफ़ संदेश: नई सरकार बनने तक ईरान पर हमले का समर्थन नहीं",
-   "page": "khabar/2026-12-03-21-duniya-2.html"
+   "title_en": "Nepal declares 3,915 people missing in August floods dead, including 213 Indians",
+   "title_hi": "नेपाल ने अगस्त की बाढ़ में लापता 3,915 लोगों को मृत घोषित किया, 213 भारतीय भी शामिल",
+   "page": "khabar/2026-12-04-05-duniya-2.html"
   },
   {
-   "body_en": "Reigning world champion D Gukesh could not register a win in the seventh game of the 2026 World Chess Championship in Geneva. Playing with the black pieces, the Indian grandmaster adopted an aggressive approach and kept challenger Javokhir Sindarov of Uzbekistan under constant pressure, but Sindarov defended resolutely to secure a draw.\n\nGukesh was looking to bounce back after suffering consecutive defeats in Games 5 and 6, and he also enjoyed a significant advantage on the clock, yet he could not convert his promising position into a victory. The contest is getting tougher for the 20-year-old Indian grandmaster.",
-   "body_hi": "विश्व शतरंज चैंपियनशिप 2026 में भारत के विश्व चैंपियन डी गुकेश सातवीं बाज़ी में भी जीत नहीं दर्ज कर पाए। जेनेवा में खेले गए मुकाबले में काले मोहरों से खेलते हुए गुकेश ने आक्रामक रुख अपनाया और चुनौती देने वाले उज़्बेकिस्तान के जावोखिर सिंदारोव पर लगातार दबाव बनाए रखा, लेकिन सिंदारोव ने मज़बूत बचाव करते हुए ड्रॉ करा लिया।\n\nगुकेश पाँचवीं और छठी बाज़ी हारने के बाद वापसी की कोशिश में थे और घड़ी पर भी उन्हें सिंदारोव से काफ़ी बढ़त मिली थी, फिर भी वह अपनी बढ़त को जीत में नहीं बदल पाए। 20 वर्षीय भारतीय ग्रैंडमास्टर के लिए यह मुकाबला अब और मुश्किल होता जा रहा है।",
+   "body_en": "India's squads for the ODI and T20I series against Sri Lanka, starting December 13, will be picked on Friday. The selection committee will meet virtually, and the chosen players are set to assemble in Visakhapatnam on December 9. The six-match series runs from December 13 to 27.\n\nAhead of the announcement, veteran pacer Bhuvneshwar Kumar is likely to be left out after a poor return on the New Zealand tour, where he took just one wicket and conceded 180 runs in 16 overs across four T20Is. All-rounder Hardik Pandya is still awaiting full fitness clearance, while injured fast bowler Mayank Yadav is also expected to miss the series.",
+   "body_hi": "श्रीलंका के खिलाफ 13 से 27 दिसंबर तक होने वाली वनडे और टी20 सीरीज़ के लिए भारतीय टीम का चयन शुक्रवार को होगा। चयन समिति की बैठक वर्चुअली होगी और इसके बाद दोनों फॉर्मेट की टीमें घोषित की जाएँगी। चुने गए खिलाड़ी 9 दिसंबर को विशाखापत्तनम में जुटेंगे।\n\nचयन से पहले तेज़ गेंदबाज़ भुवनेश्वर कुमार के बाहर होने की चर्चा तेज़ है — न्यूज़ीलैंड दौरे पर चार टी20 मैचों में उन्होंने सिर्फ एक विकेट लिया था और 16 ओवरों में 180 रन दिए थे। वहीं हार्दिक पांड्या की फिटनेस पर अभी फैसला बाकी है और चोटिल मयंक यादव के भी सीरीज़ से बाहर रहने की संभावना है।",
    "cat": "khel",
-   "id": "2026-12-03-21-khel-1",
-   "img": "https://www.expresskerala.com/news/wp-content/uploads/2024/12/D-Gukesh.jpg",
-   "source": "myKhel",
-   "source_url": "https://www.mykhel.com/more-sports/december-3-sports-bulletin-gukesh-battles-sindarov-abhishek-smashes-140-and-manchester-united-suff-460705.html",
+   "id": "2026-12-04-05-khel-1",
+   "img": "https://ss-i.thgim.com/public/incoming/6fjxd0/article71770472.ece/alternates/LANDSCAPE_1200/6744_17_1_2026_16_45_42_1_22_RVM_8611.JPG",
+   "source": "Sportstar",
+   "source_url": "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-squad-to-be-picked-on-december-4-odi-t20-selection-committee-ind-vs-sl-news/article71770428.ece",
    "tags": [
-    "#गुकेश",
-    "#शतरंज",
-    "#WorldChessChampionship",
-    "#TaazaKhabar"
-   ],
-   "title_en": "World Chess Championship: Gukesh fails to win Game 7 as Sindarov holds him to a draw",
-   "title_hi": "विश्व शतरंज चैंपियनशिप: गुकेश सातवीं बाज़ी भी नहीं जीत पाए, सिंदारोव ने ड्रॉ कराया",
-   "page": "khabar/2026-12-03-21-khel-1.html"
-  },
-  {
-   "body_en": "India will close out its 2026 international calendar with a home white-ball series against Sri Lanka. Three ODIs and three T20Is will be played across six venues from December 13 to 27. The first ODI is on December 13 in Visakhapatnam, the second on December 16 in Bengaluru and the third on December 19 in Ahmedabad. The T20Is are on December 22 in Rajkot, December 24 in Cuttack and December 27 in Pune.\n\nSri Lanka has announced 15-member squads for both formats led by Kusal Mendis, boosted by the return of Pathum Nissanka and Wanindu Hasaranga. India's ODI side is expected to feature senior stars like Rohit Sharma, Virat Kohli and Jasprit Bumrah under Shubman Gill's captaincy, while Shreyas Iyer is tipped to lead a young T20I unit.",
-   "body_hi": "भारत साल 2026 के अंतरराष्ट्रीय कैलेंडर का समापन श्रीलंका के खिलाफ घरेलू व्हाइट-बॉल सीरीज़ से करेगा। 13 से 27 दिसंबर तक तीन वनडे और तीन टी20 मैच छह अलग-अलग मैदानों पर खेले जाएँगे। पहला वनडे 13 दिसंबर को विशाखापत्तनम, दूसरा 16 दिसंबर को बेंगलुरु और तीसरा 19 दिसंबर को अहमदाबाद में होगा। टी20 मैच 22 दिसंबर को राजकोट, 24 दिसंबर को कटक और 27 दिसंबर को पुणे में खेले जाएँगे।\n\nश्रीलंका ने दोनों फॉर्मेट के लिए कुसल मेंडिस की कप्तानी में 15-15 सदस्यों की टीमें घोषित की हैं, जिनमें पथुम निसांका और वानिंदु हसरंगा की वापसी हुई है। भारत की वनडे टीम में शुभमन गिल की कप्तानी में रोहित शर्मा, विराट कोहली और जसप्रीत बुमराह जैसे सीनियर खिलाड़ियों के खेलने की उम्मीद है, जबकि टी20 टीम की कमान युवा टीम के साथ श्रेयस अय्यर को सौंपी जा सकती है।",
-   "cat": "khel",
-   "id": "2026-12-03-21-khel-2",
-   "img": "https://cf-images.assettype.com/outlookindia/2026-09-30/2rvn1o4q/AP26273594637747.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "source": "Outlook India",
-   "source_url": "https://www.outlookindia.com/amp/story/sports/cricket/india-vs-sri-lanka-odi-and-t20i-series-full-schedule",
-   "tags": [
-    "#भारतश्रीलंका",
+    "#टीमइंडिया",
+    "#श्रीलंका",
     "#क्रिकेट",
-    "#ODI",
-    "#T20",
+    "#BCCI",
     "#TaazaKhabar"
    ],
-   "title_en": "India vs Sri Lanka series schedule out: 3 ODIs and 3 T20Is from December 13 to 27",
-   "title_hi": "भारत-श्रीलंका सीरीज़ का शेड्यूल जारी: 13 से 27 दिसंबर तक 3 वनडे और 3 टी20",
-   "page": "khabar/2026-12-03-21-khel-2.html"
+   "title_en": "India squad for Sri Lanka series to be picked today; Bhuvneshwar Kumar likely to miss out",
+   "title_hi": "श्रीलंका सीरीज़ के लिए आज चुनी जाएगी टीम इंडिया, भुवनेश्वर के बाहर होने की चर्चा",
+   "page": "khabar/2026-12-04-05-khel-1.html"
   },
   {
-   "body_en": "The Reserve Bank of India will announce its monetary policy decision on Friday, December 4, and markets are watching whether the repo rate will rise by 25 basis points or 50. Most economists expect a 25-basis-point hike, taking the repo rate from 5.50% to 5.75%. But Nomura has raised its forecast to a 50-basis-point increase, assigning it a 60% probability.\n\nA poll of 23 economists shows 91% expect a 25-basis-point hike. Retail inflation was 6.09% in October, above the RBI's 6% upper tolerance limit, and the RBI had already raised the repo rate by 25 basis points to 5.50% in October. The Nifty gained 13.44% in November, its strongest monthly performance since April 2020.",
-   "body_hi": "भारतीय रिज़र्व बैंक शुक्रवार 4 दिसंबर को अपनी मौद्रिक नीति का फैसला सुनाएगा, और बाज़ार की नज़र इस बात पर है कि रेपो दर में 25 बेसिस पॉइंट की बढ़ोतरी होगी या 50 की। ज़्यादातर अर्थशास्त्रियों को 25 बेसिस पॉइंट की बढ़ोतरी की उम्मीद है, जिससे रेपो दर 5.50% से बढ़कर 5.75% हो जाएगी। लेकिन नोमुरा ने अपना अनुमान बढ़ाकर 50 बेसिस पॉइंट कर दिया है और उसे 60% संभावना दी है।\n\n23 अर्थशास्त्रियों के एक सर्वे में 91% ने 25 बेसिस पॉइंट की बढ़ोतरी का अनुमान लगाया है। अक्टूबर में महँगाई 6.09% रही, जो RBI की 6% की ऊपरी सीमा से ऊपर है, और RBI ने अक्टूबर में ही रेपो दर 25 बेसिस पॉइंट बढ़ाकर 5.50% की थी। निफ्टी ने नवंबर में 13.44% की बढ़त दर्ज की थी, जो अप्रैल 2020 के बाद का सबसे मज़बूत महीना था।",
-   "cat": "vyapar",
-   "id": "2026-12-03-21-vyapar-1",
-   "img": "https://moneytimes.in/wp-content/uploads/2026/08/RBI.webp",
-   "source": "The Economic Times",
-   "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-suspense-can-indian-markets-afford-a-surprise-50-bps-rate-hike-after-their-strongest-rally-in-years/articleshow/136400932.cms",
+   "body_en": "Olympic medallist shooter Gagan Narang has been elected unopposed as the new president of the Indian Olympic Association (IOA). His rivals Rajeev Mehta and Virendra Sachdeva withdrew their nominations, and the development was officially confirmed on Thursday. Narang will take charge on Saturday after a formal announcement.\n\nNarang, who won a bronze medal in the 10m air rifle at the 2012 London Olympics, is the first Olympic medallist to hold the IOA president's post. He succeeds track legend P T Usha. His tenure runs from 2026 to 2030 — a period in which Ahmedabad hosts the 2030 Commonwealth Games and India pushes its bid to host the 2036 Olympics.",
+   "body_hi": "ओलंपिक पदक विजेता निशानेबाज़ गगन नारंग भारतीय ओलंपिक संघ (IOA) के नए अध्यक्ष निर्विरोध चुने गए हैं। उनके दोनों प्रतिद्वंद्वियों राजीव मेहता और वीरेंद्र सचदेवा ने नामांकन वापस ले लिया था, जिसके बाद गुरुवार को इसकी आधिकारिक पुष्टि हुई। नारंग शनिवार को औपचारिक घोषणा के बाद पदभार संभालेंगे।\n\n2012 के लंदन ओलंपिक में 10 मीटर एयर राइफल में कांस्य पदक जीतने वाले नारंग इस पद पर पहुँचने वाले पहले ओलंपिक पदक विजेता हैं। वह पीटी उषा की जगह लेंगे। उनका कार्यकाल 2026 से 2030 तक रहेगा — इसी दौरान अहमदाबाद में 2030 राष्ट्रमंडल खेल होंगे और भारत 2036 ओलंपिक की मेज़बानी की दावेदारी भी आगे बढ़ा रहा है।",
+   "cat": "khel",
+   "id": "2026-12-04-05-khel-2",
+   "img": "https://hindi.mykhel.com/img/2012/07/30-narangedi.jpg",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/sports/gagan-narang-elected-unopposed-as-president-of-indian-olympic-association-article-14095069.html",
    "tags": [
-    "#RBI",
-    "#रेपोदर",
-    "#ब्याजदर",
+    "#गगननारंग",
+    "#IOA",
+    "#ओलंपिक",
+    "#निशानेबाजी",
     "#TaazaKhabar"
    ],
-   "title_en": "RBI decision suspense: 25 or 50 bps hike — Nomura sees 60% chance of a bigger move",
-   "title_hi": "RBI फैसले से पहले बाज़ार में हलचल: 25 या 50 बेसिस पॉइंट — नोमुरा को 50 की 60% संभावना",
-   "page": "khabar/2026-12-03-21-vyapar-1.html"
+   "title_en": "Gagan Narang elected IOA president unopposed, first Olympic medallist to hold the post",
+   "title_hi": "गगन नारंग बने IOA के नए अध्यक्ष — पद संभालने वाले पहले ओलंपिक पदक विजेता",
+   "page": "khabar/2026-12-04-05-khel-2.html"
+  },
+  {
+   "body_en": "Indian stock markets closed lower for a third straight session on Thursday. The Sensex fell 263.32 points (0.31%) to 83,367.37, while the Nifty slipped 21.50 points (0.08%) to 25,648.50. Bank shares were the biggest drag, with the Bank Nifty dropping 509.85 points (0.80%) to 63,275.70.\n\nInvestors are waiting for the Reserve Bank of India's monetary policy decision on Friday, when the repo rate call will be announced. Analysts see 25,500–25,600 as the crucial support zone for the Nifty, with resistance at 25,800 on the upside.",
+   "body_hi": "गुरुवार को भारतीय शेयर बाज़ार लगातार तीसरे दिन गिरावट के साथ बंद हुआ। सेंसेक्स 263.32 अंक (0.31%) गिरकर 83,367.37 पर और निफ्टी 21.50 अंक (0.08%) गिरकर 25,648.50 पर बंद हुआ। बैंक शेयरों में सबसे ज़्यादा बिकवाली रही — बैंक निफ्टी 509.85 अंक गिरकर 63,275.70 पर बंद हुआ।\n\nनिवेशक शुक्रवार को RBI की मौद्रिक नीति समिति के फैसले का इंतज़ार कर रहे हैं, जिसमें रेपो दर पर फैसला होगा। विशेषज्ञों के अनुसार निफ्टी के लिए 25,500–25,600 का स्तर अहम सहारा है, जबकि ऊपर की ओर 25,800 पर रुकावट देखी जा रही है।",
+   "cat": "vyapar",
+   "id": "2026-12-04-05-vyapar-1",
+   "img": "https://recital.blog/wp-content/uploads/2025/03/Stock-exchange.webp",
+   "source": "Business Standard",
+   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
+   "tags": [
+    "#सेंसेक्स",
+    "#निफ्टी",
+    "#शेयरबाजार",
+    "#RBI",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Sensex, Nifty fall for third straight day as markets stay cautious ahead of RBI decision",
+   "title_hi": "सेंसेक्स-निफ्टी लगातार तीसरे दिन गिरे, RBI के फैसले से पहले बाज़ार में सतर्कता",
+   "page": "khabar/2026-12-04-05-vyapar-1.html"
+  },
+  {
+   "body_en": "Walmart has appointed Rohit Bhagat as the Executive Chair and CEO of Flipkart Group, effective late February 2027. Bhagat succeeds Kalyan Krishnamurthy, whose last working day is December 4 after leading the company for more than 11 years.\n\nBhagat is a former Asia-Pacific chairman of BlackRock and has chaired the PhonePe board for nearly six years. Until he takes charge, chief product and technology officer Balaji Thiagarajan will lead the company on an interim basis with support from the Flipkart board.",
+   "body_hi": "वॉलमार्ट ने फ्लिपकार्ट ग्रुप का नया कार्यकारी अध्यक्ष और CEO रोहित भगत को नियुक्त किया है। भगत फरवरी 2027 के अंत में पदभार संभालेंगे और कल्याण कृष्णमूर्ति की जगह लेंगे, जिनका आख़िरी कार्य दिवस 4 दिसंबर है। कृष्णमूर्ति ने 11 साल से ज़्यादा समय तक कंपनी का नेतृत्व किया।\n\nभगत ब्लैकरॉक के पूर्व एशिया-प्रशांत अध्यक्ष रह चुके हैं और करीब छह साल से फोनपे बोर्ड के अध्यक्ष हैं। उनके कार्यभार संभालने तक मुख्य उत्पाद एवं प्रौद्योगिकी अधिकारी बालाजी थियागराजन बोर्ड की मदद से अंतरिम रूप से कंपनी का नेतृत्व करेंगे।",
+   "cat": "vyapar",
+   "id": "2026-12-04-05-vyapar-2",
+   "img": "https://bl-i.thgim.com/public/incoming/iijqzg/article71772066.ece/alternates/LANDSCAPE_1200/Rohit%20Bhagat%20Executive%20Chair%20and%20CEO%20of%20Flipkart%20Group.png",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/companies/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo/article71772069.ece",
+   "tags": [
+    "#फ्लिपकार्ट",
+    "#रोहितभगत",
+    "#वॉलमार्ट",
+    "#CEO",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Rohit Bhagat named Flipkart's new CEO, to take charge in February 2027",
+   "title_hi": "फ्लिपकार्ट के नए CEO बने रोहित भगत, फरवरी 2027 से संभालेंगे कमान",
+   "page": "khabar/2026-12-04-05-vyapar-2.html"
   }
  ]
 }
