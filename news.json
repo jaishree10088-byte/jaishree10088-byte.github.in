@@ -1,177 +1,196 @@
 {
- "edition": "शुक्रवार, 4 दिसंबर 2026 — शाम 5 बजे",
- "updated_at": "2026-12-04T17:00:00+05:30",
+ "edition": "शुक्रवार, 4 दिसंबर 2026 — रात 9 बजे",
+ "updated_at": "2026-12-04T21:00:00+05:30",
  "stories": [
   {
-   "id": "2026-12-04-17-bharat-1",
+   "id": "2026-12-04-21-bharat-1",
    "cat": "bharat",
-   "title_hi": "पीएम मोदी का तिरुपति में भव्य रोड शो, सीएम नायडू साथ; तिरुमला मंदिर में करेंगे विशेष पूजा",
-   "title_en": "PM Modi holds grand roadshow in Tirupati with CM Naidu, to offer special prayers at Tirumala temple",
-   "body_hi": "प्रधानमंत्री नरेंद्र मोदी शुक्रवार को आंध्र प्रदेश के तिरुपति पहुँचे, जहाँ उन्होंने मुख्यमंत्री एन. चंद्रबाबू नायडू के साथ भव्य रोड शो किया। सड़कों के दोनों ओर बड़ी संख्या में लोग जमा थे और महिलाओं की भागीदारी खास तौर पर देखने को मिली। प्रधानमंत्री तिरुमला मंदिर में विशेष पूजा-अर्चना करेंगे।\n\nइस दौरे को आंध्र प्रदेश में विकास और आस्था के संगम के तौर पर देखा जा रहा है। तिरुपति में कोटा (आरक्षण) की जीत की गूँज भी सुनाई दी और शहर को इस यात्रा के लिए सजाया गया था।",
-   "body_en": "Prime Minister Narendra Modi arrived in Tirupati, Andhra Pradesh, on Friday, where he held a grand roadshow with Chief Minister N. Chandrababu Naidu. Large crowds lined the streets, with women taking centre stage in the welcome. The Prime Minister will offer special prayers at the Tirumala temple.\n\nThe visit is being seen as a blend of development and devotion in Andhra Pradesh. The temple town was decked up for the visit, and the echo of the quota win was also felt in Tirupati.",
-   "source": "The Times of India",
-   "source_url": "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-4/liveblog/136436717.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136436717,width-1280,height-720,imgsize-42834,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "tags": [
-    "#PMModi",
-    "#Tirupati",
-    "#Tirumala",
-    "#AndhraPradesh",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-04-17-bharat-1.html"
-  },
-  {
-   "id": "2026-12-04-17-bharat-2",
-   "cat": "bharat",
-   "title_hi": "कैप्टन अमरिंदर सिंह पाँच साल बाद कांग्रेस में लौटे, 2027 का चुनाव नहीं लड़ेंगे",
-   "title_en": "Captain Amarinder Singh rejoins Congress after five years, says he will not contest 2027 polls",
-   "body_hi": "पंजाब के पूर्व मुख्यमंत्री कैप्टन अमरिंदर सिंह शुक्रवार को पाँच साल बाद कांग्रेस में लौट आए। उन्होंने साफ किया कि वे 2027 के पंजाब विधानसभा चुनाव नहीं लड़ेंगे, लेकिन पार्टी के लिए 'जबरदस्त लड़ाई' लड़ेंगे। राहुल गांधी, प्रियंका गांधी वाड्रा और सचिन पायलट समेत कांग्रेस नेताओं ने उनके लौटने का स्वागत किया।\n\nदूसरी ओर उनकी पत्नी और भाजपा नेता परनीत कौर ने कहा कि वे और उनके बच्चे भाजपा में ही रहेंगे, क्योंकि राजनीतिक फैसले निजी होते हैं। अमरिंदर सिंह ने 2021 में मुख्यमंत्री पद छोड़ने के बाद कांग्रेस से इस्तीफा दे दिया था।",
-   "body_en": "Former Punjab Chief Minister Captain Amarinder Singh rejoined the Congress on Friday, five years after quitting the party. He made it clear that he will not contest the 2027 Punjab Assembly elections, but will put up a 'bloody good fight' for the party. Congress leaders including Rahul Gandhi, Priyanka Gandhi Vadra and Sachin Pilot welcomed his return.\n\nHis wife and BJP leader Preneet Kaur, meanwhile, said she and their children will remain with the BJP, as political choices are personal. Amarinder Singh had resigned from the Congress after stepping down as chief minister in 2021.",
+   "title_hi": "परिसीमन विधेयक पर टीएमसी सांसदों के वोट से नाराज़ ममता ने माफ़ी माँगी, क्रॉस-वोटिंग पर कानूनी कदम की चेतावनी",
+   "title_en": "Mamata apologises over TMC MPs voting for Delimitation Bill, warns of legal steps against cross-voters",
+   "body_hi": "पश्चिम बंगाल की मुख्यमंत्री ममता बनर्जी ने शुक्रवार को राज्य की जनता से माफ़ी माँगी, क्योंकि तृणमूल कांग्रेस के 20 सांसदों ने लोकसभा में परिसीमन विधेयक के पक्ष में वोट दिया था। उन्होंने कहा कि जिन सांसदों ने पार्टी लाइन से हटकर वोट दिया, उनके खिलाफ कानूनी कदम उठाए जाएँगे।\n\nममता बनर्जी ने साफ किया कि वे इंडिया गठबंधन के साथ मज़बूती से खड़ी हैं और परिसीमन विधेयक का विरोध जारी रहेगा। इस मुद्दे पर कांग्रेस कार्यकर्ताओं ने हैदराबाद में बीआरएस सांसद के घर के बाहर विरोध भी जताया था।",
+   "body_en": "West Bengal Chief Minister Mamata Banerjee on Friday apologised to the people of the state after 20 Trinamool Congress MPs voted in favour of the Delimitation Bill in the Lok Sabha. She said legal steps would be taken against the MPs who cross-voted against the party line.\n\nBanerjee made it clear that she stands firmly with the INDIA bloc and will continue to oppose the Delimitation Bill. Congress workers also staged a protest outside a BRS MP's residence in Hyderabad over the issue.",
    "source": "Outlook India",
    "source_url": "https://www.outlookindia.com/national/breaking-india-news-live-updates-weather-aqi-today-delhi-delimitation-bill-pm-modi-up-elections-punjab-poll-dec-4",
-   "img": "https://cf-images.assettype.com/outlookindia/2026-12-04/vlgjgemi/PTI12042026000215B.jpg.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "img": "https://eedina.com/wp-content/uploads/Mamata-Banerjee-16-1068x561.jpg",
    "tags": [
-    "#AmarinderSingh",
-    "#Congress",
-    "#Punjab",
-    "#PunjabElections",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-04-17-bharat-2.html"
-  },
-  {
-   "id": "2026-12-04-17-bharat-3",
-   "cat": "bharat",
-   "title_hi": "पश्चिम बंगाल के वरिष्ठ नेता मदन मित्रा का 72 साल की उम्र में निधन, जन्मदिन के अगले ही दिन दिल का दौरा",
-   "title_en": "West Bengal veteran leader Madan Mitra dies at 72, a day after his birthday, after cardiac arrest",
-   "body_hi": "पश्चिम बंगाल के पूर्व मंत्री और वरिष्ठ तृणमूल कांग्रेस नेता मदन मित्रा का शुक्रवार को कोलकाता के एक निजी अस्पताल में निधन हो गया। वे 72 साल के थे। गुरुवार को उन्होंने अपना 72वाँ जन्मदिन मनाया था और शुक्रवार दोपहर सीने में तेज़ तकलीफ के बाद उन्हें अस्पताल ले जाया गया, जहाँ दिल का दौरा पड़ने से उनका निधन हुआ।\n\nकामारहाटी से चार बार विधायक रहे मित्रा ममता बनर्जी के करीबी माने जाते थे। जुलाई 2026 में वे ऋतब्रत बनर्जी के नेतृत्व वाले बाग़ी तृणमूल धड़े — डेमोक्रेटिक तृणमूल कांग्रेस — में चले गए थे।",
-   "body_en": "Former West Bengal minister and senior Trinamool Congress leader Madan Mitra died at a private hospital in Kolkata on Friday. He was 72. He had celebrated his 72nd birthday on Thursday and was rushed to hospital on Friday afternoon after complaining of severe chest discomfort, where he died of a cardiac arrest.\n\nMitra, a four-time MLA from Kamarhati, was considered a close associate of Mamata Banerjee. In July 2026, he had moved to the rebel Trinamool faction — the Democratic Trinamool Congress — led by Ritabrata Banerjee.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/national/west-bengal/madan-mitra-tmc-mla-ritabrata-banerjee-passes-away/article71776319.ece",
-   "img": "https://th-i.thgim.com/public/incoming/2obe37/article71776461.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-04%20at%2014.39.41.jpeg",
-   "tags": [
-    "#MadanMitra",
+    "#MamataBanerjee",
+    "#DelimitationBill",
     "#WestBengal",
     "#TMC",
-    "#Kolkata",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-04-17-bharat-3.html"
+   "page": "khabar/2026-12-04-21-bharat-1.html"
   },
   {
-   "id": "2026-12-04-17-duniya-1",
-   "cat": "duniya",
-   "title_hi": "रूस के सारोव परमाणु अनुसंधान केंद्र में आग, पाँच कर्मचारियों की मौत; विकिरण का कोई खतरा नहीं",
-   "title_en": "Fire at Russia's Sarov nuclear research centre kills five staff; no radiation risk, authorities say",
-   "body_hi": "रूस के सारोव स्थित मुख्य परमाणु अनुसंधान केंद्र में गुरुवार शाम एक गंभीर हादसे के बाद आग लग गई, जिसमें पाँच कर्मचारियों की मौत हो गई। रूसी आपातकालीन मंत्रालय ने शुक्रवार को इसकी पुष्टि की। अधिकारियों के अनुसार हादसा गैर-परमाणु उत्पादन वाली औद्योगिक इकाई में हुआ और विकिरण का स्तर सामान्य बना हुआ है।\n\nकेंद्र ने कहा कि आम जनता या पर्यावरण को कोई खतरा नहीं है और विखंडनीय पदार्थों वाली सुविधाओं को कोई नुकसान नहीं पहुँचा। सारोव एक बंद शहर है, जो रूस के परमाणु हथियार अनुसंधान का प्रमुख केंद्र माना जाता है। हादसे का कारण पता लगाया जा रहा है।",
-   "body_en": "A fire broke out after a serious incident on Thursday evening at Russia's main nuclear research centre in Sarov, killing five employees, the Russian Emergencies Ministry confirmed on Friday. Authorities said the incident occurred at an industrial site housing non-nuclear production facilities, and radiation levels remain within normal limits.\n\nThe centre said there is no threat to the public or the environment and no risk to facilities containing fissile materials. Sarov is a closed city regarded as the heart of Russia's nuclear weapons research. The cause of the incident is being established.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-15T084333Z_1290572051_RC24CHAQ6SER_RTRMADP_3_RUSSIA-ENERGY-1796374611.jpg?resize=1920%2C1440",
+   "id": "2026-12-04-21-bharat-2",
+   "cat": "bharat",
+   "title_hi": "बिलकिस बानो सुप्रीम कोर्ट पहुँचीं, दो दोषियों की अपील में पक्षकार बनने और केस के काग़ज़ात माँगे",
+   "title_en": "Bilkis Bano moves Supreme Court, seeks to join convicts' appeal and access case papers",
+   "body_hi": "बिलकिस बानो ने शुक्रवार को सुप्रीम कोर्ट का दरवाज़ा खटखटाया है। उन्होंने 2002 के गुजरात दंगों के दौरान सामूहिक दुष्कर्म और हत्या के मामले में दो दोषियों की ओर से दायर अपीलों में खुद को पक्षकार बनाए जाने और मामले के काग़ज़ात तक पहुँच की माँग की है।\n\nसुप्रीम कोर्ट इस याचिका पर सुनवाई के लिए सहमत हो गया है। यह मामला देश के सबसे चर्चित और संवेदनशील मामलों में से एक है, जिस पर लंबे समय से कानूनी लड़ाई चल रही है।",
+   "body_en": "Bilkis Bano on Friday approached the Supreme Court, seeking to be impleaded in the appeals filed by two convicts in the 2002 Gujarat riots gangrape and murder case, and to access the case papers.\n\nThe Supreme Court has agreed to hear the plea. The case is one of the country's most widely followed and sensitive legal battles, which has been fought in the courts for a long time.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/top-news-of-the-day-december-4-2026/article71776963.ece",
+   "img": "https://th-i.thgim.com/public/incoming/rbkdwt/article71777168.ece/alternates/LANDSCAPE_1200/20261204100L.jpg",
    "tags": [
-    "#Russia",
-    "#Sarov",
-    "#NuclearCentre",
+    "#BilkisBano",
+    "#SupremeCourt",
+    "#Gujarat",
+    "#Justice",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-04-21-bharat-2.html"
+  },
+  {
+   "id": "2026-12-04-21-bharat-3",
+   "cat": "bharat",
+   "title_hi": "भारत और अंगोला के बीच 7 समझौते, प्रसार भारती और अंगोला रेडियो-टीवी के बीच भी सहयोग होगा",
+   "title_en": "India and Angola sign seven MoUs, including broadcasting cooperation between Prasar Bharati and Angola Radio & TV",
+   "body_hi": "भारत और अंगोला ने शुक्रवार को नई दिल्ली में हुई संयुक्त आयोग की बैठक के बाद कुल सात समझौतों और सहमतियों पर हस्ताक्षर किए। बैठक में विदेश मंत्री डॉ. एस. जयशंकर और अंगोला के विदेश मंत्री टेटे एंटोनियो शामिल हुए।\n\nसमझौतों में प्रसार भारती और अंगोला रेडियो व टेलीविज़न के बीच प्रसारण सहयोग भी शामिल है। दोनों देशों ने द्विपक्षीय रिश्तों को और मज़बूत करने पर सहमति जताई है।",
+   "body_en": "India and Angola signed a total of seven MoUs and agreements on Friday after a Joint Commission Meeting in New Delhi between External Affairs Minister Dr S. Jaishankar and his Angolan counterpart Tete Antonio.\n\nThe agreements include cooperation on broadcasting between Prasar Bharati and Angola Radio & TV. Both countries agreed to further strengthen their bilateral ties.",
+   "source": "Akashvani News",
+   "source_url": "https://newsonair.gov.in/category/international/",
+   "img": "https://th-i.thgim.com/public/incoming/9qmw03/article67753898.ece/alternates/LANDSCAPE_660/20240118524L.jpg",
+   "tags": [
+    "#IndiaAngola",
+    "#Jaishankar",
+    "#MoU",
+    "#Diplomacy",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-04-21-bharat-3.html"
+  },
+  {
+   "id": "2026-12-04-21-duniya-1",
+   "cat": "duniya",
+   "title_hi": "होरमुज़ जलडमरूमध्य में समुद्री बारूदी सुरंगों से टकराकर तीन टैंकरों में धमाके और आग",
+   "title_en": "Three tankers hit by explosions and fires after striking naval mines in Strait of Hormuz, Iran says",
+   "body_hi": "ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (आईआरजीसी) की नौसेना ने शुक्रवार को कहा कि गुरुवार रात से होरमुज़ जलडमरूमध्य में समुद्री बारूदी सुरंगों से टकराने के बाद तीन टैंकरों में धमाके हुए और आग लग गई। दो और टैंकर इलाक़ा छोड़कर चले गए।\n\nइस घटना से दुनिया के सबसे अहम तेल मार्ग पर तनाव और बढ़ गया है। अमेरिका ने कहा है कि ईरान की नाकेबंदी के तहत उसके बलों ने अब तक 163 वाणिज्यिक जहाज़ों को वापस लौटाया है।",
+   "body_en": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy said on Friday that three tankers were hit by explosions and fires after striking naval mines in the Strait of Hormuz since Thursday night. Two more tankers left the area.\n\nThe incident has further raised tensions on one of the world's most important oil routes. The United States said its forces have turned back 163 commercial vessels under the naval blockade of Iran.",
+   "source": "Gulf News",
+   "source_url": "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+   "img": "https://publisher.tbsnews.net/sites/default/files/styles/big_3/public/images/2024/04/10/oil_tankers_pass_through_the_strait_of_hormuz.jpg",
+   "tags": [
+    "#Hormuz",
+    "#Iran",
+    "#OilTanker",
+    "#MiddleEast",
+    "#WorldNews"
+   ],
+   "page": "khabar/2026-12-04-21-duniya-1.html"
+  },
+  {
+   "id": "2026-12-04-21-duniya-2",
+   "cat": "duniya",
+   "title_hi": "इंडोनेशिया के पापुआ क्षेत्र में दो दिन की हिंसा में 64 लोगों की मौत, हज़ारों विस्थापित",
+   "title_en": "Riots linked to Papua independence kill 64 in Indonesia, thousands displaced",
+   "body_hi": "इंडोनेशिया के पूर्वी पापुआ द्वीप में स्वतंत्रता की माँग से जुड़ी दो दिन की हिंसा में 64 लोगों की मौत हो गई और हज़ारों लोग विस्थापित हुए हैं। पुलिस ने शुक्रवार को यह जानकारी दी। हिंसा कई शहरों में फैली।\n\nपापुआ इंडोनेशिया का सबसे पूर्वी क्षेत्र है, जहाँ लंबे समय से अलगाववादी भावनाएँ रही हैं। अधिकारी स्थिति पर क़ाबू पाने की कोशिश कर रहे हैं और प्रभावित इलाक़ों में सुरक्षा बढ़ा दी गई है।",
+   "body_en": "Two days of riots linked to the independence ambitions of easternmost Papua Island in Indonesia killed 64 people and displaced thousands across multiple cities, police said on Friday.\n\nPapua is Indonesia's easternmost region, where separatist sentiments have persisted for a long time. Authorities are trying to bring the situation under control, and security has been stepped up in the affected areas.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/top-news-of-the-day-december-4-2026/article71776963.ece",
+   "img": "https://image.api.sportal365.com/process/smp-images-production/pulse.com.gh/07082024/6c96ee89-6ac8-4648-b214-917a13b02973",
+   "tags": [
+    "#Indonesia",
+    "#Papua",
+    "#Unrest",
     "#WorldNews",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-04-17-duniya-1.html"
+   "page": "khabar/2026-12-04-21-duniya-2.html"
   },
   {
-   "id": "2026-12-04-17-duniya-2",
+   "id": "2026-12-04-21-duniya-3",
    "cat": "duniya",
-   "title_hi": "राष्ट्रपति ट्रंप ने एक दिन में 63 लोगों को माफ़ी दी, दूसरे कार्यकाल में माफ़ियों की संख्या पहले कार्यकाल से ज़्यादा",
-   "title_en": "President Trump grants 63 pardons and commutations in a day; second-term clemency now exceeds first term",
-   "body_hi": "अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने गुरुवार को 63 लोगों को माफ़ी और सज़ा में छूट दी। व्हाइट हाउस के अनुसार इनमें नशीली दवाओं से जुड़े मामलों और स्वच्छ वायु अधिनियम के उल्लंघन के दोषी लोग शामिल हैं। इससे पहले गुरुवार तक ट्रंप अपने दूसरे कार्यकाल में करीब 220 माफ़ियाँ दे चुके थे।\n\nइस ताज़ा फैसले के साथ ट्रंप के दूसरे कार्यकाल की माफ़ियों की संख्या उनके पहले कार्यकाल की कुल 144 माफ़ियों से आगे निकल गई है। माफ़ी की प्रक्रिया को लेकर सवाल भी उठ रहे हैं — रिपोर्टों के अनुसार दूसरे कार्यकाल की करीब 70 प्रतिशत माफ़ियाँ न्याय विभाग की माफ़ी शाखा से गुज़रे बिना दी गई हैं।",
-   "body_en": "US President Donald Trump on Thursday granted 63 pardons and commutations, the White House said. The latest clemency decisions include people convicted of drug-related offences and violations of the Clean Air Act. Before Thursday's announcement, Trump had granted roughly 220 pardons in his second term.\n\nWith the latest decisions, Trump's second-term pardon tally has now crossed the 144 pardons he issued during his first term. Questions are also being raised about the clemency process — reports say around 70 per cent of his second-term clemency actions have bypassed the Justice Department's pardon office.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b11f3a05e4c6-1796338592.jpg?resize=1920%2C1440",
+   "title_hi": "हूती मिसाइल को रियाद के ऊपर मार गिराया, सऊदी वायु रक्षा ने किया नाकाम; यूएई ने हमले की निंदा की",
+   "title_en": "Saudi air defences intercept Houthi missile targeting Riyadh; UAE condemns attack",
+   "body_hi": "सऊदी अरब की वायु रक्षा प्रणाली ने शुक्रवार को यमन के हूती समूह की ओर से रियाद को निशाना बनाकर दाग़ी गई एक क्रूज़ मिसाइल को रोककर नष्ट कर दिया। संयुक्त अरब अमीरात ने रियाद पर हुए इस हमले की कड़ी निंदा की है, जिसमें कई लोग घायल हुए।\n\nइससे पहले हूती समूह ने सऊदी अरब में एक सैन्य ठिकाने पर हमला किया था, जिसमें सीरिया के नौसेना प्रमुख समेत चार सीरियाई सैन्य अधिकारी मारे गए थे। क्षेत्र में तनाव लगातार बढ़ रहा है।",
+   "body_en": "Saudi Arabia's air defences intercepted and destroyed a cruise missile launched by Yemen's Houthi group targeting Riyadh on Friday. The United Arab Emirates strongly condemned the attack on Riyadh, in which several people were injured.\n\nEarlier, the Houthis had struck a military base in Saudi Arabia, killing Syria's navy commander and three other Syrian military officers. Tensions in the region continue to rise.",
+   "source": "Gulf News",
+   "source_url": "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+   "img": "https://entrepreneuralarabiya.com/wp-content/uploads/2021/04/riyadh-Saudi-Untitled.png",
    "tags": [
-    "#Trump",
-    "#USA",
-    "#Pardon",
-    "#WorldNews",
-    "#TaazaKhabar"
+    "#SaudiArabia",
+    "#Riyadh",
+    "#Houthi",
+    "#MiddleEast",
+    "#WorldNews"
    ],
-   "page": "khabar/2026-12-04-17-duniya-2.html"
+   "page": "khabar/2026-12-04-21-duniya-3.html"
   },
   {
-   "id": "2026-12-04-17-khel-1",
+   "id": "2026-12-04-21-khel-1",
    "cat": "khel",
-   "title_hi": "भारत दौरे के लिए श्रीलंका ने दोनों टीमों का ऐलान किया, कुसल मेंडिस दोनों फॉर्मेट में कप्तान",
-   "title_en": "Sri Lanka name squads for India tour, Kusal Mendis to lead in both formats",
-   "body_hi": "श्रीलंका ने 13 दिसंबर से शुरू हो रहे भारत दौरे के लिए गुरुवार को वनडे और टी20 दोनों फॉर्मेट की 15-15 सदस्यों वाली टीमें घोषित कर दीं। विकेटकीपर-बल्लेबाज़ कुसल मेंडिस दोनों टीमों की कप्तानी करेंगे। दासुन शनाका दोनों टीमों में शामिल हैं, जबकि वनिंदु हसरंगा को सिर्फ वनडे टीम में जगह मिली है।\n\nतीन वनडे 13, 16 और 19 दिसंबर को विशाखापत्तनम, बेंगलुरु और अहमदाबाद में खेले जाएँगे। इसके बाद तीन टी20 मैच 22, 24 और 27 दिसंबर को राजकोट, कटक और पुणे में होंगे। भारत की टीम का ऐलान शुक्रवार को होना है।",
-   "body_en": "Sri Lanka on Thursday named 15-member squads for both the ODI and T20I formats for their tour of India starting December 13. Wicketkeeper-batter Kusal Mendis will captain both teams. Dasun Shanaka features in both squads, while Wanindu Hasaranga has been picked only for the ODIs.\n\nThe three ODIs will be played on December 13, 16 and 19 in Visakhapatnam, Bengaluru and Ahmedabad. The three T20Is follow on December 22, 24 and 27 in Rajkot, Cuttack and Pune. India's squad is to be announced on Friday.",
-   "source": "The Daily Pioneer",
-   "source_url": "https://dailypioneer.com/sports/sl-name-squads-for-india-tour-kusal-mendis-to-lead-in-both-formats",
-   "img": "https://media.assettype.com/dailypioneer%2F2026-12-04%2Fbc3mcc5x%2FSL-name-squads-for-India-tour-Kusal-Mendis-to-lead-in-both-formats.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "title_hi": "श्रीलंका सीरीज़ के लिए टीम इंडिया का ऐलान: संजू सैमसन टी20 से बाहर, केएल राहुल वनडे उप-कप्तान; बुमराह की वापसी",
+   "title_en": "India announce squads for Sri Lanka series: Sanju Samson dropped from T20Is, KL Rahul ODI vice-captain; Bumrah returns",
+   "body_hi": "बीसीसीआई ने शुक्रवार को श्रीलंका के खिलाफ घरेलू वनडे और टी20 सीरीज़ के लिए भारतीय टीमों का ऐलान कर दिया। सबसे बड़ा फैसला संजू सैमसन को टी20 टीम से बाहर करना रहा — सैमसन इस साल की शुरुआत में टी20 विश्व कप जीतने वाली टीम के 'प्लेयर ऑफ द टूर्नामेंट' थे। उनकी जगह प्रभसिमरन सिंह को रिज़र्व विकेटकीपर के तौर पर चुना गया है।\n\nश्रेयस अय्यर से वनडे उप-कप्तानी छीनकर केएल राहुल को सौंपी गई है, जबकि अय्यर टी20 टीम के कप्तान बने रहेंगे। जसप्रीत बुमराह जुलाई के बाद पहली बार वनडे टीम में लौटे हैं और रवींद्र जडेजा की भी वापसी हुई है। हार्दिक पांड्या दोनों टीमों में नहीं हैं।",
+   "body_en": "The BCCI on Friday announced India's squads for the home ODI and T20I series against Sri Lanka. The biggest call was dropping Sanju Samson from the T20I side — Samson was the player of the tournament in India's T20 World Cup win earlier this year. Prabhsimran Singh has been picked as the reserve wicketkeeper in his place.\n\nShreyas Iyer has been removed as ODI vice-captain, with KL Rahul taking over the role, while Iyer remains T20I captain. Jasprit Bumrah returns to the ODI squad for the first time since July, and Ravindra Jadeja is also back. Hardik Pandya is absent from both squads.",
+   "source": "Sportstar",
+   "source_url": "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-whiteball-squads-takeaways-sanju-samson-dropped-shreyas-iyer/article71777608.ece",
+   "img": "https://ss-i.thgim.com/public/incoming/rzhw39/article71777620.ece/alternates/LANDSCAPE_1200/11908_2_12_2026_12_10_20_1_DSC_0086.JPG",
    "tags": [
-    "#Cricket",
-    "#SriLanka",
     "#TeamIndia",
     "#INDvsSL",
+    "#SanjuSamson",
+    "#KLRahul",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-04-17-khel-1.html"
+   "page": "khabar/2026-12-04-21-khel-1.html"
   },
   {
-   "id": "2026-12-04-17-khel-2",
+   "id": "2026-12-04-21-khel-2",
    "cat": "khel",
-   "title_hi": "हॉकी इंडिया चुनाव: आर.पी. सिंह अध्यक्ष बनने के प्रबल दावेदार, भोला नाथ महासचिव पद पर बने रहने की ओर",
-   "title_en": "Hockey India elections: RP Singh front-runner for president, Bhola Nath set to retain secretary general post",
-   "body_hi": "हॉकी इंडिया के शनिवार, 5 दिसंबर को होने वाले चुनावों में पूर्व भारतीय फॉरवर्ड राम प्रकाश सिंह अध्यक्ष पद के प्रबल दावेदार हैं। मौजूदा अध्यक्ष और दिग्गज खिलाड़ी दिलीप तिर्की के मैदान से हटने के बाद आर.पी. सिंह की राह लगभग साफ मानी जा रही है। महासचिव पद पर भोला नाथ सिंह के बने रहने की संभावना है।\n\nदोनों पदों पर दिल्ली हॉकी के हितेश सिंधवानी चुनौती दे रहे हैं, लेकिन उन्हें ज़्यादा समर्थन मिलने की उम्मीद नहीं है। सुप्रीम कोर्ट ने ओडिशा हाईकोर्ट के रोक वाले आदेशों को खारिज़ करके चुनाव का रास्ता साफ किया था। आर.पी. सिंह ने कहा है कि चुने जाने पर उनका ध्यान जमीनी स्तर पर हॉकी मज़बूत करने पर होगा।",
-   "body_en": "Former India forward Ram Prakash Singh is the front-runner to become the next president of Hockey India in the federation's elections on Saturday, December 5. His path is considered almost clear after incumbent president and legendary player Dilip Tirkey withdrew from the race. Bhola Nath Singh is expected to retain the secretary general's post.\n\nHitesh Sindwani of Delhi Hockey is contesting both posts but is unlikely to gather much support. The Supreme Court set aside Odisha High Court orders that had stayed the elections, clearing the way for the polls. RP Singh has said his focus, if elected, will be on strengthening hockey at the grassroots level.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/sport/hockey/hockey-india-elections-rp-singh-bhola-nath-front-runners-for-president-and-secretarys-posts/article71775970.ece",
-   "img": "https://th-i.thgim.com/public/incoming/1zz3f7/article71776006.ece/alternates/LANDSCAPE_1200/TH02-RP-SINGH.jpg",
+   "title_hi": "श्रीलंका वनडे के बाद गौतम गंभीर लेंगे छोटा ब्रेक, ज़िम्बाब्वे सीरीज़ में वीवीएस लक्ष्मण संभालेंगे टीम",
+   "title_en": "Gautam Gambhir to take a break after Sri Lanka ODIs; VVS Laxman to take charge for Zimbabwe series",
+   "body_hi": "भारतीय टीम के मुख्य कोच गौतम गंभीर और उनके सहयोगी स्टाफ श्रीलंका के खिलाफ वनडे सीरीज़ के बाद टीम की ज़िम्मेदारियों से छोटा ब्रेक लेंगे। इस दौरान बीसीसीआई सेंटर ऑफ एक्सीलेंस के प्रमुख वीवीएस लक्ष्मण ज़िम्बाब्वे के खिलाफ घरेलू वनडे सीरीज़ में भारतीय टीम की कमान संभालेंगे।\n\nरिपोर्टों के अनुसार यह ब्रेक जनवरी में ऑस्ट्रेलिया के खिलाफ घरेलू टेस्ट सीरीज़ से पहले कोचिंग स्टाफ को तरोताज़ा होने का मौक़ा देने के लिए लिया जा रहा है।",
+   "body_en": "India head coach Gautam Gambhir and his support staff are set to take a short break from team duties following the ODI series against Sri Lanka. During their absence, VVS Laxman, who heads the BCCI Centre of Excellence, is expected to take charge of the Indian team for the home ODI series against Zimbabwe.\n\nReports say the break is aimed at giving the coaching staff time to recharge ahead of India's crucial home Test series against Australia in January.",
+   "source": "NDTV Sports",
+   "source_url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/india-squad-announcement-live-updates-sri-lanka-series-odi-t20i-team-india-selection-virat-kohli-rohit-sharma-vaibhav-sooryavanshi-12415004",
+   "img": "https://images.mykhel.com/ta/img/2026/08/gautam-gambhir-a600-29271786759962.jpg",
    "tags": [
-    "#Hockey",
-    "#HockeyIndia",
-    "#RPSingh",
-    "#Sports",
+    "#GautamGambhir",
+    "#VVSLaxman",
+    "#TeamIndia",
+    "#Cricket",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-04-17-khel-2.html"
+   "page": "khabar/2026-12-04-21-khel-2.html"
   },
   {
-   "id": "2026-12-04-17-vyapar-1",
+   "id": "2026-12-04-21-vyapar-1",
    "cat": "vyapar",
-   "title_hi": "आरबीआई की दर बढ़ोतरी के बाद भी बाज़ार हरे निशान में बंद, सेंसेक्स 430 अंक चढ़ा; बैंक शेयरों ने संभाला",
-   "title_en": "Markets close higher despite RBI rate hike, Sensex up 430 points; banking stocks lead rebound",
-   "body_hi": "भारतीय शेयर बाज़ार शुक्रवार को आरबीआई की 50 बेसिस पॉइंट की दर बढ़ोतरी के बावजूद हरे निशान में बंद हुए और लगातार तीन सत्रों की गिरावट का सिलसिला टूटा। सेंसेक्स 429.57 अंक (0.52 प्रतिशत) चढ़कर 83,796.94 पर और निफ्टी 50.40 अंक (0.20 प्रतिशत) बढ़कर 25,698.90 पर बंद हुआ।\n\nदर बढ़ोतरी की घोषणा के बाद सेंसेक्स दिन के निचले स्तर 82,962.25 तक गिरा था, लेकिन बैंक शेयरों में तेज़ खरीदारी से बाज़ार ने वापसी की। निफ्टी बैंक 1.33 प्रतिशत चढ़ा। एचसीएल टेक, एक्सिस बैंक, कोटक महिंद्रा बैंक, टीसीएस और एचयूएल सबसे ज़्यादा चढ़ने वाले शेयरों में रहे।",
-   "body_en": "Indian equity markets closed higher on Friday despite the RBI's 50-basis-point rate hike, snapping a three-session losing streak. The Sensex rose 429.57 points (0.52 per cent) to close at 83,796.94, while the Nifty gained 50.40 points (0.20 per cent) to 25,698.90.\n\nThe Sensex had fallen to the day's low of 82,962.25 soon after the rate-hike announcement, but strong buying in banking stocks helped the market rebound. The Nifty Bank index rose 1.33 per cent. HCL Technologies, Axis Bank, Kotak Mahindra Bank, TCS and HUL were among the biggest gainers.",
-   "source": "Moneycontrol",
-   "source_url": "https://www.moneycontrol.com/news/business/markets/taking-stock-market-welcomes-rbi-s-50-bps-rate-hike-nifty-rises-to-25-700-sensex-jumps-430-pts-14096015.html",
-   "img": "https://images.moneycontrol.com/static-mcnews/2026/11/20261102101231_Sensex_up_nifty_airline.jpg",
+   "title_hi": "ओईसीडी ने 2026 के लिए वैश्विक विकास अनुमान बढ़ाकर 3.2 प्रतिशत किया, 2027 के लिए भी उम्मीद बढ़ी",
+   "title_en": "OECD raises 2026 global growth forecast to 3.2 per cent, lifts outlook for 2027 too",
+   "body_hi": "आर्थिक सहयोग और विकास संगठन (ओईसीडी) ने 2026 के लिए वैश्विक विकास का अनुमान बढ़ाकर 3.2 प्रतिशत कर दिया है, जो सितंबर के 2.9 प्रतिशत के अनुमान से ज़्यादा है। पेरिस स्थित 38 औद्योगिक देशों के इस समूह ने 2027 के लिए भी विकास अनुमान बढ़ाकर 3.0 प्रतिशत किया है।\n\nओईसीडी के इस कदम को वैश्विक अर्थव्यवस्था के लिए सकारात्मक संकेत माना जा रहा है, हालाँकि भू-राजनीतिक तनाव और व्यापार से जुड़ी अनिश्चितताएँ अब भी बनी हुई हैं।",
+   "body_en": "The Organisation for Economic Co-operation and Development (OECD) has raised its global growth forecast for 2026 to 3.2 per cent, up from a September estimate of 2.9 per cent. The Paris-based group of 38 industrialised countries also lifted its growth forecast for 2027 to 3.0 per cent.\n\nThe move is seen as a positive signal for the world economy, although geopolitical tensions and trade-related uncertainties remain.",
+   "source": "Gulf News",
+   "source_url": "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+   "img": "https://edgeconsultancykw.com/wp-content/uploads/2026/09/OECD-Headquarters-entrance-France.png.webp",
    "tags": [
-    "#Sensex",
-    "#Nifty",
+    "#OECD",
+    "#GlobalEconomy",
+    "#Growth",
+    "#WorldNews",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-04-21-vyapar-1.html"
+  },
+  {
+   "id": "2026-12-04-21-vyapar-2",
+   "cat": "vyapar",
+   "title_hi": "आईडीएफसी फर्स्ट बैंक बोर्ड ने 7,500 करोड़ रुपये जुटाने की योजना को मंज़ूरी दी, वॉरबर्ग पिनकस भी निवेशक",
+   "title_en": "IDFC First Bank board approves plan to raise up to Rs 7,500 crore, Warburg Pincus among investors",
+   "body_hi": "आईडीएफसी फर्स्ट बैंक ने शुक्रवार को कहा कि उसके बोर्ड ने इक्विटी शेयरों और वॉरंट के तरजीही आवंटन के ज़रिए 7,500 करोड़ रुपये तक जुटाने की योजना को मंज़ूरी दे दी है। निवेशकों में वॉरबर्ग पिनकस समेत चुनिंदा घरेलू और विदेशी संस्थागत निवेशक शामिल हैं।\n\nबैंक का यह कदम उसकी पूँजी स्थिति को मज़बूत करेगा और आने वाले समय में कर्ज़ देने की क्षमता बढ़ाएगा।",
+   "body_en": "IDFC First Bank on Friday said its board has approved a fundraising plan of up to Rs 7,500 crore through a preferential issue of equity shares and warrants to a select group of domestic and foreign institutional investors, including Warburg Pincus.\n\nThe move will strengthen the bank's capital position and increase its capacity to lend in the coming period.",
+   "source": "The Economic Times",
+   "source_url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
+   "img": "https://economictimes.indiatimes.com/thumb/msid-136437667,width-1200,height-900,resizemode-4,imglength-1976819/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026.jpg",
+   "tags": [
+    "#IDFCFirstBank",
+    "#Banking",
+    "#Fundraise",
     "#ShareBazaar",
-    "#RBI",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-04-17-vyapar-1.html"
-  },
-  {
-   "id": "2026-12-04-17-vyapar-2",
-   "cat": "vyapar",
-   "title_hi": "ट्रंप का दावा: 200 प्रतिशत टैरिफ की धमकी से एप्पल अमेरिका में 600 अरब डॉलर का उत्पादन ला रहा है",
-   "title_en": "Trump credits 200% tariff threat for Apple's $600 billion US manufacturing push",
-   "body_hi": "अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने गुरुवार को कहा कि 200 प्रतिशत टैरिफ की धमकी के चलते टेक कंपनी एप्पल अमेरिका में 600 अरब डॉलर का उत्पादन और संयंत्र निर्माण ला रही है। ट्रंप के अनुसार एप्पल पहले लगभग पूरा उत्पादन चीन में करती थी, और अब वह अमेरिका में संयंत्र बना रही है।\n\nट्रंप ने कहा कि सभी बड़ी कंपनियाँ अमेरिका में आना चाहती हैं, क्योंकि वे 15, 20, 25, 50, 100 या 200 प्रतिशत टैरिफ नहीं देना चाहतीं। उन्होंने यह भी दावा किया कि अमेरिका की अर्थव्यवस्था 4.4 प्रतिशत की रफ्तार से बढ़ रही है।",
-   "body_en": "US President Donald Trump said on Thursday that a 200 per cent tariff threat pushed tech giant Apple to shift USD 600 billion in manufacturing and plant construction to the United States. According to Trump, Apple earlier built almost everything in China and is now building plants in the US.\n\nTrump said all major firms want to come to the US because they do not want to pay tariffs of 15, 20, 25, 50, 100 or 200 per cent. He also claimed that the US economy was growing at a pace of 4.4 per cent.",
-   "source": "News18",
-   "source_url": "https://www.news18.com/world/please-sir-dont-do-anything-trump-credits-tariff-threats-for-apples-us-manufacturing-push-ws-lrt-10452010.html",
-   "img": "https://d2udx5iz3h7s4h.cloudfront.net/2025/8/6/AP/image/Trump_64216.jpg?width=1080&format=jpg&quality=80",
-   "tags": [
-    "#Apple",
-    "#Trump",
-    "#Tariff",
-    "#Manufacturing",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-04-17-vyapar-2.html"
+   "page": "khabar/2026-12-04-21-vyapar-2.html"
   }
  ]
 }
