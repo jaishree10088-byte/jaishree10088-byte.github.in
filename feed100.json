@@ -1,269 +1,325 @@
 {
- "updated_at": "2026-12-06T21:07:03+05:30",
- "count": 33,
+ "updated_at": "2026-12-07T05:08:06+05:30",
+ "count": 40,
  "items": [
   {
-   "t": "Minnesota police chief fatally shot confronting suspects allegedly breaking into his car , two in custody",
-   "u": "https://nypost.com/2026/12/06/us-news/minnesota-police-chief-fatally-shot-confronting-suspects-allegedly-breaking-into-his-car-two-in-custody/",
-   "img": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-ynuf96f0e-1796539567542.jpg?quality=75&strip=all&1796521596",
+   "t": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
+   "u": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
+   "img": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/11/Shrroms1.jpg",
+   "d": "reason.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Uncovered : Florida homeowners expected cheaper insurance . Here why they didnt get it",
+   "u": "https://www.aol.com/articles/uncovered-florida-homeowners-expected-cheaper-150000000.html",
+   "img": "https://hermes.media.transform.aol.com/21df7b25d1d7d9e469d63e91493c2b5d38a5e2d1/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/06/233a1157-9906-3e0c-8ed0-e956b3e73a45/d022454f-b7e5-4eca-82b5-86b101ac0d0e.jpg",
+   "d": "aol.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "AXIAN targets triple mobile money capacity with Huawei",
+   "u": "https://www.nyasatimes.com/axian-targets-triple-mobile-money-capacity-with-huawei/",
+   "img": "https://www.nyasatimes.com/wp-content/uploads/Screenshot_20261206_154739_Word.jpg",
+   "d": "nyasatimes.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "PDK to take part in march for Nasim Haradinaj , Vlora Çitaku announces",
+   "u": "http://fax.al/news/49127853/pdk-to-take-part-in-march-for-nasim-haradinaj-vlora-citaku-announces",
+   "img": "https://i0.wp.com/albeu.com/wp-content/uploads/2026/12/repost-1796565626334-obuhu.jpeg?fit=851%2C544&ssl=1",
+   "d": "fax.al",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+   "u": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/9c111d3dfab75ba1dae218a0d9936afb2c0ec9ee-1920x1280.jpg",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "This Cybersecurity Stock Just Topped Wall Street Expectations , and It Still Much Cheaper Than CrowdStrike and Palo Alto Networks",
+   "u": "https://www.fool.com/investing/2026/12/06/this-cybersecurity-stock-topped-wall-street-s-expectations-cheaper-crowdstrike-palo-alto-networks/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/7b84a5fe10c31fd518e0a0e558981f583c1f8c24-1280x720.jpg",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Contradictions in Canada constitution make it work",
+   "u": "https://www.stcatharinesstandard.ca/opinion/contributors/this-contradiction-might-make-canada-a-laughing-stock-but-i-m-willing-to-live-with-it/article_032a015a-2bcb-5777-a5f5-bd1a8934a68e.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/stcatharinesstandard.ca/content/tncms/assets/v3/editorial/d/21/d2105097-73a2-5050-a21f-a7ec9c19f585/6b1566570fe59.image.jpg?crop=1757%2C922%2C0%2C128",
+   "d": "stcatharinesstandard.ca",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "President Donald Trump Pledged Not to Touch Social Security , but Ended Up Delivering a Double Whammy to America Top Retirement Program",
+   "u": "https://www.fool.com/retirement/2026/12/06/donald-trump-pledged-not-touch-social-security-ended-up-delivering-double-whammy-to-top-retirement-program/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/0042b2f01c0e67ac94aa16c1db3c2e86a2431911-3000x2000.jpg",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "AI has upended the security of our online world",
+   "u": "https://www.stcatharinesstandard.ca/opinion/columnists/this-is-what-s-behind-the-sudden-rash-of-cyberattacks-better-prepare-for-some-chaos/article_a0844b32-c26c-5c4c-beda-ec9ea7ef3cfb.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/stcatharinesstandard.ca/content/tncms/assets/v3/editorial/7/a7/7a7dcf4d-d1ce-5c0b-812f-eac268b07af6/6b1356d5e226a.image.jpg?crop=1763%2C926%2C0%2C124",
+   "d": "stcatharinesstandard.ca",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Toy drive a legacy to a homeless man in Aurora",
+   "u": "https://www.chicagotribune.com/2026/12/06/column-toy-drive-a-legacy-to-a-homeless-man-and-the-north-aurora-couple-who-befriended-him/",
+   "img": "https://www.chicagotribune.com/wp-content/uploads/2026/12/ABN-L-CROSBYTOYDRIVE1206-01.jpg",
+   "d": "chicagotribune.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Found ! These 17 Quiet - Luxury Creamy White Sweaters Look Straight Out of a Designer Boutique",
+   "u": "https://www.aol.com/articles/found-17-quiet-luxury-creamy-111549000.html",
+   "img": "https://hermes.media.static.aol.com/media/2026/12/06/a48dbed3-d67f-3d46-8132-b5ec02333180/e87c1ee0-39c7-4dd7-92ec-1a075baffc1d.jpg",
+   "d": "aol.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+   "u": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/f8ad4208a019fbf9383d6b8c037e56772bd7d649-3000x2000.jpg",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "This Hydrogen Stock Cut Its Cash Burn by More Than Half in 1 Quarter . Here How Long Its Cash Lasts .",
+   "u": "https://www.fool.com/investing/2026/12/06/this-hydrogen-stock-cut-its-cash-burn-by-more-than-half-in-one-quarter-heres-how-long-its-cash-lasts/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/23557f8edf18b11af1c5096a01dc94b4d92efdb1-1290x860.png",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Where Could MercadoLibre Stock Be in 5 Years ? Start With the Money It Lends .",
+   "u": "https://www.fool.com/investing/2026/12/06/where-could-mercadolibre-stock-be-in-5-years-start-with-the-money-it-lends/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/d99626484277af15c753d516ffc7d887381deaf6-1672x941.jpg",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Onyx Odds promo code NYPOST : Spend $10 , get $100 in bonus picks for Jaguars vs . Bears",
+   "u": "https://nypost.com/2026/12/06/betting/onyx-odds-promo-code-nypost-spend-10-get-100-in-bonus-picks-for-jaguars-vs-bears/",
+   "img": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-9om82kgwl-1796164640160.jpg?quality=75&strip=all&1796146705",
    "d": "nypost.com",
-   "time": "20261206T073000Z",
+   "time": "20261206T160000Z",
    "cat": "vyapar"
   },
   {
-   "t": "Blue plaque honours London Underground moquette designer Enid Marx | Richmond and Twickenham Times",
-   "u": "https://www.richmondandtwickenhamtimes.co.uk/news/26777798.blue-plaque-honours-london-underground-moquette-designer-enid-marx/",
-   "img": "https://www.richmondandtwickenhamtimes.co.uk/resources/images/21785702.jpg?type=og-image",
-   "d": "richmondandtwickenhamtimes.co.uk",
-   "time": "20261206T073000Z",
+   "t": "Johnny Dang Designs $100 , 000 Diamond Chain For World Poker Tour Champion",
+   "u": "https://allhiphop.com/news/johnny-dang-designs-100000-diamond-chain-for-world-poker-tour-champion/",
+   "img": "https://allhiphop.com/wp-content/uploads/2026/12/Johnny-Dang.jpg",
+   "d": "allhiphop.com",
+   "time": "20261206T160000Z",
    "cat": "vyapar"
   },
   {
-   "t": "Budget relief for truckies but no fuel joy for drivers",
-   "u": "https://www.nynganobserver.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
-   "img": "https://www.nynganobserver.com.au/images/transform/v1/crop/frm/silverstone-feed-data/978da6a8-32a2-423a-9f14-a2e4b7db0b12.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-   "d": "nynganobserver.com.au",
-   "time": "20261206T073000Z",
+   "t": "Kuwait Business : Jazeera Airways consolidates Istanbul flights at Sabiha Gökçen Airport",
+   "u": "https://www.gdnonline.com:443/Details/1415027",
+   "img": "https://www.gdnonline.com/gdnimages/20261206%5CTA_20261206160036.jpeg",
+   "d": "gdnonline.com",
+   "time": "20261206T160000Z",
    "cat": "vyapar"
   },
   {
-   "t": "Illustrated map celebrates 12 Northumberland bookshops",
-   "u": "https://www.hexham-courant.co.uk/news/26787696.illustrated-map-celebrates-12-northumberland-bookshops/",
-   "img": "https://www.hexham-courant.co.uk/resources/images/21798923.jpg?type=og-image",
-   "d": "hexham-courant.co.uk",
-   "time": "20261206T073000Z",
+   "t": "4 roster holes that still remain after Astros failed to be aggressive before lockout",
+   "u": "https://climbingtalshill.com/4-roster-holes-that-still-remain-after-astros-failed-to-be-aggressive-before-lockout",
+   "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_6000,h_3375/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/141/01m90q92813ba656agaw.jpg",
+   "d": "climbingtalshill.com",
+   "time": "20261206T160000Z",
    "cat": "vyapar"
   },
   {
-   "t": "Two arrested in fatal shooting of police chief have criminal records",
-   "u": "https://www.dglobe.com/news/minnesota/two-arrested-in-fatal-shooting-of-police-chief-have-criminal-records",
-   "img": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/2a/08/197d02fa4a4da8f6d6c20b9a6b44/stp-l-bell-1205-01.jpg",
-   "d": "dglobe.com",
-   "time": "20261206T073000Z",
+   "t": "Qatar Museums presents  The Weight of Pearl exhibition at Dhow Festival",
+   "u": "http://thepeninsulaqatar.com/article/06/12/2026/qatar-museums-presents-the-weight-of-pearls-exhibition-at-dhow-festival",
+   "img": "http://thepeninsulaqatar.com/get/maximage/20261206_1796557359-956.jpg",
+   "d": "thepeninsulaqatar.com",
+   "time": "20261206T160000Z",
    "cat": "vyapar"
   },
   {
-   "t": "New bird flu cases appear in dairy herds",
-   "u": "https://www.wlj.net/new-bird-flu-cases-appear-in-dairy-herds/",
-   "img": "https://www.wlj.net/wp-content/uploads/be793d2a-f8e0-11ee-9d86-134825284f07.webp",
-   "d": "wlj.net",
-   "time": "20261206T073000Z",
+   "t": "From Ladino to gospel : Jewish music concerts at Jerusalem Begin Center",
+   "u": "http://www.jpost.com/israel-news/culture/article-917021",
+   "img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749107",
+   "d": "jpost.com",
+   "time": "20261206T160000Z",
    "cat": "vyapar"
   },
   {
-   "t": "Rate hike respite on the cards as economic risks remain",
-   "u": "https://www.hardenexpress.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
-   "img": "https://www.hardenexpress.com.au/images/transform/v1/crop/frm/silverstone-feed-data/59a38f35-cdf3-4b85-aba5-4991e95ff43c.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-   "d": "hardenexpress.com.au",
-   "time": "20261206T041500Z",
+   "t": "Three childhood friends turn a dumping ground in Ohio into an 18 - acre urban farm with greenhouses , a tilapia fish farm , a market and a community kitchen",
+   "u": "https://timesofindia.indiatimes.com/world/us/three-childhood-friends-turn-a-dumping-ground-in-ohio-into-an-18-acre-urban-farm-with-greenhouses-a-tilapia-fish-farm-a-market-and-a-community-kitchen/articleshow/136500673.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136500778,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "d": "timesofindia.indiatimes.com",
+   "time": "20261206T160000Z",
    "cat": "vyapar"
   },
   {
-   "t": "First - time buyers  could lose deposit  due to 28 - day rule",
-   "u": "https://www.express.co.uk/finance/personalfinance/2271040/first-time-buyers-could-lose-deposit-due-28-day-rule",
-   "img": "https://cdn.images.express.co.uk/img/dynamic/23/1200x630/7257660.jpg",
+   "t": "3 Popular AI Stocks to Sell Before They Fall Up to 94 % in 2027 , According to Wall Street",
+   "u": "https://www.fool.com/investing/2026/12/06/3-popular-ai-stocks-to-sell-before-they-fall-up-to-94-in-2027-according-to-wall-street/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/eab76c1b479dbec0da81ab50af6cb738ae64e629-1290x743.jpg",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Woods : Legislators likely to look at ending state sales tax",
+   "u": "https://www.mountaineagle.com/news/woods-legislators-likely-to-look-at-ending-state-sales-tax/article_a44ef000-93b6-50b4-b2f5-dfd4a0e923db.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/mountaineagle.com/content/tncms/assets/v3/editorial/9/23/9234bd53-fd5a-5761-a175-b1f7c72f7e21/6b104d70c14d1.image.jpg?crop=1304%2C685%2C0%2C0",
+   "d": "mountaineagle.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Czech PM interested in boosting economic cooperation , elevating Vietnam - Czech ties to new heights",
+   "u": "https://news.tuoitre.vn/czech-pm-interested-in-boosting-economic-cooperation-elevating-vietnam-czech-ties-to-new-heights-103261206181820433.htm",
+   "img": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/ng-sec-andrej-babis-ky-vong-mo-rong-hop-tac-kinh-te-cong-nghe-va-nhan-luc-y-te-voi-viet-nam-9201835-1-1796555872125536515414-48-0-477-820-crop-17965558885331781796115.jpg",
+   "d": "news.tuoitre.vn",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Over 50 ? A single bad habit could triple your flu risk",
+   "u": "https://nypost.com/2026/12/06/health/over-50-a-single-bad-habit-could-triple-your-flu-risk/",
+   "img": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42397942_8e6566.jpg?quality=75&strip=all",
+   "d": "nypost.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "There a Little - Known Way to Cruise for Less and It Might Be the Best Way to Travel",
+   "u": "https://www.aol.com/articles/little-known-way-cruise-less-125900000.html",
+   "img": "https://hermes.media.static.aol.com/media/2026/12/06/7d87cf93-6248-3e1a-973a-33a0052cec2a/cb46e1df-8624-4273-9e51-2412a08cfe44.jpg",
+   "d": "aol.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Will a star - studded lineup boost China box office at year end ?",
+   "u": "https://www.globaltimes.cn/page/202612/1375741.shtml",
+   "img": "https://www.globaltimes.cn/Portals/0/attachment/2026/2026-12-06/b8542140-0bc7-4a10-be03-be235800bef9.jpeg",
+   "d": "globaltimes.cn",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "As US Senator Schumer reportedly prepares to retire : His policy on Israel",
+   "u": "http://www.jpost.com/american-politics/article-917283",
+   "img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/716121",
+   "d": "jpost.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Market Sell - Off : 2 AI Memory Stocks to Buy Hand Over Fist",
+   "u": "https://www.fool.com/investing/2026/12/06/market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a99bbe3a2d96c36fc5003a78418bbc54fb20ad36-2560x1440.png",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "China C909 set to launch first Australian route",
+   "u": "https://www.globaltimes.cn/page/202612/1375721.shtml",
+   "img": "https://www.globaltimes.cn/Portals/0/attachment/2024/2024-11-12/3254fec4-2634-4959-a902-8762269f27e8.jpeg",
+   "d": "globaltimes.cn",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing",
+   "u": "https://www.fool.com/investing/2026/12/06/broadcom-pairs-fast-ai-growth-with-a-dividend-that-keeps-growing/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/5cb18b8eac2f852245ba4d910f011b78b1c78c8f-1280x853.png",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Cocoa Processing Company PLC stabilizes cash after debt restructuring – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+   "u": "https://thestatesmanonline.com/cocoa-processing-company-plc-stabilizes-cash-after-debt-restructuring/",
+   "img": "https://thestatesmanonline.com/wp-content/uploads/2026/12/1-125.jpg",
+   "d": "thestatesmanonline.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Northrop Grumman expands Apopka site with $70 million microchip investment",
+   "u": "https://www.orlandosentinel.com/2026/12/06/northrop-grumman-expands-apopka-site-with-70-million-microchip-investment/",
+   "img": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/northropgrummanmicrodisk.jpg",
+   "d": "orlandosentinel.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Giving AI models bodies : Chinese firms recruit talent for embodied intelligence",
+   "u": "https://www.globaltimes.cn/page/202612/1375720.shtml",
+   "img": "https://www.globaltimes.cn/Portals/0/attachment/2026/2026-12-01/9c743031-56e4-48c7-ac2d-a7e401ba658a.jpeg",
+   "d": "globaltimes.cn",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "A14 closure among five Suffolk public notices this week",
+   "u": "https://www.ipswichstar.co.uk/news/26790130.a14-closure-among-five-suffolk-public-notices-week/",
+   "img": "https://www.ipswichstar.co.uk/resources/images/21093577.jpg?type=og-image",
+   "d": "ipswichstar.co.uk",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "The Best 3 Healthcare Stocks to Buy for 2027",
+   "u": "https://www.fool.com/investing/2026/12/06/the-best-3-healthcare-stocks-to-buy-for-2027/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/30453c3871ed5ebb9597f3f95510b34594774078-1280x853.jpg",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Monroe woman arrested after allegedly striking patrol car , ambulance while fleeing deputies",
+   "u": "https://www.wtol.com/article/news/crime/monroe-woman-arrested-after-allegedly-striking-patrol-car-ambulance-while-fleeing-deputies-michigan/512-a38b05a5-7709-4701-8cfe-03b75a1fea8c",
+   "img": "https://media.wtol.com/assets/WTOL/images/3a73fc18-fe24-4e9d-8275-a7539d4d4c6f/3a73fc18-fe24-4e9d-8275-a7539d4d4c6f_1920x1080.jpg",
+   "d": "wtol.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Nvidia Q - 10 Report Is Late . Here What You Need to Know .",
+   "u": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Top Morgan Stanley Strategist Says : Buy U . S . Stocks Now . Should You Be Bullish ?",
+   "u": "https://www.fool.com/investing/2026/12/06/top-morgan-stanley-strategist-says-buy-u-s-stocks-now-should-you-be-bullish/",
+   "img": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/4fb1744a1676f8a8a7c3451826ead0b7204ed918-2000x1320.jpg",
+   "d": "fool.com",
+   "time": "20261206T160000Z",
+   "cat": "vyapar"
+  },
+  {
+   "t": "Boots confirms huge change ahead of Christmas - 400 stores impacted | united kingdom | News",
+   "u": "https://www.express.co.uk/news/uk/2271532/boots-confirms-huge-change-ahead",
+   "img": "https://cdn.images.express.co.uk/img/dynamic/1/1200x630/7260079.jpg",
    "d": "express.co.uk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Wordle Answer Today , Dec . 6 , 2026 : Hints , Tips and the Solution for Sunday Puzzle No . 1996 to Save a Streak",
-   "u": "https://www.ibtimes.com.au/wordle-answer-december-6-2026-rally-1879852",
-   "img": "https://d.ibtimes.com.au/en/full/1892208/wordle-puzzle.jpg",
-   "d": "ibtimes.com.au",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "GitHub - ActionRetro / nugget - linux : Mainline Linux on a stock 4 MB Macintosh Plus , from floppies : a shell , networking and a desktop",
-   "u": "https://github.com/ActionRetro/nugget-linux",
-   "img": "https://opengraph.githubassets.com/f1ec3554b755480056755f7140a52ad46430fa07d165ef49c1ed2ed368e81038/ActionRetro/nugget-linux",
-   "d": "github.com",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "What is hindering you ?",
-   "u": "https://www.philstar.com/lifestyle/health-and-family/2026/12/06/2574976/what-hindering-you",
-   "img": "https://media.philstar.com/photos/2026/12/06/man-praying_2026-12-06_11-45-47.jpg",
-   "d": "philstar.com",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "David Fagan on Why Investor Behavior Determined Crisis Outcomes",
-   "u": "https://247wallst.com/cards/the-argument-is-that-behavior-decided-outcomes-for-two-clien-podcast-episode-01m94hg2xpemhhgasm2gdnw10w",
-   "img": "https://247wallst.com/og/card/01m94hg2xpemhhgasm2gdnw10w.png",
-   "d": "247wallst.com",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Linus Ullmark , Senators build on division lead with shutout of Lightning",
-   "u": "https://www.joxfm.com/2026/12/05/linus-ullmark-senators-build-on-division-lead-with-shutout-of-lightning/",
-   "img": "https://v4.dailysportspage.com/cumulus/image/887459/600/400/",
-   "d": "joxfm.com",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
-   "u": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
-   "img": "https://d.ibtimes.com.au/en/full/1778470/fbi-was-able-obtain-private-key-access-bitcoin-bought-stolen-funds-justice-department-said.jpg",
-   "d": "ibtimes.com.au",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Programs : Eat It – 6 December 2026 , Eat It Triple R 102 . 7FM , Melbourne Independent Radio",
-   "u": "https://www.rrr.org.au/explore/programs/eat-it/episodes/40536-eat-it-6-december-2026",
-   "img": "https://rrr-images.b-cdn.net/qsGRY3LRUs4JRZtEt7RYfGO51ZE=/1200x630/left/smart/filters:format(webp):quality(90)/https://s3.ap-southeast-2.amazonaws.com/assets-w3.rrr.org.au/assets/41f/d59/11c/41fd5911cb3ebeb97c52366e5f9f08af401cf762/Eat-It-2026-Steve-Cook.png",
-   "d": "rrr.org.au",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Claude Coke : Prevent Automated Crime by Agents",
-   "u": "https://ghollbeck.github.io/claude-coke-blog/",
-   "img": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
-   "d": "ghollbeck.github.io",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Herb butter roast chicken with miso onion gravy recipe",
-   "u": "https://www.bbc.co.uk/food/recipes/herb_butter_roast_29172",
-   "img": "https://ichef.bbci.co.uk/food/ic/food_16x9_448/recipes/herb_butter_roast_29172_16x9.jpg",
-   "d": "bbc.co.uk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Predators vs . Blues Prediction & Picks - Dec . 6",
-   "u": "https://790louisville.iheart.com/content/2026-12-05-predators-vs-blues-prediction-picks-dec-6/",
-   "img": "https://i.iheart.com/v3/re/assets.getty/6b149ea0b9ac2482de3248dd?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "d": "790louisville.iheart.com",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "NALP Survey Shows Uneven Growth in Lateral Hiring",
-   "u": "https://www.jdjournal.com/2026/12/05/nalp-lateral-hiring-trends-2025/",
-   "img": "",
-   "d": "jdjournal.com",
-   "time": "20261206T073000Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Pang Zhang - Whitaker",
-   "u": "https://natlawreview.com/author/pang-zhang-whitaker",
-   "img": "",
-   "d": "natlawreview.com",
-   "time": "20261206T073000Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Janhvi Kapoor and Karisma Kapoor black gowns are inspiration for your next party outfit",
-   "u": "https://www.hindustantimes.com/lifestyle/fashion/janhvi-kapoor-and-karisma-kapoors-black-gowns-are-inspiration-for-your-next-party-outfit-101796367957682.html",
-   "img": "",
-   "d": "hindustantimes.com",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Letters to the Editor",
-   "u": "https://www.sundaytimes.lk/261206/plus/letters-to-the-editor-12-665573.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "JXG perturbed by negative and  misrepresenting  social media posts | Print Edition",
-   "u": "https://www.sundaytimes.lk/261206/business-times/jxg-perturbed-by-negative-and-misrepresenting-social-media-posts-665698.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Barrick Mining suspends ops at Reko Diq after 8 deaths , experts question Pakistan on security failures",
-   "u": "https://aninews.in/news/world/asia/barrick-mining-suspends-ops-at-reko-diq-after-8-deaths-experts-question-pakistan-on-security-failures20261206083821/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "JXG bullish on 2027 economic growth",
-   "u": "https://www.sundaytimes.lk/261206/business-times/jxg-bullish-on-2027-economic-growth-665711.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Ministry to regulate 1 , 000 unmonitored transnational institutes",
-   "u": "https://www.sundaytimes.lk/261206/education/ministry-to-regulate-1000-unmonitored-transnational-institutes-666186.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Waters Edge turnover at Rs . 3 bn in 16 - month of profits | Print Edition",
-   "u": "https://www.sundaytimes.lk/261206/business-times/waters-edge-turnover-at-rs-3-bn-in-16-months-of-profits-665695.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Rubber - Rice Pact 74 years on : Friendship , mutual trust and prosperity",
-   "u": "https://www.sundaytimes.lk/261206/sunday-times-2/rubber-rice-pact-74-years-on-friendship-mutual-trust-and-prosperity-665936.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Snow  in Colombo ? | Print Edition - The Sunday Times , Sri Lanka",
-   "u": "https://www.sundaytimes.lk/261206/business-times/snow-in-colombo-665766.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Lankan opportunities as Japanese Auto makers assess local component output",
-   "u": "https://www.sundaytimes.lk/261206/business-times/lankan-opportunities-as-japanese-auto-makers-assess-local-component-output-665763.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Thomian Fair 2026 : Bring Generations together in celebration of 175 Years | Print Edition",
-   "u": "https://www.sundaytimes.lk/261206/magazine/thomian-fair-2026-bring-generations-together-in-celebration-of-175-years-665729.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Come to the Geoffrey Bawa Trust annual December Design Market ! | Print Edition",
-   "u": "https://www.sundaytimes.lk/261206/magazine/come-to-the-geoffrey-bawa-trusts-annual-december-design-market-665743.html",
-   "img": "",
-   "d": "sundaytimes.lk",
-   "time": "20261206T041500Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Australia condems attack at Pak Reko Diq mine , experts call it  monumental security failure  after 8 deaths",
-   "u": "https://aninews.in/news/world/asia/australia-condems-attack-at-paks-reko-diq-min-experts-call-it-monumental-security-failure-after-8-deaths20261206075313/",
-   "img": "",
-   "d": "aninews.in",
-   "time": "20261206T041500Z",
+   "time": "20261206T160000Z",
    "cat": "vyapar"
   }
  ]
