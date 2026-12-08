@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>APNA AKHBAAR – आपकी आवाज़, आपकी खबर</title>
+<meta name="description" content="APNA AKHBAAR: देश और दुनिया की खबरें हिंदी और English में।">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Serif+Devanagari:wght@600;800&display=swap">
+<style>
+:root{--bg:#f6f4ee;--fg:#0b1a3a;--cd:#fff;--mu:#5b6580;--nv:#0a1f4d;--rd:#e11d2e;--gd:#c9a24a;--bd:#e3dfd2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070f26;--fg:#f2f4fa;--cd:#0f1c40;--mu:#9aa6c6;--bd:#1f2f5e}}
+:root[data-theme="dark"]{--bg:#070f26;--fg:#f2f4fa;--cd:#0f1c40;--mu:#9aa6c6;--bd:#1f2f5e}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:'Noto Serif Devanagari',Georgia,serif;line-height:1.3;margin:.3em 0}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nv);z-index:60}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--nv);color:#fff;border-bottom:3px solid var(--gd)}
+.hd .in{max-width:1200px;margin:auto;padding:8px 14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:800;letter-spacing:1px}.logo b{color:var(--rd)}
+.hd nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none;min-width:200px}
+.hd nav a{padding:4px 10px;border-radius:20px;white-space:nowrap;font-size:14px}.hd nav a:hover,.hd nav a.on{background:var(--rd)}
+.hd input{padding:7px 12px;border-radius:20px;border:0;width:150px}.hd form button{background:none;border:0;cursor:pointer}
+.tk{background:var(--rd);color:#fff;display:flex;overflow:hidden;font-weight:600}.tk>b{background:#000;padding:6px 14px;z-index:1;white-space:nowrap}
+.tk div{display:flex;white-space:nowrap;animation:mq 45s linear infinite}.tk span{padding:6px 28px}@keyframes mq{to{transform:translateX(-50%)}}
+main{min-height:70vh}.w{max-width:1200px;margin:auto;padding:28px 14px}
+.hero{position:relative;height:min(92vh,760px);background:radial-gradient(circle at 50% 40%,#12307a,#050d24 75%);overflow:hidden;color:#fff}
+.hero .h3d,.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .tx{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 34px;text-align:center;background:linear-gradient(transparent,rgba(5,13,36,.92) 55%)}
+.hero h1{font-size:clamp(28px,5.5vw,60px);margin:10px 0}.hero h1 span{display:inline-block;overflow:hidden;vertical-align:bottom}.hero h1 i{display:inline-block;font-style:normal}
+.bk{display:inline-block;background:var(--rd);padding:4px 14px;border-radius:4px;font-weight:800;letter-spacing:2px;box-shadow:0 0 18px var(--rd);animation:pl 1.4s infinite}@keyframes pl{50%{box-shadow:0 0 34px 6px var(--rd)}}
+.btn{display:inline-block;padding:11px 24px;border-radius:30px;border:2px solid var(--gd);color:#fff;font-weight:600;cursor:pointer;background:none;font:inherit;margin:4px}.btn.p{background:var(--rd);border-color:var(--rd)}
+.btn.dk{color:var(--fg)}.sm{padding:5px 12px;font-size:13px}
+.sh{display:flex;justify-content:space-between;align-items:end;border-bottom:3px double var(--gd);margin:26px 0 16px}.sh h2{margin:0;font-size:26px}.sh a{color:var(--rd);font-weight:600}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));perspective:1000px}
+.card{display:block;background:var(--cd);border:1px solid var(--bd);border-radius:12px;overflow:hidden;transition:transform .25s,box-shadow .25s;box-shadow:0 6px 20px rgba(0,0,0,.08);will-change:transform}
+.card:hover{box-shadow:0 18px 40px rgba(0,0,0,.25)}.im{overflow:hidden;aspect-ratio:16/9;background:#123}.im img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.card:hover .im img{transform:scale(1.12)}
+.cb{padding:12px 14px}.cb h3{font-size:18px;margin:6px 0}.mt{font-size:12px;color:var(--mu)}
+.bd{display:inline-block;background:var(--nv);color:#fff;font-size:12px;padding:2px 10px;border-radius:12px;border-left:3px solid var(--gd)}
+.rm{color:var(--rd);font-weight:600;font-size:14px}.sam{color:var(--gd);font-size:11px;margin-left:6px}
+.ft{display:grid;gap:18px;grid-template-columns:2fr 1fr}.ft .m{position:relative;border-radius:14px;overflow:hidden;min-height:380px;color:#fff;background:#000}
+.ft .m img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}.ft .m div{position:absolute;bottom:0;padding:24px;background:linear-gradient(transparent,#000)}.ft .m h2{font-size:clamp(22px,3.4vw,38px)}
+.tr{display:grid;gap:12px}.tr .card{display:flex}.tr .im{width:42%;aspect-ratio:auto;flex:none}
+@media(max-width:800px){.ft{grid-template-columns:1fr}}
+.art{max-width:800px;margin:auto}.art h1{font-size:clamp(26px,4vw,42px)}.art p{font-size:18px}.art .hi{border-radius:12px;width:100%}
+.sb{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.sb a,.sb button{background:var(--nv);color:#fff;border:0;border-radius:20px;padding:6px 14px;cursor:pointer;font:inherit;font-size:14px}
+.vp{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;display:grid;place-items:center;color:#fff}.vp iframe,.vp video{width:100%;height:100%;border:0}
+.pb{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:var(--rd);display:grid;place-items:center;color:#fff;animation:pl 1.6s infinite}
+.vt{position:relative}
+.pf{display:grid;gap:22px;grid-template-columns:260px 1fr}@media(max-width:700px){.pf{grid-template-columns:1fr}}
+.ph{aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,var(--nv),var(--rd));display:grid;place-items:center;font-size:80px;border:4px solid var(--gd);max-width:240px}
+.pn{background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:16px}
+input,select,textarea{font:inherit;padding:8px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--cd);color:var(--fg);width:100%}label{display:block;margin:10px 0 3px;font-weight:600;font-size:14px}
+table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid var(--bd);text-align:left;font-size:14px}
+footer{background:var(--nv);color:#cfd6ee;border-top:3px solid var(--gd);margin-top:40px}footer .w{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}footer a{display:block;padding:2px 0}footer a:hover{color:#fff}
+#ld{position:fixed;inset:0;background:var(--nv);z-index:99;display:grid;place-items:center;color:#fff;transition:opacity .7s;text-align:center}#ld.x{opacity:0;pointer-events:none}
+#ld .logo{font-size:clamp(34px,9vw,70px);animation:pl 1.2s infinite}#ld .bar{height:3px;background:var(--rd);width:0;animation:ln 1.6s forwards;margin:12px auto}@keyframes ln{to{width:220px}}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#000;color:#fff;padding:10px 20px;border-radius:30px;z-index:90;display:none}
+@media print{.hd,.tk,footer,.noprint,#ld{display:none!important}body::before{display:none}}
+</style></head><body>
+<div id="ld"><div><div class="logo"><b>APNA</b> AKHBAAR</div><div class="bar"></div><div>आपकी आवाज़, आपकी खबर</div></div></div>
+<header class="hd"><div class="in"><a class="logo" href="#home"><b>APNA</b> AKHBAAR</a><nav id="nv"></nav><form id="sf"><input id="q" placeholder="खोजें / Search" aria-label="search"><button aria-label="search">🔍</button></form></div></header>
+<div class="tk"><b>🔴 BREAKING</b><div id="tkc"></div></div>
+<main id="app"></main>
+<footer><div class="w"><div><div class="logo" style="color:#fff"><b style="color:var(--rd)">APNA</b> AKHBAAR</div><p>आपकी आवाज़, आपकी खबर।</p></div>
+<div><a href="#about">About Us</a><a href="#contact">Contact Us</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms and Conditions</a><a href="#admin">Admin</a></div>
+<div><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a><a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></div></div><div class="w mt" style="display:block;text-align:center">© 2026 APNA AKHBAAR · सभी लेख नमूना सामग्री हैं जब तक एडमिन से बदले न जाएँ</div></footer>
+<div id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),app=$('#app');
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const C={national:['देश','National',200,'🏛️'],world:['दुनिया','International',160,'🌍'],politics:['राजनीति','Politics',280,'🗳️'],sports:['खेल','Sports',140,'🏏'],entertainment:['मनोरंजन','Entertainment',320,'🎬'],tech:['टेक्नोलॉजी','Technology',210,'💻'],business:['बिजनेस','Business',40,'📈'],education:['शिक्षा','Education',250,'🎓'],agri:['कृषि','Agriculture',100,'🌾'],local:['स्थानीय समाचार','Local News',20,'📍']};
+const thumb=(c,i)=>{const h=C[c][2]+(i||0)*7;return 'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h},60%,20%)"/><stop offset="1" stop-color="hsl(${h+40},70%,45%)"/></linearGradient></defs><rect width="800" height="450" fill="url(#g)"/><text x="400" y="270" font-size="130" text-anchor="middle">${C[c][3]}</text></svg>`)};
+const SEED=[['national','शहरों में स्वच्छ परिवहन पर नई चर्चा','New discussion on clean urban transport'],['world','जलवायु सम्मेलन में आपसी सहयोग की अपील','Call for cooperation at climate summit'],['politics','संसदीय समितियों की कार्यप्रणाली पर विश्लेषण','Analysis of how parliamentary committees work'],['sports','स्कूल स्तर पर खेल प्रतिभा खोज अभियान','School-level sports talent hunt'],['entertainment','क्षेत्रीय सिनेमा में नई कहानियों का दौर','Regional cinema embraces new stories'],['tech','एआई टूल्स से स्थानीय भाषाओं को बढ़ावा','AI tools to boost local languages'],['business','छोटे कारोबारियों के लिए डिजिटल भुगतान के आसान तरीके','Easy digital payments for small traders'],['education','ऑनलाइन पढ़ाई में अच्छी आदतें कैसे बनाएँ','Building good habits in online study'],['agri','ड्रिप सिंचाई से पानी की बचत के उपाय','Saving water with drip irrigation'],['local','मोहल्ला स्तर पर सफाई अभियान की शुरुआत','Neighbourhood cleanliness drive begins'],['national','ग्रामीण इलाकों में डिजिटल सेवा केंद्रों का विस्तार','Digital service centres expand in villages'],['tech','स्मार्टफोन सुरक्षा के पाँच आसान सुझाव','Five easy smartphone safety tips']];
+function seed(){return SEED.map((s,i)=>({id:i+1,cat:s[0],hi:s[1],en:s[2],au:'संवाददाता '+(i%4+1)+' (placeholder)',date:Date.now()-i*5*36e5,body:s[1]+'।\nयह एक नमूना लेख है, जो साइट का लेआउट दिखाने के लिए लिखा गया है। यह वास्तविक समाचार नहीं है। असली खबरें एडमिन डैशबोर्ड से जोड़ें।',bodyEn:'Sample article to demonstrate the layout. Not real news. Add real stories from the admin dashboard.',img:'',video:'',st:'pub',s:1}))}
+let N;try{N=JSON.parse(localStorage.getItem('aa_news'))}catch(e){}if(!N||!N.length){N=seed()}
+function save(){try{localStorage.setItem('aa_news',JSON.stringify(N))}catch(e){toast('स्टोरेज भर गया — छोटी फ़ाइल चुनें')}}
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2800)}
+const pub=()=>N.filter(a=>a.st=='pub').sort((a,b)=>b.date-a.date);
+const fmt=d=>new Date(d).toLocaleString('hi-IN',{dateStyle:'medium',timeStyle:'short'});
+const imgOf=a=>a.img||thumb(a.cat,a.id);
+const yt=u=>{const m=String(u).match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/);return m&&m[1]};
+const vid=v=>!v?'':v.startsWith('data:')?`<video controls src="${v}"></video>`:yt(v)?`<iframe src="https://www.youtube-nocookie.com/embed/${yt(v)}" allowfullscreen title="video"></iframe>`:'<p>अमान्य वीडियो लिंक</p>';
+const card=a=>`<a class="card rv" href="#article-${a.id}"><div class="im"><img loading="lazy" alt="" src="${imgOf(a)}"></div><div class="cb"><span class="bd">${C[a.cat][0]} · ${C[a.cat][1]}</span>${a.s?'<span class="sam">नमूना</span>':''}<h3>${esc(a.hi)}</h3><div class="mt">✍️ ${esc(a.au)} · 🕒 ${fmt(a.date)}</div><span class="rm">और पढ़ें →</span></div></a>`;
+$('#nv').innerHTML='<a href="#home">होम</a>'+Object.keys(C).map(k=>`<a href="#cat-${k}" data-k="${k}">${C[k][0]}</a>`).join('')+'<a href="#videos">वीडियो</a><a href="#about">हमारे बारे में</a>';
+function ticker(){const t=pub().slice(0,6).map(a=>`<span>▪ ${esc(a.hi)}${a.s?' (नमूना)':''}</span>`).join('');$('#tkc').innerHTML=t+t}
+let stop3,mq;
+function hero3d(el){
+ if(!window.THREE)return;try{
+ const w=el.clientWidth,h=el.clientHeight,r=new THREE.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,innerWidth<700?1:1.6));r.setSize(w,h);el.appendChild(r.domElement);
+ const s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,w/h,.1,100);cam.position.set(0,0,15);
+ s.add(new THREE.AmbientLight(0x7090ff,.7));const L=new THREE.PointLight(0xffffff,1.3);L.position.set(5,6,8);s.add(L);const L2=new THREE.PointLight(0xe11d2e,1.4,30);L2.position.set(-6,-3,4);s.add(L2);
+ const g=new THREE.Group();g.position.z=-4;g.add(new THREE.Mesh(new THREE.SphereGeometry(4,40,28),new THREE.MeshPhongMaterial({color:0x0b2a5b,transparent:true,opacity:.6,shininess:70})));
+ g.add(new THREE.Mesh(new THREE.SphereGeometry(4.03,26,18),new THREE.MeshBasicMaterial({color:0x4f86ff,wireframe:true,transparent:true,opacity:.28})));s.add(g);
+ const mk=(f,W,H)=>{const c=document.createElement('canvas');c.width=W;c.height=H;f(c.getContext('2d'));return new THREE.CanvasTexture(c)};
+ const paper=i=>mk(x=>{x.fillStyle='#f7f3e8';x.fillRect(0,0,256,360);x.fillStyle='#0a1f4d';x.font='bold 27px Georgia';x.textAlign='center';x.fillText('APNA AKHBAAR',128,38);x.fillRect(14,50,228,3);x.fillStyle='#e11d2e';x.fillRect(14,64,70,14);x.fillStyle='#bbb';x.fillRect(14,90,228,110);x.fillStyle='#555';for(let y=214;y<340;y+=11)x.fillRect(14,y,i%2?228:200,4)},256,360);
+ const news=new THREE.Group(),pages=[];news.position.set(-.5,.4,1.5);
+ for(let i=0;i<4;i++){const pg=new THREE.Group(),gm=new THREE.PlaneGeometry(2.2,3);gm.translate(1.1,0,0);pg.add(new THREE.Mesh(gm,new THREE.MeshStandardMaterial({map:paper(i),side:THREE.DoubleSide,roughness:.8})));pg.position.z=i*.01;news.add(pg);pages.push(pg)}
+ news.rotation.x=-.15;s.add(news);
+ const cards=[];for(let i=0;i<6;i++){const m=new THREE.Mesh(new THREE.PlaneGeometry(1.3,.8),new THREE.MeshBasicMaterial({map:mk(x=>{x.fillStyle='#fff';x.fillRect(0,0,130,80);x.fillStyle='#e11d2e';x.fillRect(0,0,130,14);x.fillStyle='#0a1f4d';for(let y=26;y<70;y+=12)x.fillRect(8,y,90+(i*9)%30,6)},130,80),side:THREE.DoubleSide}));s.add(m);cards.push(m)}
+ gsap.to(cam.position,{z:9,duration:2.6,ease:'power3.out'});pages.forEach((p,i)=>gsap.to(p.rotation,{y:-i*.45,duration:2.4,delay:.5+i*.15,ease:'power3.out'}));
+ let mx=0,my=0,t=0,id;const mv=e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5};addEventListener('mousemove',mv);
+ const rs=()=>{const w=el.clientWidth,h=el.clientHeight;r.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix()};addEventListener('resize',rs);
+ (function an(){id=requestAnimationFrame(an);t+=.01;g.rotation.y+=.003;news.rotation.y=Math.sin(t*.7)*.5;news.position.y=.4+Math.sin(t)*.15;
+ cards.forEach((c,i)=>{const a=t*.45+i*Math.PI/3;c.position.set(Math.cos(a)*5.4,(i%2?1.6:-1.4)+Math.sin(t+i)*.4,Math.sin(a)*2-1.5);c.lookAt(cam.position)});
+ cam.position.x+=(mx*2-cam.position.x)*.03;cam.position.y+=(-my-cam.position.y)*.03;cam.lookAt(0,0,0);r.render(s,cam)})();
+ stop3=()=>{cancelAnimationFrame(id);removeEventListener('mousemove',mv);removeEventListener('resize',rs);r.dispose();el.innerHTML=''};
+ }catch(e){el.innerHTML=''}}
+function sec(k,list){return list.length?`<div class="sh rv"><h2>${C[k][3]} ${C[k][0]} <small class="mt">${C[k][1]}</small></h2><a href="#cat-${k}">सभी देखें →</a></div><div class="g">${list.map(card).join('')}</div>`:''}
+function meta(t,d){document.title=t;$('meta[name=description]').content=d}
+function textPage(h,p){return `<div class="w art"><h1>${h}</h1>${p}</div>`}
+function home(){const P=pub(),m=P[0],tr=P.slice(1,4);
+ let h=`<section class="hero"><div class="h3d"></div><div class="tx"><span class="bk">● BREAKING NEWS</span><h1 id="h1">${'देश और दुनिया की हर बड़ी खबर'.split(' ').map(w=>`<span><i>${w}</i></span>`).join(' ')}</h1><p style="opacity:.85;margin:0 0 8px">आपकी आवाज़, आपकी खबर</p><button class="btn p" onclick="document.getElementById('latest').scrollIntoView({behavior:'smooth'})">आज की खबरें पढ़ें</button><a class="btn" href="#about">हमारे बारे में</a></div></section>`;
+ h+=`<div class="w" id="latest">`;
+ if(m)h+=`<div class="sh rv"><h2>⭐ मुख्य समाचार</h2></div><div class="ft rv"><a class="m" href="#article-${m.id}"><img alt="" src="${imgOf(m)}"><div><span class="bd">${C[m.cat][0]}</span><h2>${esc(m.hi)}</h2><div class="mt" style="color:#ddd">${esc(m.au)} · ${fmt(m.date)}</div></div></a><div class="tr">${tr.map(a=>`<a class="card" href="#article-${a.id}"><div class="im"><img alt="" src="${imgOf(a)}"></div><div class="cb"><span class="bd">${C[a.cat][0]}</span><h3 style="font-size:16px">${esc(a.hi)}</h3><div class="mt">${fmt(a.date)}</div></div></a>`).join('')}</div></div>`;
+ h+=`<div class="sh rv"><h2>🆕 ताज़ा खबरें</h2></div><div class="g">${P.slice(0,8).map(card).join('')}</div>`;
+ for(const k in C)h+=`<div id="sec-${k}">${sec(k,P.filter(a=>a.cat==k).slice(0,3))}</div>`;
+ h+=`<div class="sh rv"><h2>▶️ वीडियो समाचार</h2><a href="#videos">सभी वीडियो →</a></div><div class="g">${P.slice(0,3).map(a=>`<a class="card rv" href="#videos"><div class="im vt"><img alt="" src="${imgOf(a)}"><div class="pb">▶</div></div><div class="cb"><h3>${esc(a.hi)}</h3></div></a>`).join('')}</div></div>`;
+ meta('APNA AKHBAAR – आपकी आवाज़, आपकी खबर','देश और दुनिया की हर बड़ी खबर हिंदी और English में।');return h}
+function list(title,L){meta(title+' – APNA AKHBAAR',title);return `<div class="w"><div class="sh"><h2>${title}</h2><span class="mt">${L.length} लेख</span></div>${L.length?`<div class="g">${L.map(card).join('')}</div>`:'<p>कोई खबर नहीं मिली।</p>'}</div>`}
+function article(id){const a=N.find(x=>x.id==id);if(!a||(a.st!='pub'&&!sessionStorage.aa))return textPage('खबर नहीं मिली','<p><a href="#home">होम पर जाएँ</a></p>');
+ meta(a.hi+' – APNA AKHBAAR',a.body.slice(0,150));const rel=pub().filter(x=>x.cat==a.cat&&x.id!=a.id).slice(0,3);
+ const u=encodeURIComponent(location.href),t=encodeURIComponent(a.hi);
+ let j=document.getElementById('ld-json');if(!j){j=document.createElement('script');j.id='ld-json';j.type='application/ld+json';document.head.appendChild(j)}
+ j.textContent=JSON.stringify({'@context':'https://schema.org','@type':'NewsArticle',headline:a.hi,datePublished:new Date(a.date).toISOString(),author:{'@type':'Person',name:a.au}});
+ return `<article class="w art"><span class="bd">${C[a.cat][0]} · ${C[a.cat][1]}</span>${a.st!='pub'?' <b style="color:var(--rd)">[ड्राफ्ट]</b>':''}${a.s?'<span class="sam">नमूना सामग्री</span>':''}<h1>${esc(a.hi)}</h1><div class="mt">${esc(a.en)}<br>✍️ ${esc(a.au)} · 🕒 ${fmt(a.date)}</div><img class="hi" style="margin:16px 0" alt="${esc(a.hi)}" src="${imgOf(a)}">${a.video?`<div class="vp" style="margin-bottom:16px">${vid(a.video)}</div>`:''}${a.body.split('\n').map(p=>`<p>${esc(p)}</p>`).join('')}${a.bodyEn?`<details><summary><b>Read in English</b></summary>${a.bodyEn.split('\n').map(p=>`<p>${esc(p)}</p>`).join('')}</details>`:''}
+ <div class="sb noprint"><a target="_blank" rel="noopener" href="https://wa.me/?text=${t}%20${u}">WhatsApp</a><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">Facebook</a><a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${t}&url=${u}">X</a><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href).then(()=>toast('लिंक कॉपी हुआ'))">🔗 Copy</button><button onclick="print()">🖨️ Print</button></div>
+ ${rel.length?`<div class="sh noprint"><h2>संबंधित खबरें</h2></div><div class="g noprint">${rel.map(card).join('')}</div>`:''}</article>`}
+function videos(){meta('वीडियो समाचार – APNA AKHBAAR','वीडियो समाचार');const V=pub().filter(a=>a.video);
+ return `<div class="w"><div class="sh"><h2>▶️ वीडियो समाचार</h2></div><div class="vp" id="vp"><div style="text-align:center">YouTube लिंक नीचे डालकर वीडियो चलाएँ<br><span class="mt">या किसी वीडियो थंबनेल पर क्लिक करें</span></div></div><div style="display:flex;gap:8px;margin:12px 0"><input id="yl" placeholder="https://youtube.com/watch?v=..."><button class="btn p" data-play="1">चलाएँ</button></div>
+ <div class="sh"><h2>ट्रेंडिंग वीडियो</h2></div><div class="g">${(V.length?V:pub().slice(0,4)).map(a=>`<div class="card rv" style="cursor:pointer" data-v="${a.video?esc(a.video):''}"><div class="im vt"><img alt="" src="${imgOf(a)}"><div class="pb">▶</div></div><div class="cb"><h3>${esc(a.hi)}</h3>${a.video?'':'<span class="sam">नमूना – एडमिन से वीडियो लिंक जोड़ें</span>'}</div></div>`).join('')}</div></div>`}
+function about(c){meta('हमारे बारे में – APNA AKHBAAR','APNA AKHBAAR का परिचय');
+ const T=['प्रधान संपादक','वरिष्ठ संवाददाता','डिजिटल एडिटर','वीडियो प्रोड्यूसर'];
+ return `<div class="w"><div class="sh"><h2>हमारे बारे में</h2></div><div class="pf rv"><div><div class="ph">👤</div></div><div><h2>[संस्थापक का नाम]</h2><p class="mt">संस्थापक एवं प्रधान संपादक · [फोटो यहाँ जोड़ें]</p><p>[संस्थापक का परिचय और जीवनी यहाँ लिखी जाएगी। विवरण मिलने तक यह प्लेसहोल्डर है।]</p><p><b>अनुभव और उपलब्धियाँ:</b> [पत्रकारिता का अनुभव, पुरस्कार और सम्मान — विवरण प्रतीक्षित]</p></div></div>
+ <div class="g" style="margin-top:20px"><div class="pn rv"><h3>🎯 हमारा मिशन</h3>सच्ची, निष्पक्ष और सरल भाषा में हर नागरिक तक खबर पहुँचाना।</div><div class="pn rv"><h3>🔭 हमारा विज़न</h3>भारत का भरोसेमंद डिजिटल समाचार मंच बनना।</div></div>
+ <div class="sh"><h2>संपादकीय टीम</h2></div><div class="g">${T.map(t=>`<div class="pn rv" style="text-align:center"><div class="ph" style="width:90px;font-size:38px;margin:auto">👤</div><h3>[नाम]</h3><span class="mt">${t}</span></div>`).join('')}</div>
+ <div class="sh" id="contact"><h2>संपर्क करें</h2></div><div class="pn"><p>📧 [email@example.com] · 📞 [फोन नंबर] · 📍 [पता]</p><p>सोशल मीडिया: <a href="https://facebook.com" target="_blank" rel="noopener"><u>Facebook</u></a> · <a href="https://instagram.com" target="_blank" rel="noopener"><u>Instagram</u></a> · <a href="https://youtube.com" target="_blank" rel="noopener"><u>YouTube</u></a> · <a href="https://wa.me/" target="_blank" rel="noopener"><u>WhatsApp</u></a></p></div></div>`}
+let ED=null,AF='',AC='';
+function admin(){meta('Admin – APNA AKHBAAR','Admin');
+ if(!sessionStorage.aa)return `<div class="w" style="max-width:380px"><h2>🔐 Admin Login</h2><form id="lf"><label>Password</label><input type="password" id="pw" autofocus><p class="mt">डेमो पासवर्ड: admin123 (यह ब्राउज़र-आधारित डेमो है; असली सर्वर पर प्रमाणीकरण जोड़ें।)</p><button class="btn p">Login</button></form></div>`;
+ if(ED){const e=ED;return `<div class="w" style="max-width:800px"><h2>${e.id?'खबर संपादित करें':'नई खबर'}</h2><form id="ef"><label>हिंदी शीर्षक *</label><input id="f1" required value="${esc(e.hi)}"><label>English headline</label><input id="f2" value="${esc(e.en)}"><div class="g" style="grid-template-columns:1fr 1fr"><div><label>श्रेणी</label><select id="f3">${Object.keys(C).map(k=>`<option value="${k}" ${e.cat==k?'selected':''}>${C[k][0]} / ${C[k][1]}</option>`).join('')}</select></div><div><label>रिपोर्टर</label><input id="f4" value="${esc(e.au)}"></div></div><label>हिंदी लेख *</label><textarea id="f5" rows="8" required>${esc(e.body)}</textarea><label>English article</label><textarea id="f6" rows="5">${esc(e.bodyEn)}</textarea><label>मुख्य चित्र अपलोड</label><input type="file" id="fi" accept="image/*"><img id="pv" style="max-height:140px;margin-top:6px" src="${e.img||''}"><label>वीडियो: YouTube लिंक या छोटी फ़ाइल (&lt;1.5MB)</label><input id="f7" value="${e.video&&e.video.startsWith('data:')?'':esc(e.video)}" placeholder="https://youtu.be/..."><input type="file" id="fv" accept="video/*" style="margin-top:6px"><label>स्थिति</label><select id="f8"><option value="pub" ${e.st=='pub'?'selected':''}>Published</option><option value="draft" ${e.st=='draft'?'selected':''}>Draft</option></select><p><button class="btn p">सहेजें</button><button type="button" class="btn dk" id="cx">रद्द</button></p></form></div>`}
+ const L=N.filter(a=>(!AC||a.cat==AC)&&(!AF||(a.hi+a.en).toLowerCase().includes(AF.toLowerCase()))).sort((a,b)=>b.date-a.date);
+ return `<div class="w"><div class="sh"><h2>📰 न्यूज़ डैशबोर्ड</h2><span><button class="btn p sm" id="new">+ नई खबर</button><button class="btn dk sm" id="rst">Reset</button><button class="btn dk sm" id="out">Logout</button></span></div><div class="g" style="grid-template-columns:2fr 1fr;margin-bottom:12px"><input id="af" placeholder="खोजें…" value="${esc(AF)}"><select id="ac"><option value="">सभी श्रेणियाँ</option>${Object.keys(C).map(k=>`<option value="${k}" ${AC==k?'selected':''}>${C[k][0]}</option>`).join('')}</select></div><div style="overflow-x:auto"><table><tr><th>शीर्षक</th><th>श्रेणी</th><th>स्थिति</th><th></th></tr>${L.map(a=>`<tr><td><a href="#article-${a.id}"><u>${esc(a.hi)}</u></a></td><td>${C[a.cat][0]}</td><td>${a.st=='pub'?'🟢 Published':'🟡 Draft'}</td><td style="white-space:nowrap"><button class="btn dk sm" data-tog="${a.id}">${a.st=='pub'?'Unpublish':'Publish'}</button><button class="btn dk sm" data-edit="${a.id}">Edit</button><button class="btn dk sm" data-del="${a.id}">Delete</button></td></tr>`).join('')}</table></div></div>`}
+function route(){const h=location.hash.slice(1)||'home';if(stop3){stop3();stop3=null}if(window.ScrollTrigger)ScrollTrigger.getAll().forEach(t=>t.kill());
+ let o,m;ticker();
+ if(h=='home')o=home();else if(m=h.match(/^cat-(\w+)$/))o=C[m[1]]?list(C[m[1]][0]+' · '+C[m[1]][1],pub().filter(a=>a.cat==m[1])):home();
+ else if(m=h.match(/^article-(\d+)$/))o=article(m[1]);else if(h=='videos')o=videos();else if(h=='about'||h=='contact')o=about();
+ else if(h=='search'){const k=(window._q||'').toLowerCase();o=list('खोज: '+esc(window._q||''),pub().filter(a=>(a.hi+a.en+a.body+a.au).toLowerCase().includes(k)))}
+ else if(h=='privacy')o=textPage('Privacy Policy / गोपनीयता नीति','<p>[अपनी गोपनीयता नीति यहाँ जोड़ें।] यह डेमो साइट डेटा केवल आपके ब्राउज़र में सहेजती है।</p>');
+ else if(h=='terms')o=textPage('Terms and Conditions / नियम और शर्तें','<p>[अपने नियम और शर्तें यहाँ जोड़ें।]</p>');
+ else if(h=='admin')o=admin();else o=home();
+ app.innerHTML=o;document.querySelectorAll('#nv a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+h));scrollTo(0,0);
+ if(h=='home')hero3d($('.h3d'));
+ if(window.gsap){if(h=='home')gsap.from('#h1 i',{yPercent:110,duration:.9,stagger:.12,delay:.4,ease:'power3.out'});
+  if(window.ScrollTrigger&&document.querySelector('.rv')){gsap.registerPlugin(ScrollTrigger);gsap.set('.rv',{opacity:0,y:36});ScrollTrigger.batch('.rv',{start:'top 92%',onEnter:b=>gsap.to(b,{opacity:1,y:0,stagger:.1,duration:.6,overwrite:true})});setTimeout(()=>ScrollTrigger.refresh(),150)}}}
+addEventListener('hashchange',route);
+$('#sf').addEventListener('submit',e=>{e.preventDefault();window._q=$('#q').value.trim();if(location.hash=='#search')route();else location.hash='search'});
+document.addEventListener('mousemove',e=>{const c=e.target.closest&&e.target.closest('.card');if(!c||matchMedia('(hover:none)').matches)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(800px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateZ(6px)`});
+document.addEventListener('mouseout',e=>{const c=e.target.closest&&e.target.closest('.card');if(c)c.style.transform=''});
+const re=()=>{app.innerHTML=admin()};
+document.addEventListener('click',e=>{const t=e.target,d=t.dataset||{};
+ if(d.play){const u=$('#yl').value;$('#vp').innerHTML=vid(u)||'<p>लिंक डालें</p>'}
+ const vc=t.closest('[data-v]');if(vc){const v=vc.dataset.v;if(v){$('#vp').innerHTML=vid(v);scrollTo({top:0,behavior:'smooth'})}else toast('यह नमूना है — एडमिन में वीडियो लिंक जोड़ें')}
+ if(t.id=='new'){ED={hi:'',en:'',cat:'national',au:'',body:'',bodyEn:'',img:'',video:'',st:'pub'};re()}
+ if(t.id=='cx'){ED=null;re()}if(t.id=='out'){sessionStorage.removeItem('aa');re()}
+ if(t.id=='rst'){if(t.dataset.s){N=seed();save();re();toast('नमूना डेटा बहाल')}else{t.dataset.s=1;t.textContent='पक्का?'}}
+ if(d.edit){ED={...N.find(a=>a.id==d.edit)};re()}
+ if(d.tog){const a=N.find(x=>x.id==d.tog);a.st=a.st=='pub'?'draft':'pub';save();re()}
+ if(d.del){if(t.dataset.s){N=N.filter(a=>a.id!=d.del);save();re()}else{t.dataset.s=1;t.textContent='पक्का?'}}});
+document.addEventListener('input',e=>{if(e.target.id=='af'){AF=e.target.value;const p=e.target.selectionStart;re();const n=$('#af');n.focus();n.setSelectionRange(p,p)}});
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.id=='ac'){AC=t.value;re()}
+ if(t.id=='fi'&&t.files[0]){const im=new Image;im.onload=()=>{const k=Math.min(1,900/im.width),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);ED.img=c.toDataURL('image/jpeg',.72);$('#pv').src=ED.img};im.src=URL.createObjectURL(t.files[0])}
+ if(t.id=='fv'&&t.files[0]){if(t.files[0].size>1.5e6){toast('वीडियो बड़ा है — YouTube लिंक उपयोग करें');t.value='';return}const f=new FileReader;f.onload=()=>{ED.video=f.result;toast('वीडियो जुड़ा')};f.readAsDataURL(t.files[0])}});
+document.addEventListener('submit',e=>{const t=e.target;
+ if(t.id=='lf'){e.preventDefault();if($('#pw').value=='admin123'){sessionStorage.aa=1;re()}else toast('गलत पासवर्ड')}
+ if(t.id=='ef'){e.preventDefault();const o=ED;o.hi=$('#f1').value;o.en=$('#f2').value;o.cat=$('#f3').value;o.au=$('#f4').value||'संपादक';o.body=$('#f5').value;o.bodyEn=$('#f6').value;if($('#f7').value)o.video=$('#f7').value;else if(o.video&&!o.video.startsWith('data:'))o.video='';o.st=$('#f8').value;delete o.s;
+  if(o.id){N=N.map(a=>a.id==o.id?o:a)}else{o.id=Math.max(0,...N.map(a=>a.id))+1;o.date=Date.now();N.push(o)}save();ED=null;re();toast('सहेजा गया')}});
+route();setTimeout(()=>$('#ld').classList.add('x'),1900);
+</script></body></html>
