@@ -70,11 +70,11 @@ footer{background:var(--nv);color:#cfd6ee;border-top:3px solid var(--gd);margin-
 <script>
 const $=s=>document.querySelector(s),app=$('#app');
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const C={national:['देश','National',200,'🏛️'],world:['दुनिया','International',160,'🌍'],politics:['राजनीति','Politics',280,'🗳️'],sports:['खेल','Sports',140,'🏏'],entertainment:['मनोरंजन','Entertainment',320,'🎬'],tech:['टेक्नोलॉजी','Technology',210,'💻'],business:['बिजनेस','Business',40,'📈'],education:['शिक्षा','Education',250,'🎓'],agri:['कृषि','Agriculture',100,'🌾'],local:['स्थानीय समाचार','Local News',20,'📍']};
+const C={bharat:['देश','National',200,'🏛️'],duniya:['दुनिया','International',160,'🌍'],khel:['खेल','Sports',140,'🏏'],vyapar:['बिजनेस','Business',40,'📈'],khaas:['खास','Special',280,'⭐']};
 const thumb=(c,i)=>{const h=C[c][2]+(i||0)*7;return 'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h},60%,20%)"/><stop offset="1" stop-color="hsl(${h+40},70%,45%)"/></linearGradient></defs><rect width="800" height="450" fill="url(#g)"/><text x="400" y="270" font-size="130" text-anchor="middle">${C[c][3]}</text></svg>`)};
 const SEED=[['national','शहरों में स्वच्छ परिवहन पर नई चर्चा','New discussion on clean urban transport'],['world','जलवायु सम्मेलन में आपसी सहयोग की अपील','Call for cooperation at climate summit'],['politics','संसदीय समितियों की कार्यप्रणाली पर विश्लेषण','Analysis of how parliamentary committees work'],['sports','स्कूल स्तर पर खेल प्रतिभा खोज अभियान','School-level sports talent hunt'],['entertainment','क्षेत्रीय सिनेमा में नई कहानियों का दौर','Regional cinema embraces new stories'],['tech','एआई टूल्स से स्थानीय भाषाओं को बढ़ावा','AI tools to boost local languages'],['business','छोटे कारोबारियों के लिए डिजिटल भुगतान के आसान तरीके','Easy digital payments for small traders'],['education','ऑनलाइन पढ़ाई में अच्छी आदतें कैसे बनाएँ','Building good habits in online study'],['agri','ड्रिप सिंचाई से पानी की बचत के उपाय','Saving water with drip irrigation'],['local','मोहल्ला स्तर पर सफाई अभियान की शुरुआत','Neighbourhood cleanliness drive begins'],['national','ग्रामीण इलाकों में डिजिटल सेवा केंद्रों का विस्तार','Digital service centres expand in villages'],['tech','स्मार्टफोन सुरक्षा के पाँच आसान सुझाव','Five easy smartphone safety tips']];
-function seed(){return SEED.map((s,i)=>({id:i+1,cat:s[0],hi:s[1],en:s[2],au:'संवाददाता '+(i%4+1)+' (placeholder)',date:Date.now()-i*5*36e5,body:s[1]+'।\nयह एक नमूना लेख है, जो साइट का लेआउट दिखाने के लिए लिखा गया है। यह वास्तविक समाचार नहीं है। असली खबरें एडमिन डैशबोर्ड से जोड़ें।',bodyEn:'Sample article to demonstrate the layout. Not real news. Add real stories from the admin dashboard.',img:'',video:'',st:'pub',s:1}))}
-let N;try{N=JSON.parse(localStorage.getItem('aa_news'))}catch(e){}if(!N||!N.length){N=seed()}
+function seed(){return SEED.map((s,i)=>({id:i+1,cat:({national:'bharat',world:'duniya',politics:'bharat',sports:'khel',business:'vyapar'}[s[0]]||'khaas'),hi:s[1],en:s[2],au:'संवाददाता '+(i%4+1)+' (placeholder)',date:Date.now()-i*5*36e5,body:s[1]+'।\nयह एक नमूना लेख है, जो साइट का लेआउट दिखाने के लिए लिखा गया है। यह वास्तविक समाचार नहीं है। असली खबरें एडमिन डैशबोर्ड से जोड़ें।',bodyEn:'Sample article to demonstrate the layout. Not real news. Add real stories from the admin dashboard.',img:'',video:'',st:'pub',s:1}))}
+let N=seed();
 function save(){try{localStorage.setItem('aa_news',JSON.stringify(N))}catch(e){toast('स्टोरेज भर गया — छोटी फ़ाइल चुनें')}}
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2800)}
 const pub=()=>N.filter(a=>a.st=='pub').sort((a,b)=>b.date-a.date);
@@ -125,6 +125,7 @@ function article(id){const a=N.find(x=>x.id==id);if(!a||(a.st!='pub'&&!sessionSt
  let j=document.getElementById('ld-json');if(!j){j=document.createElement('script');j.id='ld-json';j.type='application/ld+json';document.head.appendChild(j)}
  j.textContent=JSON.stringify({'@context':'https://schema.org','@type':'NewsArticle',headline:a.hi,datePublished:new Date(a.date).toISOString(),author:{'@type':'Person',name:a.au}});
  return `<article class="w art"><span class="bd">${C[a.cat][0]} · ${C[a.cat][1]}</span>${a.st!='pub'?' <b style="color:var(--rd)">[ड्राफ्ट]</b>':''}${a.s?'<span class="sam">नमूना सामग्री</span>':''}<h1>${esc(a.hi)}</h1><div class="mt">${esc(a.en)}<br>✍️ ${esc(a.au)} · 🕒 ${fmt(a.date)}</div><img class="hi" style="margin:16px 0" alt="${esc(a.hi)}" src="${imgOf(a)}">${a.video?`<div class="vp" style="margin-bottom:16px">${vid(a.video)}</div>`:''}${a.body.split('\n').map(p=>`<p>${esc(p)}</p>`).join('')}${a.bodyEn?`<details><summary><b>Read in English</b></summary>${a.bodyEn.split('\n').map(p=>`<p>${esc(p)}</p>`).join('')}</details>`:''}
+ ${a.srcUrl?`<p class="mt">स्रोत: <a target="_blank" rel="noopener" href="${esc(a.srcUrl)}"><u>${esc(a.src||a.srcUrl)}</u></a></p>`:a.page?`<p class="mt"><a href="${esc(a.page)}"><u>पूरी खबर पढ़ें →</u></a></p>`:''}
  <div class="sb noprint"><a target="_blank" rel="noopener" href="https://wa.me/?text=${t}%20${u}">WhatsApp</a><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">Facebook</a><a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${t}&url=${u}">X</a><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href).then(()=>toast('लिंक कॉपी हुआ'))">🔗 Copy</button><button onclick="print()">🖨️ Print</button></div>
  ${rel.length?`<div class="sh noprint"><h2>संबंधित खबरें</h2></div><div class="g noprint">${rel.map(card).join('')}</div>`:''}</article>`}
 function videos(){meta('वीडियो समाचार – APNA AKHBAAR','वीडियो समाचार');const V=pub().filter(a=>a.video);
@@ -162,7 +163,7 @@ const re=()=>{app.innerHTML=admin()};
 document.addEventListener('click',e=>{const t=e.target,d=t.dataset||{};
  if(d.play){const u=$('#yl').value;$('#vp').innerHTML=vid(u)||'<p>लिंक डालें</p>'}
  const vc=t.closest('[data-v]');if(vc){const v=vc.dataset.v;if(v){$('#vp').innerHTML=vid(v);scrollTo({top:0,behavior:'smooth'})}else toast('यह नमूना है — एडमिन में वीडियो लिंक जोड़ें')}
- if(t.id=='new'){ED={hi:'',en:'',cat:'national',au:'',body:'',bodyEn:'',img:'',video:'',st:'pub'};re()}
+ if(t.id=='new'){ED={hi:'',en:'',cat:'bharat',au:'',body:'',bodyEn:'',img:'',video:'',st:'pub'};re()}
  if(t.id=='cx'){ED=null;re()}if(t.id=='out'){sessionStorage.removeItem('aa');re()}
  if(t.id=='rst'){if(t.dataset.s){N=seed();save();re();toast('नमूना डेटा बहाल')}else{t.dataset.s=1;t.textContent='पक्का?'}}
  if(d.edit){ED={...N.find(a=>a.id==d.edit)};re()}
@@ -177,5 +178,14 @@ document.addEventListener('submit',e=>{const t=e.target;
  if(t.id=='lf'){e.preventDefault();if($('#pw').value=='admin123'){sessionStorage.aa=1;re()}else toast('गलत पासवर्ड')}
  if(t.id=='ef'){e.preventDefault();const o=ED;o.hi=$('#f1').value;o.en=$('#f2').value;o.cat=$('#f3').value;o.au=$('#f4').value||'संपादक';o.body=$('#f5').value;o.bodyEn=$('#f6').value;if($('#f7').value)o.video=$('#f7').value;else if(o.video&&!o.video.startsWith('data:'))o.video='';o.st=$('#f8').value;delete o.s;
   if(o.id){N=N.map(a=>a.id==o.id?o:a)}else{o.id=Math.max(0,...N.map(a=>a.id))+1;o.date=Date.now();N.push(o)}save();ED=null;re();toast('सहेजा गया')}});
+
+async function loadReal(){try{
+ const [nj,fj]=await Promise.all([fetch('news.json?t='+Date.now()).then(r=>r.json()).catch(()=>null),fetch('feed100.json?t='+Date.now()).then(r=>r.json()).catch(()=>null)]);
+ const out=[];let id=1;
+ if(nj&&nj.stories)for(const a of nj.stories)out.push({id:id++,cat:C[a.cat]?a.cat:'khaas',hi:a.title_hi,en:a.title_en||'',au:'Apna Akhbaar',date:Date.parse(nj.updated_at)||Date.now(),body:a.body_hi||'',bodyEn:a.body_en||'',img:a.img||'',video:'',st:'pub',src:a.source||'',srcUrl:a.source_url||'',page:a.page||''});
+ if(fj&&fj.items)for(const a of fj.items){const c=String(a.cat||'').split('-')[0];out.push({id:id++,cat:C[c]?c:'khaas',hi:a.t,en:'',au:a.d||'Apna Akhbaar',date:a.time?Date.parse(a.time.replace(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/,'$1-$2-$3T$4:$5:$6Z')):Date.now(),body:'पूरी खबर स्रोत पर पढ़ें।',bodyEn:'',img:a.img||'',video:'',st:'pub',src:a.d||'',srcUrl:a.u||'',page:''})}
+ if(out.length){N=out;route()}
+}catch(e){}}
+loadReal();
 route();setTimeout(()=>$('#ld').classList.add('x'),1900);
 </script></body></html>
