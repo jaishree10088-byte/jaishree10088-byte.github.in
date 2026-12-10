@@ -1,186 +1,186 @@
 {
- "edition": "गुरुवार, 10 दिसंबर 2026 — सुबह 5 बजे",
- "updated_at": "2026-12-10T05:00:00+05:30",
+ "edition": "गुरुवार, 10 दिसंबर 2026 — सुबह 9 बजे",
+ "updated_at": "2026-12-10T09:00:00+05:30",
  "stories": [
   {
-   "id": "2026-12-10-05-bharat-1",
+   "body_en": "Five people have died of Nipah virus in Telangana so far, while one infected patient is undergoing treatment. According to the state health department bulletin, 64 people have been tested, of whom 58 tested negative. Three of the dead were from Jagtial and two from Karimnagar.\n\nChief Minister A. Revanth Reddy has directed officials to strictly implement containment measures and monitor the situation continuously at all levels. A total of 398 people are in home quarantine and 294 are in hospital isolation, while neighbouring Karnataka has also issued preventive guidelines.",
+   "body_hi": "तेलंगाना में निपाह वायरस से अब तक पांच लोगों की मौत हो चुकी है, जबकि एक संक्रमित मरीज का इलाज चल रहा है। राज्य के स्वास्थ्य विभाग के बुलेटिन के अनुसार अब तक 64 लोगों की जांच हुई, जिनमें 58 नेगेटिव आए। मृतकों में तीन जगतियाल और दो करीमनगर से हैं।\n\nमुख्यमंत्री ए. रेवंत रेड्डी ने अधिकारियों को रोकथाम के उपाय सख्ती से लागू करने और हर स्तर पर लगातार निगरानी रखने के निर्देश दिए हैं। कुल 398 लोग घर पर क्वारंटीन में और 294 लोग अस्पताल आइसोलेशन में हैं, जबकि पड़ोसी कर्नाटक ने भी एहतियाती सलाह जारी की है।",
    "cat": "bharat",
-   "title_hi": "सागरमाला 2.0 को कैबिनेट की मंज़ूरी: 10 साल में 8,873 करोड़ रुपये, बंदरगाहों की क्षमता 160 MTPA बढ़ेगी",
-   "title_en": "Cabinet approves Sagarmala 2.0 with Rs 8,872.85 crore outlay for 10 years",
-   "body_hi": "केंद्रीय कैबिनेट ने बंदरगाह-आधारित विकास के लिए सागरमाला 2.0 योजना को मंज़ूरी दी है। वित्त वर्ष 2026-27 से 2035-36 तक चलने वाली इस योजना पर कुल 8,872.85 करोड़ रुपये खर्च होंगे और राज्यों, केंद्र शासित प्रदेशों, बड़े बंदरगाहों व सरकारी एजेंसियों को वित्तीय सहायता मिलेगी।\n\nयोजना पांच स्तंभों पर चलेगी — बंदरगाह-आधारित विकास, द्वीप विकास, तटीय समुदाय और तटीय नौवहन, बंदरगाह आधुनिकीकरण तथा बंदरगाह संपर्क। सरकार का लक्ष्य अंडमान-निकोबार और लक्षद्वीप में 18 द्वीप परियोजनाएं, करीब 160 MTPA अतिरिक्त बंदरगाह क्षमता और पांच बंदरगाह-आधारित औद्योगिक समूह बनाना है। आम परियोजनाओं पर लागत का 50 प्रतिशत तक और द्वीप परियोजनाओं पर 100 प्रतिशत तक सहायता मिल सकेगी।",
-   "body_en": "The Union Cabinet has approved the Sagarmala 2.0 scheme for port-led development with a total outlay of Rs 8,872.85 crore over ten years, from 2026-27 to 2035-36. States, Union Territories, major ports and government agencies will receive financial assistance under the scheme.\n\nIt will work through five pillars: port-led development, island development, coastal communities and coastal shipping, port modernisation, and port connectivity. The government aims for 18 island projects in Andaman and Nicobar and Lakshadweep, about 160 MTPA of extra port capacity and five port-linked industrial clusters, with aid up to 50 per cent of project cost and up to 100 per cent for island projects.",
-   "source": "Business Standard",
-   "source_url": "https://www.business-standard.com/industry/news/cabinet-approves-sagarmala-2-0-with-8-872-crore-outlay-for-10-years-126120901069_1.html",
-   "img": "https://in.thedollarbusiness.com/assets/articles/2016/10/48354_Sagarmala-to-cut-372.jpg",
+   "id": "2026-12-10-09-bharat-1",
+   "img": "https://media.assettype.com/TNIE%2Fimport%2F2018%2F5%2F26%2Foriginal%2FTOURISTS.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "source": "Firstpost",
+   "source_url": "https://www.firstpost.com/india/5-dead-398-in-home-quarantine-as-nipah-virus-spreads-in-telangana-karnataka-issues-advisory-14065590.html",
    "tags": [
-    "#Sagarmala",
-    "#Ports",
-    "#Cabinet",
+    "#Nipah",
+    "#Telangana",
+    "#Health",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-10-05-bharat-1.html"
+   "title_en": "Five Nipah deaths in Telangana, 398 in home quarantine and 294 in hospital isolation",
+   "title_hi": "तेलंगाना में निपाह से 5 मौतें, 398 लोग घर पर क्वारंटीन, 294 अस्पताल आइसोलेशन में",
+   "page": "khabar/2026-12-10-09-bharat-1.html"
   },
   {
-   "id": "2026-12-10-05-bharat-2",
+   "body_en": "The Centre has picked Deputy National Security Adviser Pavan Kapoor as India's next Foreign Secretary. Kapoor, a 1990-batch Indian Foreign Service officer, will succeed incumbent Vikram Misri on December 30.\n\nOn December 9 he was appointed Officer on Special Duty in the Ministry of External Affairs, and his service has been extended until December 29, 2028. Kapoor has earlier served as India's Ambassador to Russia and as Secretary (West) in the ministry.",
+   "body_hi": "केंद्र सरकार ने उप राष्ट्रीय सुरक्षा सलाहकार पवन कपूर को भारत का अगला विदेश सचिव चुना है। 1990 बैच के भारतीय विदेश सेवा अधिकारी कपूर 30 दिसंबर को मौजूदा विदेश सचिव विक्रम मिसरी की जगह लेंगे।\n\n9 दिसंबर को उन्हें विदेश मंत्रालय में विशेष कार्य अधिकारी नियुक्त किया गया और उनकी सेवा अवधि 29 दिसंबर 2028 तक बढ़ा दी गई है। इससे पहले कपूर रूस में भारत के राजदूत और विदेश मंत्रालय में सचिव (पश्चिम) रह चुके हैं।",
    "cat": "bharat",
-   "title_hi": "आज विधानसभा में प्रस्ताव: पश्चिम बंगाल का नाम हर भाषा में 'पश्चिमबंग' हो",
-   "title_en": "Bengal government to move resolution today to rename state Paschimbanga in all languages",
-   "body_hi": "पश्चिम बंगाल सरकार आज गुरुवार को विधानसभा में प्रस्ताव लाएगी कि राज्य का नाम सभी भाषाओं में 'पश्चिमबंग' लिखा और बोला जाए। इससे अंग्रेज़ी का 'West Bengal' और हिंदी का 'पश्चिमी बंगाल' नाम बदल जाएगा। प्रस्ताव को विधानसभा अध्यक्ष रथिंद्र बोस ने नियम 169 के तहत मंज़ूरी दी है और मंत्री शंकर घोष इसे सदन में पेश करेंगे।\n\nप्रस्ताव में कहा गया है कि 'पश्चिमबंग' नाम राज्य की भौगोलिक, सांस्कृतिक और राजनीतिक विरासत से गहराई से जुड़ा है। हालांकि विधानसभा का प्रस्ताव पास होने से ही नाम नहीं बदलेगा — इसके लिए केंद्र और संसद की संवैधानिक प्रक्रिया पूरी करनी होगी।",
-   "body_en": "The West Bengal government will move a resolution in the Assembly on Thursday proposing that the state be named 'Paschimbanga' in all languages, replacing 'West Bengal' in English and 'Pashchimi Bangal' in Hindi. Speaker Rathindra Bose has approved the resolution under Rule 169 and minister Shankar Ghosh will move it.\n\nThe resolution says the name Paschimbanga is deeply tied to the state's geographical, cultural and political heritage. An Assembly resolution alone will not change the constitutional name, which requires the prescribed parliamentary process at the national level.",
+   "id": "2026-12-10-09-bharat-2",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Gz9nsakLqrxGqLqo0RpA2sHXwiZzTIQ0z-2Orr3c5CHx1KAOI8ZXghme9NAZe_c-3ixkhNmfAVPYVnS_I2hljs54mSuwNua4NbtnRGToUKZKK_nTsdoxy7GQQLlnNSrNcfx4uoKSUphyvHoSJBCmfhVOVuJK4XlrB2Dp4kJ4bQzhWuHHJN6qd9v5L3c/w1200-h630-p-k-no-nu/Pavan%20Kapoor%20attends%20the%20plenary%20session%20of%20the%20Summit%20on%20peace%20in%20Ukraine.jpg",
    "source": "The Week",
-   "source_url": "https://www.theweek.in/wire-updates/national/2026/12/09/bengal-govt-to-move-resolution-on-renaming-state-as-paschimbanga-in-all-languages-on-dec-10.html",
-   "img": "https://www.nilkantho.in/wp-content/uploads/2019/08/west-bengal-assembly.jpg",
+   "source_url": "https://www.theweek.in/news/india/2026/12/09/pavan-kapoor-appointed-foreign-secretary.html",
    "tags": [
-    "#WestBengal",
-    "#Paschimbanga",
-    "#Assembly",
+    "#PavanKapoor",
+    "#ForeignSecretary",
+    "#India",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-10-05-bharat-2.html"
+   "title_en": "Pavan Kapoor to be India's next Foreign Secretary, succeeding Vikram Misri on December 30",
+   "title_hi": "पवन कपूर होंगे भारत के अगले विदेश सचिव, 30 दिसंबर को विक्रम मिसरी की जगह लेंगे",
+   "page": "khabar/2026-12-10-09-bharat-2.html"
   },
   {
-   "id": "2026-12-10-05-bharat-3",
+   "body_en": "Cyclone Kaani has intensified into a severe cyclonic storm over the west equatorial Indian Ocean and adjoining southeast Arabian Sea. In its early Thursday bulletin, the India Meteorological Department placed it about 760 km south of Kanniyakumari and about 510 km southeast of Male in the Maldives.\n\nThe IMD expects the storm to cross the Maldives between morning and noon on December 11, with maximum sustained winds of 110 to 120 kmph gusting to 130 kmph. No heavy rainfall warning is likely over the Indian region, but fishing, tourism and shipping in the affected maritime areas have been advised to be suspended.",
+   "body_hi": "चक्रवात कानी पश्चिम भूमध्यरेखीय हिंद महासागर और दक्षिण-पूर्व अरब सागर के पास गंभीर चक्रवाती तूफान बन गया है। भारत मौसम विभाग के गुरुवार तड़के के बुलेटिन के अनुसार यह कन्याकुमारी से करीब 760 किलोमीटर दक्षिण और मालदीव की राजधानी माले से करीब 510 किलोमीटर दक्षिण-पूर्व में केंद्रित था।\n\nमौसम विभाग का अनुमान है कि तूफान 11 दिसंबर की सुबह से दोपहर के बीच मालदीव को पार करेगा और इस दौरान हवा की गति 110 से 120 किलोमीटर प्रति घंटे, झोंकों में 130 किलोमीटर प्रति घंटे तक रह सकती है। भारत के क्षेत्र में इससे भारी बारिश की चेतावनी नहीं है, लेकिन प्रभावित समुद्री इलाकों में मछली पकड़ने, पर्यटन और जहाजरानी रोकने की सलाह दी गई है।",
    "cat": "bharat",
-   "title_hi": "PM मोदी आज प्राग में: किसी भारतीय प्रधानमंत्री की चेक गणराज्य की पहली यात्रा",
-   "title_en": "PM Modi begins first-ever visit by an Indian prime minister to the Czech Republic",
-   "body_hi": "प्रधानमंत्री नरेंद्र मोदी आज गुरुवार से चेक गणराज्य की दो दिवसीय यात्रा पर प्राग में होंगे। यह किसी भारतीय प्रधानमंत्री की स्वतंत्र चेक गणराज्य की पहली द्विपक्षीय यात्रा है। मोदी राष्ट्रपति पेट्र पावेल से मिलेंगे और प्रधानमंत्री आंद्रेज बाबिश के साथ बातचीत करेंगे।\n\nदोनों पक्ष नवाचार पर भारत-चेक रणनीतिक साझेदारी की समीक्षा करेंगे और व्यापार-निवेश, रक्षा उद्योग, विज्ञान-तकनीक तथा जन-संपर्क मज़बूत करने पर चर्चा होगी। चेक आंकड़ों के अनुसार 2025 में द्विपक्षीय व्यापार करीब 4 अरब डॉलर रहा। यह यात्रा कनाडा, अमेरिका और बेल्जियम समेत चार देशों के दौरे का पहला पड़ाव है।",
-   "body_en": "Prime Minister Narendra Modi will be in Prague on Thursday and Friday for the first bilateral visit by an Indian prime minister to the independent Czech Republic. He will call on President Petr Pavel and hold talks with Prime Minister Andrej Babis.\n\nThe two sides will review the India-Czech Strategic Partnership on Innovation and discuss trade and investment, the defence industry, science and technology, and people-to-people contacts. Bilateral trade was about $4 billion in 2025 by Czech figures, and Prague is the first leg of a four-nation tour also covering Canada, the US and Belgium.",
-   "source": "The Week",
-   "source_url": "https://www.theweek.in/news/india/2026/12/09/historic-first-visit-in-three-decades-why-modis-czech-republic-trip-matters-and-whats-on-the-agenda.html",
-   "img": "https://assets.telegraphindia.com/telegraph/2026/Jun/1781565392_new-project-2026-06-16t044623-952.jpg",
+   "id": "2026-12-10-09-bharat-3",
+   "img": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vo1g1x5xwbmco6isj8/0/cyclone-png.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
+   "source": "Mathrubhumi English",
+   "source_url": "https://english.mathrubhumi.com/news/india/cyclone-kaani-storm-intensifies-into-severe-cyclonic-storm-likely-to-cross-maldives-on-dec-11-xq1oywc9",
    "tags": [
-    "#PMModi",
-    "#CzechRepublic",
-    "#Prague",
+    "#CycloneKaani",
+    "#IMD",
+    "#Maldives",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-10-05-bharat-3.html"
+   "title_en": "Cyclone Kaani intensifies into severe cyclonic storm, to cross Maldives on December 11",
+   "title_hi": "चक्रवात कानी गंभीर तूफान बना, 11 दिसंबर को मालदीव पार करेगा, हवा 130 किमी प्रति घंटे तक",
+   "page": "khabar/2026-12-10-09-bharat-3.html"
   },
   {
-   "id": "2026-12-10-05-duniya-1",
+   "body_en": "The US Federal Reserve raised interest rates by a quarter of a percentage point on Wednesday and signalled borrowing costs will rise further in 2027. The hike pushed the central bank's overnight rate to the 4.00 to 4.25 per cent range and was approved unanimously.\n\nThe move came despite President Donald Trump's call for a rate cut. Policymakers said persistently high inflation has to be brought down, so borrowing costs are poised to stay elevated for longer.",
+   "body_hi": "अमेरिका के केंद्रीय बैंक फेडरल रिजर्व ने बुधवार को ब्याज दर एक चौथाई प्रतिशत अंक बढ़ा दी और संकेत दिया कि 2027 में उधारी की लागत और बढ़ सकती है। इस बढ़ोतरी के बाद ब्याज दर 4.00 से 4.25 प्रतिशत के दायरे में पहुंच गई और फैसला सर्वसम्मति से लिया गया।\n\nयह कदम राष्ट्रपति डोनाल्ड ट्रंप की दर घटाने की मांग के बावजूद उठाया गया। नीति-निर्माताओं का कहना है कि लगातार ऊंची महंगाई को काबू में लाना जरूरी है, इसलिए उधारी की लागत लंबे समय तक ऊंची रह सकती है।",
    "cat": "duniya",
-   "title_hi": "इज़राइल में आज निर्णायक वोट: आइज़ेनकोट की सरकार बनी तो नेतन्याहू की विदाई",
-   "title_en": "Israel's Knesset to hold confidence vote today on Eisenkot government",
-   "body_hi": "इज़राइल के पूर्व सेना प्रमुख गाडी आइज़ेनकोट आज गुरुवार को अपनी नई सरकार संसद (क्नेसेट) में विश्वास मत के लिए पेश करेंगे। वोट जीतने पर वह कार्यवाहक प्रधानमंत्री बेंजामिन नेतन्याहू को हटाकर सत्ता संभालेंगे। 27 अक्टूबर के चुनाव में किसी भी पक्ष को बहुमत नहीं मिला था।\n\nआइज़ेनकोट के गठबंधन के पास 120 सदस्यीय क्नेसेट में 47 सांसद हैं, जबकि नेतन्याहू के खेमे के पास 46 हैं। अरब-नेतृत्व वाले दलों और अति-रूढ़िवादी यूनाइटेड तोराह जूडाइज़्म के समर्थन से तस्वीर बदल सकती है, इसलिए नतीजा एक सांसद तक से तय हो सकता है।",
-   "body_en": "Israel's former military chief Gadi Eisenkot will bring his new government before the Knesset for a confidence vote on Thursday, which he must win to unseat caretaker Prime Minister Benjamin Netanyahu. Neither bloc won a majority in the inconclusive October 27 election.\n\nEisenkot's bloc holds 47 of the 120 Knesset seats against 46 for Netanyahu, with backing expected from Arab-led parties and possibly the ultra-Orthodox United Torah Judaism. The vote could come down to a single member of parliament.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b15dca924e3-1796594857.jpg?resize=1920%2C1440",
-   "tags": [
-    "#Israel",
-    "#Eisenkot",
-    "#Netanyahu",
-    "#WorldNews"
-   ],
-   "page": "khabar/2026-12-10-05-duniya-1.html"
-  },
-  {
-   "id": "2026-12-10-05-duniya-2",
-   "cat": "duniya",
-   "title_hi": "उत्तर कोरिया ने फिर दागीं बैलिस्टिक मिसाइलें, 800 किमी से ज़्यादा दूर समुद्र में गिरीं",
-   "title_en": "North Korea fires multiple short-range ballistic missiles towards the sea",
-   "body_hi": "उत्तर कोरिया ने बुधवार को प्योंगयांग क्षेत्र से पूर्वी सागर (जापान सागर) की ओर कई छोटी दूरी की बैलिस्टिक मिसाइलें दागीं। दक्षिण कोरिया की सेना के अनुसार मिसाइलें शाम करीब 4:30 बजे दागी गईं और 800 किलोमीटर से ज़्यादा दूरी तय की।\n\nजापान के तटरक्षक बल ने कहा कि पहला प्रक्षेप्य उसके विशेष आर्थिक क्षेत्र से बाहर गिरा। यह प्रक्षेपण नेता किम जोंग उन की चीन की राजकीय यात्रा खत्म होने के कुछ ही दिन बाद हुआ है। दक्षिण कोरिया और अमेरिका मिसाइलों का विश्लेषण कर रहे हैं।",
-   "body_en": "North Korea fired multiple short-range ballistic missiles from the Pyongyang area towards the East Sea, also known as the Sea of Japan, on Wednesday. South Korea's military said the missiles were launched at about 4:30 pm and flew more than 800 kilometres.\n\nJapan's coastguard said the first projectile landed outside its exclusive economic zone. The launch came days after leader Kim Jong Un wrapped up a state visit to China, and Seoul is analysing the projectiles with the United States.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T073226Z_575935091_RC29ZOAKY560_RTRMADP_3_NORTHKOREA-CHINA-1796804974.jpg?resize=1920%2C1440",
-   "tags": [
-    "#NorthKorea",
-    "#Missile",
-    "#KimJongUn",
-    "#WorldNews"
-   ],
-   "page": "khabar/2026-12-10-05-duniya-2.html"
-  },
-  {
-   "id": "2026-12-10-05-duniya-3",
-   "cat": "duniya",
-   "title_hi": "राजकुमारी डायना की 'रिवेंज ड्रेस' 72 लाख डॉलर में बिकी, नीलामी का विश्व रिकॉर्ड टूटा",
-   "title_en": "Princess Diana's revenge dress sells for record $7.2 million at auction",
-   "body_hi": "राजकुमारी डायना की मशहूर काली 'रिवेंज ड्रेस' न्यूयॉर्क में सोथबीज़ की नीलामी में करीब 72 लाख डॉलर (फीस समेत) में बिकी और किसी परिधान की नीलामी का विश्व रिकॉर्ड तोड़ दिया। बोली 58 लाख डॉलर तक गई, जबकि अनुमान सिर्फ 1.5 से 3 लाख डॉलर का था। खरीदार एक संस्था है, जिसका नाम नहीं बताया गया।\n\nडायना ने यह ड्रेस 29 जून 1994 को लंदन के सर्पेंटाइन गैलरी कार्यक्रम में पहनी थी — उसी दिन तत्कालीन प्रिंस चार्ल्स ने टीवी पर बेवफाई स्वीकार की थी। ड्रेस 1997 के बाद पहली बार नीलाम हुई, जब डायना ने खुद इसे चैरिटी के लिए बेचा था।",
-   "body_en": "Princess Diana's famous black 'revenge dress' sold at Sotheby's in New York for nearly $7.2 million including fees, breaking the auction record for a fashion garment. The hammer price was $5.8 million against a pre-sale estimate of just $150,000 to $300,000, and the buyer is an unnamed institution.\n\nDiana wore the dress at London's Serpentine Gallery on June 29, 1994, the day then-Prince Charles publicly admitted his infidelity. It was auctioned for the first time since 1997, when Diana herself sold it for charity.",
-   "source": "Arab News",
-   "source_url": "https://www.arabnews.com/offbeat/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million-3015883",
-   "img": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261202/ff90365fef68-APTOPIX_Princess_Diana_Dress_Auction_25_17--aa56d.jpg",
-   "tags": [
-    "#PrincessDiana",
-    "#Auction",
-    "#Sothebys",
-    "#WorldNews"
-   ],
-   "page": "khabar/2026-12-10-05-duniya-3.html"
-  },
-  {
-   "id": "2026-12-10-05-khel-1",
-   "cat": "khel",
-   "title_hi": "पर्थ टेस्ट: पदार्पण पर क्लेटन का नाबाद शतक, ऑस्ट्रेलिया पहले दिन 294/6",
-   "title_en": "Debutant Clayton's unbeaten century lifts Australia to 294/6 against New Zealand",
-   "body_hi": "पर्थ में न्यूज़ीलैंड के खिलाफ पहले टेस्ट के पहले दिन ऑस्ट्रेलिया ने 6 विकेट पर 294 रन बनाए। पदार्पण कर रहे जैक क्लेटन 267 गेंदों में 109 रन बनाकर नाबाद लौटे, जबकि कप्तान पैट कमिंस 34 रन पर नाबाद रहे। कैमरून ग्रीन ने 59 रन बनाए और क्लेटन के साथ चौथे विकेट के लिए 115 रन जोड़े।\n\n38 डिग्री से ज़्यादा गर्मी में क्लेटन ने 17 चौके और एक छक्का लगाया। वह 1995 में ग्रेग ब्लेवेट के बाद घरेलू मैदान पर पदार्पण टेस्ट में शतक लगाने वाले पहले ऑस्ट्रेलियाई बने। दिन के आखिरी सत्र में न्यूज़ीलैंड ने 3 विकेट लेकर वापसी की।",
-   "body_en": "Australia reached 294 for 6 on day one of the first Test against New Zealand in Perth, built around debutant Jack Clayton's unbeaten 109 off 267 balls. Captain Pat Cummins was 34 not out, while Cameron Green made 59 in a 115-run fourth-wicket stand with Clayton.\n\nIn heat above 38 degrees, Clayton hit 17 fours and a six and became the first Australian since Greg Blewett in 1995 to score a century on home Test debut. New Zealand fought back with three wickets in the final session.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/sports/2026/12/9/cummins-booed-as-australia-score-294-6-in-first-test-against-new-zealand",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1921354256-1796809013_659b20-1796811699.jpg?resize=1200%2C630&quality=80",
-   "tags": [
-    "#AUSvsNZ",
-    "#TestCricket",
-    "#Clayton",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-10-05-khel-1.html"
-  },
-  {
-   "id": "2026-12-10-05-khel-2",
-   "cat": "khel",
-   "title_hi": "कपिल देव अब फ्रेंचाइज़ी मालिक: AKRIXX Sports लॉन्च, टीम में किरगियोस और नागल",
-   "title_en": "Kapil Dev launches AKRIXX Sports with Kyrgios and Nagal in tennis team",
-   "body_hi": "पूर्व भारतीय कप्तान कपिल देव ने मल्टी-स्पोर्ट फ्रेंचाइज़ी कारोबार में कदम रखा है। रितेश शर्मा के साथ मिलकर उन्होंने AKRIXX Sports लॉन्च किया, जो शुरुआत में टेनिस, पैडल और क्रिकेट पर ध्यान देगा।\n\nउनकी टेनिस टीम 'ईगल्स' इस महीने बेंगलुरु में वर्ल्ड टेनिस लीग के पांचवें सीज़न में खेलेगी। टीम में ग्रैंड स्लैम युगल चैंपियन निक किरगियोस, पूर्व विश्व नंबर-2 पाउला बडोसा, सुमित नागल और एशियाई खेल स्वर्ण पदक विजेता ऋतुजा भोसले हैं। कंपनी के पास वर्ल्ड पैडल लीग में 'पैंथर्स' और वर्ल्ड चैंपियनशिप ऑफ क्रिकेट में भी फ्रेंचाइज़ी है।",
-   "body_en": "Former India captain Kapil Dev has entered multi-sport franchise ownership with the launch of AKRIXX Sports, co-founded with Ritesh Sharma. The venture will initially focus on tennis, padel and cricket.\n\nIts tennis franchise Eagles will compete in the fifth season of the World Tennis League in Bengaluru this month, with a squad featuring Grand Slam doubles champion Nick Kyrgios, former world No. 2 Paula Badosa, Sumit Nagal and Asian Games gold medallist Rutuja Bhosale. AKRIXX also owns Panthers in the World Padel League and a World Championship of Cricket franchise.",
-   "source": "Moneycontrol",
-   "source_url": "https://www.moneycontrol.com/sports/kapil-dev-launches-multi-sport-franchise-venture-nick-kyrgios-sumit-nagal-in-his-tennis-team-article-14099805.html",
-   "img": "https://images.news18.com/ibnlive/uploads/2026/03/Kapil-Dev-1-2026-03-a96dc631c71a0c12fdefd60210c9d88b.jpg?impolicy=website&width=600&height=600",
-   "tags": [
-    "#KapilDev",
-    "#Tennis",
-    "#Kyrgios",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-10-05-khel-2.html"
-  },
-  {
-   "id": "2026-12-10-05-vyapar-1",
-   "cat": "vyapar",
-   "title_hi": "नौकरी छोड़ो, 50 लाख रुपये तक पाओ: वोक्सवैगन का 'स्प्रिंट बोनस', 15,000 पद घटेंगे",
-   "title_en": "Volkswagen offers up to 50,000 euros sprint bonus to employees who quit",
-   "body_hi": "जर्मन कार कंपनी वोक्सवैगन अपने कर्मचारियों को नौकरी छोड़ने के लिए 50,000 यूरो (करीब 50 लाख रुपये) तक का अतिरिक्त 'स्प्रिंट बोनस' दे रही है। 28 फरवरी 2027 तक स्वैच्छिक समझौते पर हस्ताक्षर करने वालों को पूरा बोनस मिलेगा, बाद में यह घटकर 25,000 यूरो रह जाएगा। कार्यक्रम 30 जून 2027 को खत्म होगा।\n\nयह योजना जर्मनी में करीब 15,000 कर्मचारियों को घटाने के बड़े पुनर्गठन का हिस्सा है, जिनमें ज़्यादातर गैर-उत्पादन भूमिकाओं में हैं। कंपनी चीनी प्रतिद्वंद्वियों के दबाव, ऊंची लागत और इलेक्ट्रिक वाहनों की ओर बदलाव के बीच खर्च घटा रही है।",
-   "body_en": "Volkswagen is offering white-collar employees in Germany up to 50,000 euros, around Rs 50 lakh, in 'sprint bonuses' to leave voluntarily. Those who sign termination agreements by February 28, 2027 get the full bonus, falling to up to 25,000 euros later, with the programme ending on June 30, 2027.\n\nThe scheme is part of a wider restructuring targeting around 15,000 employees, mostly in indirect roles in Germany, as Europe's biggest carmaker cuts costs amid pressure from Chinese rivals, high operating costs and the shift to electric vehicles.",
-   "source": "Moneycontrol",
-   "source_url": "https://www.moneycontrol.com/world/volkswagen-offers-employees-up-to-rs-50-lakh-to-quit-what-is-sprint-bonus-and-who-is-eligible-article-14100151.html",
-   "img": "https://i.iinfo.cz/images/385/tovarna-volkswagenu-ve-wohlsburgu-v-nemecku.jpg",
-   "tags": [
-    "#Volkswagen",
-    "#Jobs",
-    "#Germany",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-10-05-vyapar-1.html"
-  },
-  {
-   "id": "2026-12-10-05-vyapar-2",
-   "cat": "vyapar",
-   "title_hi": "गंगा पर नया चार-लाइन पुल: बंगाल-झारखंड रेल परियोजना को 5,451 करोड़ की मंज़ूरी",
-   "title_en": "Cabinet clears Rs 5,451-crore Gumani-Malda rail project with new Ganga bridge",
-   "body_hi": "कैबिनेट समिति ने झारखंड के गुमानी से पश्चिम बंगाल के मालदा टाउन तक तीसरी और चौथी रेल लाइन बनाने की 5,451 करोड़ रुपये की परियोजना को मंज़ूरी दी है। इसमें गंगा नदी पर चार लाइनों वाला नया पुल भी शामिल है। परियोजना 2029-30 तक पूरी होगी और रेल नेटवर्क में करीब 59 किलोमीटर जुड़ेंगे।\n\nतीन ज़िलों से गुज़रने वाली इस परियोजना से करीब 940 गांवों और 19 लाख लोगों की कनेक्टिविटी बेहतर होगी। निर्माण के दौरान करीब 40 लाख मानव-दिवस का रोज़गार बनने का अनुमान है और माल ढुलाई व यात्री आवाजाही दोनों आसान होंगे।",
-   "body_en": "The Cabinet Committee on Economic Affairs has approved the Rs 5,451-crore project to build third and fourth railway lines between Gumani in Jharkhand and Malda Town in West Bengal, including a new four-line bridge over the Ganga. The project, due by 2029-30, will add about 59 km to the rail network.\n\nCovering three districts, it is expected to improve connectivity for around 940 villages with nearly 19 lakh people, ease congestion for passengers and freight, and generate about 40 lakh human-days of employment during construction.",
+   "id": "2026-12-10-09-duniya-1",
+   "img": "https://delivery2.objectic.io/ncDCPjqO3MTHdg7wODCN8l/AM0AL7jZa0n7/SfV2dy7dKHdmZPltt8bzKC0c7oWDrg1ACHJKVLsH.png?crop=16%3A9%2Csmart&auto=webp&width=960&quality=90",
    "source": "Business Standard",
-   "source_url": "https://www.business-standard.com/industry/news/cabinet-clears-5-451-crore-rail-project-for-west-bengal-and-jharkhand-126120900975_1.html",
-   "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/photo_gallery/202610/ganga-6.jpg?size=686:*",
+   "source_url": "https://www.business-standard.com/economy/news/us-federal-reserve-raises-rates-by-25-bps-sees-multiple-hikes-in-2027-126121000009_1.html",
    "tags": [
-    "#IndianRailways",
-    "#GangaBridge",
-    "#Bengal",
+    "#FederalReserve",
+    "#InterestRates",
+    "#USA",
+    "#WorldNews"
+   ],
+   "title_en": "US Federal Reserve raises rates by 25 basis points despite Trump's calls for a cut",
+   "title_hi": "अमेरिकी फेडरल रिजर्व ने ब्याज दर 25 बेसिस पॉइंट बढ़ाई, ट्रंप की कटौती की मांग ठुकराई",
+   "page": "khabar/2026-12-10-09-duniya-1.html"
+  },
+  {
+   "body_en": "US Secretary of State Marco Rubio on Wednesday called Ukrainian President Volodymyr Zelenskyy 'ungrateful' for asserting that the Trump administration does not want his country to win the war against Russia. Rubio said the United States has provided more assistance to Ukraine than any country in the world.\n\nRubio also gave a grim view of efforts to end the fighting. He said everyone should operate under the assumption that a war that has gone on for almost five years is not on the verge of a resolution.",
+   "body_hi": "अमेरिकी विदेश मंत्री मार्को रुबियो ने बुधवार को यूक्रेन के राष्ट्रपति वोलोदिमिर जेलेंस्की को 'अकृतज्ञ' कहा। जेलेंस्की ने कहा था कि ट्रंप प्रशासन नहीं चाहता कि उनका देश रूस के खिलाफ युद्ध जीते, जिस पर रुबियो ने जवाब दिया कि अमेरिका ने यूक्रेन को दुनिया के किसी भी देश से ज्यादा मदद दी है।\n\nरुबियो ने युद्ध खत्म होने की कोशिशों पर भी निराशाजनक तस्वीर पेश की। उन्होंने कहा कि लगभग पांच साल से चल रहा यह युद्ध समाधान के करीब नहीं है और सभी को यही मानकर चलना चाहिए।",
+   "cat": "duniya",
+   "id": "2026-12-10-09-duniya-2",
+   "img": "https://images.cnbctv18.com/uploads/2026/09/ukrainianpresidentvolodymyrzelenskyy-sep24-2026-09-86a543fcac36fbdc96c70f79ebeb60f4.jpg?im=FitAndFill,width=1200,height=675",
+   "source": "CNBC-TV18",
+   "source_url": "https://www.cnbctv18.com/world/rubio-calls-zelenskyy-ungrateful-offers-a-grim-view-of-talks-on-russia-ukraine-war-20051822.htm",
+   "tags": [
+    "#Ukraine",
+    "#Rubio",
+    "#Zelenskyy",
+    "#WorldNews"
+   ],
+   "title_en": "Rubio calls Zelenskyy 'ungrateful', offers grim view of Russia-Ukraine war talks",
+   "title_hi": "रुबियो ने जेलेंस्की को कहा 'अकृतज्ञ', यूक्रेन युद्ध जल्द खत्म होने की उम्मीद कम",
+   "page": "khabar/2026-12-10-09-duniya-2.html"
+  },
+  {
+   "body_en": "Yemen's Houthis fired missiles towards Saudi Arabia's capital Riyadh, with a projectile hitting the landmark Kingdom Tower and injuring 13 people, according to Saudi authorities. The building sustained material damage.\n\nSaudi Arabia's Civil Defence said the injured included seven Saudi citizens and six foreign residents. Coalition spokesperson Turki al-Maliki said air defences intercepted and destroyed two ballistic missiles launched towards Riyadh.",
+   "body_hi": "यमन के हूतियों ने सऊदी अरब की राजधानी रियाद की ओर मिसाइलें दागीं, जिनमें से एक प्रक्षेप्य प्रसिद्ध किंगडम टावर से टकराया। सऊदी अधिकारियों के अनुसार हमले में 13 लोग घायल हुए और इमारत को भौतिक नुकसान पहुंचा।\n\nसऊदी नागरिक सुरक्षा विभाग ने बताया कि घायलों में सात सऊदी नागरिक और छह विदेशी निवासी हैं। गठबंधन के प्रवक्ता तुर्की अल-मालिकी ने कहा कि वायु रक्षा ने रियाद की ओर दागी गई दो बैलिस्टिक मिसाइलों को रोककर नष्ट कर दिया।",
+   "cat": "duniya",
+   "id": "2026-12-10-09-duniya-3",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18ba67-1796782695.jpg?resize=1920%2C1356",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+   "tags": [
+    "#Riyadh",
+    "#Houthi",
+    "#SaudiArabia",
+    "#WorldNews"
+   ],
+   "title_en": "Houthi projectile hits Riyadh's Kingdom Tower, injuring 13",
+   "title_hi": "रियाद की किंगडम टावर पर हूती हमला, 13 लोग घायल, इमारत को नुकसान",
+   "page": "khabar/2026-12-10-09-duniya-3.html"
+  },
+  {
+   "body_en": "Vaibhav Sooryavanshi has been appointed Bihar captain for the opening two matches of the Vijay Hazare Trophy. The 15-year-old is set to become the youngest player to lead a team in the tournament's history when Bihar begin their campaign against Tamil Nadu in Rajkot on December 14.\n\nLast month, Sooryavanshi became the youngest captain in men's T20 cricket after taking charge of Bihar during the Syed Mushtaq Ali Trophy. Suraj Kashyap will be vice-captain, and the 17-member squad also features fast bowlers Sakib Hussain and Mohammed Izhar.",
+   "body_hi": "वैभव सूर्यवंशी को विजय हजारे ट्रॉफी के शुरुआती दो मैचों के लिए बिहार का कप्तान बनाया गया है। 15 साल के वैभव 14 दिसंबर को राजकोट में तमिलनाडु के खिलाफ अभियान शुरू करते ही टूर्नामेंट के इतिहास के सबसे युवा कप्तान बन जाएंगे।\n\nपिछले महीने वैभव सैयद मुश्ताक अली ट्रॉफी में बिहार की कमान संभालकर पुरुष टी20 क्रिकेट के सबसे युवा कप्तान बने थे। सूरज कश्यप टीम के उप-कप्तान होंगे और 17 सदस्यीय टीम में तेज गेंदबाज साकिब हुसैन और मोहम्मद इजहार भी शामिल हैं।",
+   "cat": "khel",
+   "id": "2026-12-10-09-khel-1",
+   "img": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/untitled-design-2026-12-10t073725-1796868417.jpg",
+   "source": "India TV News",
+   "source_url": "https://www.indiatvnews.com/sports/cricket/vaibhav-sooryavanshi-set-to-create-history-as-bihar-name-15-year-old-captain-for-vijay-hazare-trophy-2026-12-10-1061469",
+   "tags": [
+    "#VaibhavSooryavanshi",
+    "#Cricket",
+    "#VijayHazareTrophy",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-10-05-vyapar-2.html"
+   "title_en": "15-year-old Vaibhav Sooryavanshi named Bihar captain for Vijay Hazare Trophy",
+   "title_hi": "15 साल के वैभव सूर्यवंशी विजय हजारे ट्रॉफी में बिहार के कप्तान, सबसे युवा कप्तान बनेंगे",
+   "page": "khabar/2026-12-10-09-khel-1.html"
+  },
+  {
+   "body_en": "Uzbek challenger Javokhir Sindarov outplayed defending champion D. Gukesh in the 12th game to take a 7-5 lead in the 14-game World Chess Championship match in Geneva. Sindarov needs just half a point from the remaining two games to become world champion.\n\nGukesh has to win both his remaining games to draw level at 7-7 and force a tie-breaker. The defeat will be hard to digest for Gukesh, who had brought himself back into the contest with a victory in Game 11; he resigned after Sindarov's decisive check on move 33.",
+   "body_hi": "उज्बेक चुनौतीकर्ता जावोखिर सिंदारोव ने 12वीं बाजी में गत चैंपियन डी. गुकेश को हराकर 14 बाजियों के मैच में 7-5 की बढ़त ले ली है। सिंदारोव को विश्व चैंपियन बनने के लिए बची दो बाजियों से सिर्फ आधा अंक चाहिए।\n\nगुकेश को 7-7 की बराबरी कर टाई-ब्रेकर में पहुंचने के लिए दोनों बची बाजियां जीतनी होंगी। 11वीं बाजी जीतकर वापसी करने वाले गुकेश के लिए यह हार भारी पड़ी; 33वीं चाल पर सिंदारोव के निर्णायक शह के बाद उन्होंने हार मान ली।",
+   "cat": "khel",
+   "id": "2026-12-10-09-khel-2",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/12/20261209041201_gukesh-FIDEchess-.jpg",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/sports/d-gukesh-stares-at-uphill-climb-to-stay-alive-in-world-chess-championship-against-javokhir-sindarov-after-game-12-loss-article-14099433.html",
+   "tags": [
+    "#Gukesh",
+    "#Chess",
+    "#WorldChampionship",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Gukesh faces must-win Game 13 as Sindarov stands half a point from world chess crown",
+   "title_hi": "गुकेश के सामने आज करो या मरो का मैच, सिंदारोव को विश्व खिताब से सिर्फ आधा अंक दूर",
+   "page": "khabar/2026-12-10-09-khel-2.html"
+  },
+  {
+   "body_en": "The Centre will sell up to a 7 per cent stake in state-owned Steel Authority of India Limited (SAIL) through an offer for sale starting today. Bidding for non-retail investors opens and closes on Thursday, December 10, while retail investors and employees can bid on Friday, December 11.\n\nDIPAM Secretary Arunish Chawla said the OFS carries a floor price of Rs 148 per share. Retail investors will be allocated 10 per cent of the total offer and 5 lakh shares are earmarked for SAIL employees; the divestment could fetch the government approximately Rs 4,279 crore.",
+   "body_hi": "केंद्र सरकार आज से सरकारी कंपनी स्टील अथॉरिटी ऑफ इंडिया लिमिटेड (SAIL) में 7 प्रतिशत तक हिस्सेदारी ऑफर फॉर सेल के जरिए बेचेगी। गैर-खुदरा निवेशकों के लिए बोली गुरुवार 10 दिसंबर को और खुदरा निवेशकों व कर्मचारियों के लिए शुक्रवार 11 दिसंबर को खुलेगी।\n\nनिवेश और सार्वजनिक संपत्ति प्रबंधन विभाग के सचिव अरुणिश चावला के अनुसार फ्लोर प्राइस 148 रुपये प्रति शेयर रखा गया है। कुल ऑफर का 10 प्रतिशत खुदरा निवेशकों के लिए और 5 लाख शेयर कर्मचारियों के लिए आरक्षित हैं; पूरी बिक्री से सरकार को करीब 4,279 करोड़ रुपये मिल सकते हैं।",
+   "cat": "vyapar",
+   "id": "2026-12-10-09-vyapar-1",
+   "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b1a0de99cc7a-the-proposed-divestment-could-fetch-the-government-approximately-rs-4-279-crore-102648399-16x9.png",
+   "source": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/government-to-sell-in-sail-via-ofs-check-floor-price-expected-proceeds-572250-2026-12-10",
+   "tags": [
+    "#SAIL",
+    "#Disinvestment",
+    "#OFS",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Centre to offload up to 7 per cent stake in SAIL via OFS at floor price of Rs 148",
+   "title_hi": "सरकार आज से SAIL में 7 प्रतिशत तक हिस्सेदारी बेचेगी, फ्लोर प्राइस 148 रुपये",
+   "page": "khabar/2026-12-10-09-vyapar-1.html"
+  },
+  {
+   "body_en": "Banks such as ICICI Bank, HDFC Bank and Canara Bank have decided to stop sending SMS alerts for digital or electronic banking transactions of up to Rs 500 from January 1, 2027, restricting such alerts to email. For all transactions above Rs 500, instant SMS alerts will remain mandatory.\n\nThe move follows the Reserve Bank of India's June 2026 directions, which left SMS alerts for transactions up to Rs 500 to banks' internal policy. ICICI Bank will apply the change from January 7, 2027, while Canara Bank will discontinue SMS alerts for credits up to Rs 500 and debits up to Rs 200.",
+   "body_hi": "ICICI बैंक, HDFC बैंक और केनरा बैंक समेत कई बैंकों ने फैसला किया है कि 1 जनवरी 2027 से 500 रुपये तक के डिजिटल या इलेक्ट्रॉनिक बैंकिंग लेनदेन पर SMS अलर्ट नहीं भेजे जाएंगे; ऐसे अलर्ट सिर्फ ईमेल पर मिलेंगे। 500 रुपये से ज्यादा के सभी लेनदेन पर तत्काल SMS भेजना अनिवार्य रहेगा।\n\nयह बदलाव भारतीय रिजर्व बैंक के जून 2026 के निर्देशों के बाद आया है, जिनमें 500 रुपये तक के लेनदेन पर SMS भेजने का फैसला बैंकों की आंतरिक नीति पर छोड़ा गया है। ICICI बैंक में यह नियम 7 जनवरी 2027 से लागू होगा, जबकि केनरा बैंक 500 रुपये तक के क्रेडिट और 200 रुपये तक के डेबिट पर SMS बंद करेगा।",
+   "cat": "vyapar",
+   "id": "2026-12-10-09-vyapar-2",
+   "img": "https://bl-i.thgim.com/public/incoming/qan1ew/article71796644.ece/alternates/LANDSCAPE_1200/BL17_Think_mobile_phishing.jpg",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/money-and-banking/banks-to-halt-sms-alerts-for-small-digital-transactions-from-2027/article71796578.ece",
+   "tags": [
+    "#Banking",
+    "#SMSAlert",
+    "#RBI",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Banks to halt SMS alerts for small digital transactions up to Rs 500 from January 2027",
+   "title_hi": "जनवरी 2027 से 500 रुपये तक के डिजिटल लेनदेन पर बैंक SMS अलर्ट बंद करेंगे",
+   "page": "khabar/2026-12-10-09-vyapar-2.html"
   }
  ]
 }
