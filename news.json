@@ -1,186 +1,186 @@
 {
- "edition": "गुरुवार, 10 दिसंबर 2026 — शाम 5 बजे",
- "updated_at": "2026-12-10T17:00:00+05:30",
+ "edition": "गुरुवार, 10 दिसंबर 2026 — रात 9 बजे",
+ "updated_at": "2026-12-10T21:00:00+05:30",
  "stories": [
   {
-   "body_en": "Union Home Minister Amit Shah said on Thursday that the Indian Cyber Crime Coordination Centre (I4C) under the Home Ministry, working with state police, raided 38 locations across eight states. The operation dismantled a major cybercrime network, led to 49 arrests and the seizure of a large number of electronic devices.\n\nThe syndicate allegedly circulated fake Android APK files disguised as government service and scheme apps, as well as messaging and video-calling apps, tricking people into downloading them to gain access to bank accounts and siphon off money. Shah appealed to citizens not to install apps from unknown or unauthorised links and to report suspicious links or cybercrime at cybercrime.gov.in or on helpline 1930.",
-   "body_hi": "गृह मंत्री अमित शाह ने गुरुवार को बताया कि गृह मंत्रालय के भारतीय साइबर अपराध समन्वय केंद्र (I4C) ने राज्य पुलिस के साथ मिलकर आठ राज्यों के 38 स्थानों पर छापे मारे। कार्रवाई में एक बड़े साइबर अपराध नेटवर्क का पर्दाफाश हुआ, 49 लोग गिरफ्तार हुए और बड़ी संख्या में इलेक्ट्रॉनिक उपकरण जब्त किए गए।\n\nयह गिरोह सरकारी सेवाओं, योजनाओं और मैसेजिंग व वीडियो-कॉलिंग ऐप के नाम पर फर्जी एंड्रॉइड APK फाइलें फैलाकर लोगों को डाउनलोड करने के लिए फंसाता था और उनके बैंक खातों तक पहुंचकर पैसा निकाल लेता था। शाह ने नागरिकों से अपील की कि अज्ञात या अनधिकृत लिंक से कोई ऐप न लगाएं और संदिग्ध लिंक या साइबर अपराध की शिकायत cybercrime.gov.in या हेल्पलाइन 1930 पर करें।",
+   "id": "2026-12-10-21-bharat-1",
    "cat": "bharat",
-   "id": "2026-12-10-17-bharat-1",
-   "img": "https://cyberdeepakyadav.com/uploads/images/202505/image_650x434_6831aa51898d9.jpg",
-   "source": "Firstpost",
-   "source_url": "https://www.firstpost.com/tech/india-arrests-49-in-crackdown-on-cyber-fraud-network-using-fake-android-apps-across-8-states-14065716.html",
+   "title_hi": "भाजपा ने पांच राज्यों के चुनाव प्रभारी तय किए, यूपी की कमान भूपेंद्र यादव को",
+   "title_en": "BJP names election in-charges for five states, Bhupender Yadav gets Uttar Pradesh",
+   "body_hi": "भारतीय जनता पार्टी ने गुरुवार को 2027 के विधानसभा चुनावों की तैयारी के लिए पांच राज्यों के चुनाव प्रभारी और सह-प्रभारी नियुक्त किए। पार्टी अध्यक्ष नितिन नबीन की ओर से जारी सूची के अनुसार उत्तर प्रदेश की जिम्मेदारी केंद्रीय पर्यावरण मंत्री भूपेंद्र यादव को दी गई है, जबकि पंजाब में सी. आर. पाटिल, उत्तराखंड में मनसुख मंडाविया, मणिपुर में नित्यानंद राय और गोवा में चंद्रशेखर बावनकुले प्रभारी बनाए गए हैं।\n\nउत्तर प्रदेश में भूपेंद्र यादव के साथ संजय जायसवाल, कविता पाटीदार और छत्तीसगढ़ के उपमुख्यमंत्री विजय शर्मा सह-प्रभारी होंगे। इन पांचों राज्यों में अगले साल की शुरुआत में विधानसभा चुनाव होने हैं और नियुक्तियां तत्काल प्रभाव से लागू कर दी गई हैं।",
+   "body_en": "The Bharatiya Janata Party on Thursday appointed election in-charges and co-in-charges for five states ahead of the 2027 Assembly elections. Under the list issued by party president Nitin Nabin, Union Environment Minister Bhupender Yadav will oversee Uttar Pradesh, while C. R. Patil gets Punjab, Mansukh Mandaviya Uttarakhand, Nityanand Rai Manipur and Chandrashekhar Bawankule Goa.\n\nIn Uttar Pradesh, Sanjay Jaiswal, Kavita Patidar and Chhattisgarh Deputy Chief Minister Vijay Sharma will assist Yadav as co-in-charges. Elections in the five states are due early next year, and the appointments take effect immediately.",
+   "source": "India TV News",
+   "source_url": "https://www.indiatvnews.com/news/india/bjp-appoints-election-in-charges-for-5-states-bhupender-yadav-gets-up-cr-patil-to-handle-punjab-2026-12-10-1061498",
+   "img": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/cr-patil-bhupender-yadav-1796889461.jpg",
    "tags": [
-    "#CyberCrime",
-    "#AmitShah",
-    "#FakeApp",
+    "#BJP",
+    "#UttarPradesh",
+    "#Election2027",
     "#TaazaKhabar"
    ],
-   "title_en": "Fake-app bank fraud network busted, 49 arrested across 8 states",
-   "title_hi": "फर्जी ऐप से बैंक खाते खाली करने वाला नेटवर्क ध्वस्त, 8 राज्यों में 49 गिरफ्तार",
-   "page": "khabar/2026-12-10-17-bharat-1.html"
+   "page": "khabar/2026-12-10-21-bharat-1.html"
   },
   {
-   "body_en": "The Supreme Court has said the 10 per cent reservation for the Economically Weaker Section (EWS) in government jobs and educational institutions must be carved out of the 50 per cent unreserved, or general category, seats and not from the SC, ST or OBC quota. A bench of Justice Manmohan and Justice Vijay Bishnoi set aside a Patna High Court order that had dismissed a petition on the issue and sent the matter back for fresh adjudication.\n\nThe bench said the 2022 Constitution Bench judgment in Janhit Abhiyan versus Union of India had categorically held that EWS reservation is not available to classes already covered by SC, ST or OBC reservation, since they cannot be given another benefit of the same kind.",
-   "body_hi": "सुप्रीम कोर्ट ने कहा है कि सरकारी नौकरियों और शिक्षण संस्थानों में आर्थिक रूप से कमजोर वर्ग (EWS) का 10 प्रतिशत आरक्षण 50 प्रतिशत अनारक्षित यानी सामान्य वर्ग की सीटों में से ही निकाला जाना चाहिए, SC, ST या OBC कोटे में से नहीं। न्यायमूर्ति मनमोहन और न्यायमूर्ति विजय बिश्नोई की पीठ ने पटना हाई कोर्ट का वह आदेश रद्द कर दिया जिसने इस मुद्दे पर याचिका खारिज की थी और मामला फिर से सुनवाई के लिए हाई कोर्ट को लौटा दिया।\n\nपीठ ने कहा कि 2022 के संविधान पीठ के फैसले (जनहित अभियान बनाम भारत संघ) में साफ कहा गया था कि EWS आरक्षण उन वर्गों को नहीं मिल सकता जो पहले से SC, ST या OBC आरक्षण का लाभ ले रहे हैं, क्योंकि उन्हें एक ही तरह का दूसरा लाभ नहीं दिया जा सकता।",
+   "id": "2026-12-10-21-bharat-2",
    "cat": "bharat",
-   "id": "2026-12-10-17-bharat-2",
-   "img": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTg3MGQ1ZWQwLWYzZmEtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
-   "source": "The Tribune",
-   "source_url": "https://www.tribuneindia.com/news/india/ews-quota-must-be-carved-out-of-50-general-category-not-sc-st-obc-quota-sc/",
+   "title_hi": "कर्नाटक विधानसभा ने धर्मांतरण-विरोधी कानून खत्म करने का विधेयक पास किया",
+   "title_en": "Karnataka Assembly passes Bill to repeal anti-conversion law",
+   "body_hi": "कर्नाटक विधानसभा ने गुरुवार को 2022 के धर्मांतरण-विरोधी कानून को खत्म करने वाला विधेयक पास कर दिया। बेलगावी में चल रहे शीतकालीन सत्र में यह विधेयक भाजपा के कड़े विरोध के बीच पारित हुआ। इसके साथ ही सरकारी परिसरों और सार्वजनिक संपत्ति के उपयोग को नियमित करने वाला एक और विधेयक भी विधानसभा से पास हुआ।\n\nहालांकि कानून अभी खत्म नहीं हुआ है। विधेयक को अब विधान परिषद से भी पास होना होगा और उसके बाद राज्यपाल की मंजूरी मिलनी होगी। निरसन से 2022 के कानून के तहत पहले से दर्ज शिकायतों और चल रहे मामलों पर असर नहीं पड़ेगा।",
+   "body_en": "The Karnataka Legislative Assembly on Thursday passed a Bill to repeal the state's 2022 anti-conversion law. The Bill was cleared during the winter session in Belagavi amid strong objections from the BJP. The Assembly also passed a separate Bill to regulate the use of government premises and public property.\n\nThe law is not gone yet. The Bill must still clear the Legislative Council and receive the Governor's assent. The repeal will not undo action already taken under the 2022 Act, including complaints already registered.",
+   "source": "The News Minute",
+   "source_url": "https://www.thenewsminute.com/karnataka/karnataka-assembly-passes-bill-to-repeal-bjp-era-anti-conversion-law",
+   "img": "https://cf-images.assettype.com/thenewsminute%2F2026-12-10%2Fg40qs381%2FBJP-Assembly-December-10-2026-Karnataka?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "tags": [
-    "#SupremeCourt",
-    "#EWSQuota",
-    "#Reservation",
+    "#Karnataka",
+    "#AntiConversionLaw",
+    "#Assembly",
     "#TaazaKhabar"
    ],
-   "title_en": "EWS quota must come from 50% general category, not SC/ST/OBC quota: Supreme Court",
-   "title_hi": "EWS आरक्षण 50% सामान्य वर्ग से ही निकलेगा, SC-ST-OBC कोटे से नहीं: सुप्रीम कोर्ट",
-   "page": "khabar/2026-12-10-17-bharat-2.html"
+   "page": "khabar/2026-12-10-21-bharat-2.html"
   },
   {
-   "body_en": "Electronics and IT Minister Ashwini Vaishnaw said on Thursday that with Make in India, the country has become a trusted member of the global value chain and Japanese companies must explore manufacturing more products in India. He said Fuji Corporation makes SMT machines used to manufacture electronic products, demand for which has doubled in India in recent years, and the company was asked to scale up design work and component sourcing from India.\n\nVaishnaw said Dai Nippon Printing was requested to explore making lithography photomasks used in semiconductor fabs in India, Canon was asked to consider India for manufacturing printers and lenses, and ULVAC, a leader in industrial vacuum pumps, was invited to manufacture its precision equipment in India and source components locally.",
-   "body_hi": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्री अश्विनी वैष्णव ने गुरुवार को कहा कि 'मेक इन इंडिया' से भारत वैश्विक मूल्य श्रृंखला का भरोसेमंद सदस्य बन गया है और जापानी कंपनियों को देश में और उत्पाद बनाने के अवसर तलाशने चाहिए। उन्होंने बताया कि फूजी कॉरपोरेशन इलेक्ट्रॉनिक उत्पाद बनाने वाली SMT मशीनें बनाती है, जिनकी भारत में मांग हाल के वर्षों में दोगुनी हुई है, और कंपनी से डिजाइन कार्य व घटक खरीद भारत से बढ़ाने को कहा गया।\n\nवैष्णव ने कहा कि दाई निप्पॉन प्रिंटिंग सेमीकंडक्टर फैब में इस्तेमाल होने वाले लिथोग्राफी फोटोमास्क भारत में बनाने पर विचार करने को कहा गया, कैनन से प्रिंटर और लेंस भारत में बनाने का अनुरोध किया गया और औद्योगिक वैक्यूम पंप बनाने वाली ULVAC को अपने सटीक उपकरण भारत में बनाने और घटक यहीं से खरीदने का निमंत्रण दिया गया।",
+   "id": "2026-12-10-21-bharat-3",
    "cat": "bharat",
-   "id": "2026-12-10-17-bharat-3",
-   "img": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/202612104041620_202612.jpg",
-   "source": "Lokmat Times",
-   "source_url": "https://www.lokmattimes.com/technology/ashwini-vaishnaw-urges-japanese-firms-to-explore-manufacturing-more-products-in-india-a001-w02-1/",
+   "title_hi": "पीएम सूर्य घर योजना से 72 लाख घर जुड़े, 21 लाख का बिजली बिल शून्य",
+   "title_en": "PM Surya Ghar reaches 72 lakh households, 21 lakh get zero electricity bills",
+   "body_hi": "केंद्रीय मंत्री प्रह्लाद जोशी ने कहा है कि पीएम सूर्य घर मुफ्त बिजली योजना से अब तक 72 लाख से अधिक परिवार लाभान्वित हो चुके हैं। इनमें से करीब 21 लाख परिवारों का बिजली बिल शून्य आया है, जबकि बाकी परिवारों के बिल में भी बड़ी कमी दर्ज की गई है।\n\nमंत्री ने यह भी बताया कि कुछ लाभार्थियों ने अतिरिक्त बिजली बनाकर कमाई भी की है। इस योजना का लक्ष्य मार्च 2027 तक एक करोड़ घरों तक छत पर सौर पैनल पहुंचाना है और इसे दुनिया का सबसे बड़ा घरेलू रूफटॉप सौर कार्यक्रम बताया गया है।",
+   "body_en": "Union Minister Pralhad Joshi has said that more than 72 lakh households have benefited under the PM Surya Ghar Muft Bijli Yojana. Of these, around 21 lakh households have received zero electricity bills, while the remaining families have seen significant reductions in their power bills.\n\nThe minister added that some beneficiaries have also earned money by generating surplus electricity. The scheme aims to cover one crore households with rooftop solar by March 2027 and is described as the world's largest domestic rooftop solar programme.",
+   "source": "Daily Excelsior",
+   "source_url": "https://www.dailyexcelsior.com/pm-surya-ghar-muft-bijli-yojana-benefited-72-lakh-households-pralhad-joshi/",
+   "img": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYThlMjI4MGMwLWY0MjEtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
    "tags": [
-    "#AshwiniVaishnaw",
-    "#MakeInIndia",
-    "#Semiconductor",
+    "#PMSuryaGhar",
+    "#Solar",
+    "#Bijli",
     "#TaazaKhabar"
    ],
-   "title_en": "Vaishnaw urges Japanese firms to make more products in India, talks with Canon and ULVAC",
-   "title_hi": "वैष्णव ने जापानी कंपनियों से भारत में और उत्पाद बनाने को कहा, कैनन-ULVAC से बातचीत",
-   "page": "khabar/2026-12-10-17-bharat-3.html"
+   "page": "khabar/2026-12-10-21-bharat-3.html"
   },
   {
-   "body_en": "Russian President Vladimir Putin claimed at his annual press conference on Thursday that Moscow's nuclear weapons are more advanced than NATO's and capable of destroying any potential enemy. Comparing the two sides, he said Russia had about 650 nuclear missile launchers against Washington's 800.\n\nPutin also praised the Oreshnik missile system, claiming no other country had a weapon with similar capabilities. He said Moscow was developing a conventional version of the system, which was initially designed as a medium-range nuclear weapon with a reported range of 3,500 to 5,000 km.",
-   "body_hi": "रूस के राष्ट्रपति व्लादिमीर पुतिन ने गुरुवार को अपने सालाना प्रेस सम्मेलन में दावा किया कि रूस के परमाणु हथियार NATO से कहीं अधिक आधुनिक हैं और किसी भी दुश्मन को खत्म करने की क्षमता रखते हैं। उन्होंने तुलना करते हुए कहा कि रूस के पास करीब 650 परमाणु मिसाइल लांचर हैं, जबकि अमेरिका के पास 800 हैं।\n\nपुतिन ने ओरेश्निक मिसाइल प्रणाली की भी तारीफ की और कहा कि किसी अन्य देश के पास ऐसी क्षमता वाला हथियार नहीं है। उन्होंने बताया कि रूस इस प्रणाली का पारंपरिक संस्करण भी बना रहा है, जो मूल रूप से 3,500 से 5,000 किलोमीटर मारक क्षमता वाली मध्यम दूरी की परमाणु प्रणाली के रूप में तैयार की गई थी।",
+   "id": "2026-12-10-21-duniya-1",
    "cat": "duniya",
-   "id": "2026-12-10-17-duniya-1",
-   "img": "https://cf-images.assettype.com/outlookindia/2026-12-10/vfyqgkcz/vladimir%20putin%20ap%20news.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "source": "Outlook India",
-   "source_url": "https://www.outlookindia.com/international/putin-nuclear-warning-nato-annual-press-conference",
-   "tags": [
-    "#Putin",
-    "#Russia",
-    "#NATO",
-    "#WorldNews"
-   ],
-   "title_en": "Putin claims Russia's nuclear arsenal far exceeds NATO's, praises Oreshnik missile",
-   "title_hi": "पुतिन का दावा: रूस का परमाणु भंडार NATO से कई गुना बड़ा, ओरेश्निक जैसी मिसाइल किसी के पास नहीं",
-   "page": "khabar/2026-12-10-17-duniya-1.html"
-  },
-  {
-   "body_en": "Indonesian wildfires that caused a regional haze crisis burned more than 3.5 million hectares in the first 11 months of 2026, a monitor analysing satellite data said on Thursday. The figure was more than the 2.6 million hectares recorded for the whole of 2019, another bad year for fires in Indonesia.\n\nNusantara Atlas founder David Gaveau said the burned area in 2026 was 35 per cent more than in 2019, and the November tally, roughly the size of Taiwan, rose from about 2.9 million hectares at the end of October. He said the estimate was conservative and the true measure could be closer to four million hectares.",
-   "body_hi": "उपग्रह आंकड़ों का विश्लेषण करने वाले एक निगरानी समूह ने गुरुवार को कहा कि क्षेत्रीय धुंध संकट पैदा करने वाली इंडोनेशिया की जंगली आग ने 2026 के पहले 11 महीनों में 35 लाख हेक्टेयर से अधिक क्षेत्र जला दिया। यह आंकड़ा 2019 के पूरे साल के 26 लाख हेक्टेयर से अधिक है, जो आग के लिए एक और खराब साल था।\n\nनुसंतारा एटलस के संस्थापक डेविड गावो ने कहा कि 2026 में जला क्षेत्र 2019 से 35 प्रतिशत अधिक है और नवंबर तक का कुल क्षेत्रफल लगभग ताइवान के आकार के बराबर है, जो अक्टूबर के अंत के करीब 29 लाख हेक्टेयर से बढ़ा है। उन्होंने कहा कि यह अनुमान संयमित है और असली आंकड़ा 40 लाख हेक्टेयर के करीब हो सकता है।",
-   "cat": "duniya",
-   "id": "2026-12-10-17-duniya-2",
-   "img": "https://cassette.sphdigital.com.sg/image/straitstimes/bbbd0aa5aa4aae8a69f5ade1cb7652e8cf737edc185d5b806d015d170648c4de?t=og",
-   "source": "The Straits Times",
-   "source_url": "https://www.straitstimes.com/asia/se-asia/indonesia-wildfires-burned-over-3-5-million-hectares-monitor",
-   "tags": [
-    "#Indonesia",
-    "#Wildfires",
-    "#Climate",
-    "#WorldNews"
-   ],
-   "title_en": "Indonesia wildfires burned over 3.5 million hectares, passing 2019 record",
-   "title_hi": "इंडोनेशिया की जंगली आग ने 35 लाख हेक्टेयर से अधिक क्षेत्र जलाया, 2019 का रिकॉर्ड टूटा",
-   "page": "khabar/2026-12-10-17-duniya-2.html"
-  },
-  {
-   "body_en": "The European Union has reached an agreement to speed up the movement of military troops and equipment across Europe, according to a statement released by the European Council. The announcement on Thursday came amid growing concerns over Russian threats to the continent.\n\nThe agreement means it will now take no more than five calendar days to grant certain military transport permissions on the basis of information shared and forms used by all EU member states, the statement said. Member states have also agreed to establish a single EU-wide platform by 2029 to manage military transport authorisations and customs formalities, and raised the possibility of extending the framework to NATO members as well as Ukraine and Moldova.",
-   "body_hi": "यूरोपीय संघ ने यूरोप भर में सैन्य टुकड़ियों और उपकरणों की आवाजाही तेज करने का समझौता किया है, यूरोपीय परिषद के एक बयान के अनुसार। यह घोषणा गुरुवार को ऐसे समय आई जब महाद्वीप पर रूसी खतरों को लेकर चिंता बढ़ रही है।\n\nबयान में कहा गया कि नए नियमों से कुछ सैन्य परिवहन अनुमतियां अधिकतम पांच कैलेंडर दिनों में मिल सकेंगी, क्योंकि सभी सदस्य देश साझा जानकारी और एक जैसे फॉर्म इस्तेमाल करेंगे। सदस्य देश 2029 तक एक साझा EU-स्तरीय मंच भी बनाएंगे जो सैन्य परिवहन अनुमतियों और सीमा शुल्क औपचारिकताओं को संभालेगा, और इस ढांचे को NATO सदस्यों के साथ-साथ यूक्रेन और मोल्दोवा तक बढ़ाने की संभावना भी जताई गई है।",
-   "cat": "duniya",
-   "id": "2026-12-10-17-duniya-3",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a706f-1796894831.jpg?resize=1920%2C1440",
+   "title_hi": "दक्षिण कोरिया में पहली बार मुख्य न्यायाधीश पर महाभियोग, संसद ने प्रस्ताव पास किया",
+   "title_en": "South Korea parliament impeaches chief justice in a first",
+   "body_hi": "दक्षिण कोरिया की संसद ने गुरुवार को सुप्रीम कोर्ट के मुख्य न्यायाधीश जो ही-दे के खिलाफ महाभियोग प्रस्ताव पास कर दिया। देश के आधुनिक इतिहास में यह पहली बार है जब किसी मुख्य न्यायाधीश पर महाभियोग चला है। मतदान में शामिल 180 सांसदों में से 169 ने प्रस्ताव के पक्ष में वोट दिया।\n\nयह विवाद पूर्व राष्ट्रपति यून सुक-योल के 2024 के मार्शल लॉ फैसले से जुड़े मामलों की सुनवाई को लेकर है। प्रस्ताव मिलने के बाद जो ही-दे अपने पद से निलंबित रहेंगे और चुन दाए-यूप कार्यवाहक मुख्य न्यायाधीश होंगे। संवैधानिक अदालत के पास फैसला देने के लिए 180 दिन तक का समय है।",
+   "body_en": "South Korea's parliament on Thursday voted to impeach Supreme Court Chief Justice Jo Hee-de, the first time a chief justice has been impeached in the country's modern history. Of the 180 legislators who voted, 169 backed the motion.\n\nThe feud centres on the judiciary's handling of cases linked to former President Yoon Suk-yeol's 2024 martial law declaration. Jo will be suspended once he receives the resolution, with Chun Dae-yup acting as chief justice, and the Constitutional Court has up to 180 days to decide on his removal.",
    "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a74b7-1796895927.jpg?resize=1200%2C675",
    "tags": [
-    "#EuropeanUnion",
-    "#Russia",
-    "#Defence",
+    "#SouthKorea",
+    "#Impeachment",
+    "#ChiefJustice",
     "#WorldNews"
    ],
-   "title_en": "EU states agree deal to fast-track military movement across Europe",
-   "title_hi": "EU देशों का समझौता: सैन्य टुकड़ियों की आवाजाही तेज होगी, अनुमति अधिकतम पांच दिन में",
-   "page": "khabar/2026-12-10-17-duniya-3.html"
+   "page": "khabar/2026-12-10-21-duniya-1.html"
   },
   {
-   "body_en": "The Wrestling Federation of India (WFI) annual general meeting has ratified a disciplinary committee's decision to suspend two-time World Championships bronze medallist Vinesh Phogat for six months. Vinesh had been issued a show-cause notice for not adhering to the 50 kg weight limit prior to the Paris Olympics final, which led to her disqualification and potential loss of a medal for the country.\n\nWFI president Sanjay Singh said on Thursday that the disciplinary committee found Vinesh's explanations to the show-cause were not satisfactory and recommended a six-month ban, which was ratified by the WFI AGM on Wednesday. With the National Wrestling Championships scheduled in Varanasi from December 21 to 23, there was speculation around Vinesh's return to action there.",
-   "body_hi": "भारतीय कुश्ती महासंघ (WFI) की वार्षिक आम बैठक ने अनुशासन समिति के उस फैसले की पुष्टि कर दी है जिसमें दो बार की विश्व चैंपियनशिप कांस्य पदक विजेता विनेश फोगाट को छह महीने के लिए निलंबित किया गया है। विनेश को पेरिस ओलंपिक फाइनल से पहले 50 किलोग्राम वजन सीमा का पालन न करने पर कारण बताओ नोटिस जारी किया गया था, जिसके कारण वह अयोग्य घोषित हुईं और देश का संभावित पदक चला गया।\n\nWFI अध्यक्ष संजय सिंह ने गुरुवार को कहा कि अनुशासन समिति ने पाया कि कारण बताओ नोटिस पर विनेश के जवाब संतोषजनक नहीं थे और छह महीने के प्रतिबंध की सिफारिश की, जिसकी पुष्टि बुधवार को WFI की आम बैठक में हुई। वाराणसी में 21 से 23 दिसंबर तक राष्ट्रीय कुश्ती चैंपियनशिप होने वाली है, जहां विनेश की वापसी को लेकर अटकलें थीं।",
-   "cat": "khel",
-   "id": "2026-12-10-17-khel-1",
-   "img": "https://th-i.thgim.com/public/incoming/vimlz2/article71799073.ece/alternates/LANDSCAPE_1200/SPORTS%20WRESTLING%20DELHI%202026_30_05_88.jpg",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/sport/vinesh-phogat-handed-six-month-suspension/article71799071.ece",
+   "id": "2026-12-10-21-duniya-2",
+   "cat": "duniya",
+   "title_hi": "कोलंबिया के राष्ट्रपति के हेलीकॉप्टर पर ड्रोन हमले का दावा, एक महिला की मौत",
+   "title_en": "Colombia president says drone targeted his helicopter, one woman killed",
+   "body_hi": "कोलंबिया के राष्ट्रपति अबेलार्दो दे ला एस्प्रिएला ने कहा है कि दक्षिणी नारिन्यो प्रांत के पास्तो शहर में उनके हेलीकॉप्टर को निशाना बनाकर ड्रोन हमला किया गया। ड्रोन हेलीपैड से कुछ दूरी पर एक सिलाई वर्कशॉप पर गिरा, जिसमें एक महिला की मौत हो गई और एक अन्य व्यक्ति गंभीर रूप से घायल हो गया।\n\nराष्ट्रपति ने इस हमले के पीछे पूर्व फार्क विद्रोहियों के एक असंतुष्ट गुट का हाथ बताया है, हालांकि इसकी स्वतंत्र पुष्टि नहीं हुई है। घटना के बाद पास्तो में 300 सैन्य पुलिसकर्मियों की तैनाती का आदेश दिया गया है।",
+   "body_en": "Colombian President Abelardo De La Espriella has said a drone attack in Pasto, in the southern Narino province, was directed at his helicopter and security detail. The drone crashed a few blocks from the helipad into a sewing workshop, killing a woman and critically wounding another person.\n\nThe president blamed a dissident faction of former FARC rebels, though this has not been independently confirmed. He has ordered 300 military police to be deployed to Pasto after the attack.",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/world/colombia-president-says-target-drone-attack-6660026",
+   "img": "https://dam.mediacorp.sg/image/upload/s--Q7CBg7fk--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-09T224537Z_1_LYNXMPEMB82AE_RTROPTP_3_COLOMBIA-POLITICS-ATTACK.JPG?itok=1nCCNhau",
    "tags": [
-    "#VineshPhogat",
-    "#Wrestling",
-    "#WFI",
-    "#TaazaKhabar"
+    "#Colombia",
+    "#DroneAttack",
+    "#Pasto",
+    "#WorldNews"
    ],
-   "title_en": "Vinesh Phogat handed six-month suspension by WFI",
-   "title_hi": "विनेश फोगाट पर WFI का छह महीने का प्रतिबंध, पेरिस ओलंपिक अयोग्यता समेत आरोप",
-   "page": "khabar/2026-12-10-17-khel-1.html"
+   "page": "khabar/2026-12-10-21-duniya-2.html"
   },
   {
-   "body_en": "Shahbaz Ahmed has been named Bengal captain for the 2026 Vijay Hazare Trophy and will lead the team in its opening three group-stage fixtures before linking up with the Indian squad for the T20I series against Sri Lanka.\n\nThe Cricket Association of Bengal announced on Thursday that veteran fast bowler Mohammed Shami will assume captaincy from December 21 once Shahbaz leaves for India duty. Wicketkeeper-batter Abhishek Porel has been named vice-captain. Bengal are scheduled to play their entire Elite Group D league campaign in Ranchi, with matches from December 14 to 29.",
-   "body_hi": "शाहबाज अहमद को 2026 विजय हजारे ट्रॉफी के लिए बंगाल का कप्तान बनाया गया है। वह शुरुआती तीन ग्रुप मैचों में टीम की अगुवाई करेंगे, इसके बाद श्रीलंका के खिलाफ टी20 अंतरराष्ट्रीय श्रृंखला के लिए भारतीय टीम से जुड़ जाएंगे।\n\nबंगाल क्रिकेट संघ ने गुरुवार को घोषणा की कि अनुभवी तेज गेंदबाज मोहम्मद शमी 21 दिसंबर से कप्तानी संभालेंगे, जब शाहबाज भारत की ड्यूटी के लिए रवाना होंगे। विकेटकीपर-बल्लेबाज अभिषेक पोरेल को उपकप्तान बनाया गया है। बंगाल अपने सभी एलीट ग्रुप D लीग मैच रांची में 14 से 29 दिसंबर के बीच खेलेगा।",
-   "cat": "khel",
-   "id": "2026-12-10-17-khel-2",
-   "img": "https://assets.telegraphindia.com/abp/2025/Oct/1761659620_shami-20.jpg",
-   "source": "News18",
-   "source_url": "https://www.news18.com/cricket/mohammed-shami-to-step-in-as-bengal-captain-after-shahbaz-ahmed-earns-india-recall-ws-l-10461279.html",
-   "tags": [
-    "#MohammedShami",
-    "#BengalCricket",
-    "#VijayHazareTrophy",
-    "#TaazaKhabar"
-   ],
-   "title_en": "Mohammed Shami to step in as Bengal captain after Shahbaz Ahmed earns India recall",
-   "title_hi": "शाहबाज के भारत बुलावे के बाद मोहम्मद शमी बनेंगे बंगाल के कप्तान",
-   "page": "khabar/2026-12-10-17-khel-2.html"
-  },
-  {
-   "body_en": "After consolidation over the last four sessions and closing marginally higher, bears took charge on December 10, dragging the Nifty below the 25,800 mark amid selling pressure in IT, metal and media stocks.\n\nAt close, the Sensex was down 672.68 points or 0.80 percent at 83,839.77, and the Nifty was down 243.90 points or 0.94 percent at 25,719.45. The Indian rupee erased its intraday gains to end 23 paise lower at 92.76 per dollar, compared with the previous close of 92.53.",
-   "body_hi": "पिछले चार सत्रों में सीमित दायरे में रहने और मामूली बढ़त के साथ बंद होने के बाद गुरुवार, 10 दिसंबर को बिकवालों ने बाजार पर कब्जा कर लिया और IT, धातु व मीडिया शेयरों में बिकवाली के बीच निफ्टी 25,800 के स्तर से नीचे चला गया।\n\nबंद होने पर सेंसेक्स 672.68 अंक यानी 0.80 प्रतिशत गिरकर 83,839.77 पर और निफ्टी 243.90 अंक यानी 0.94 प्रतिशत गिरकर 25,719.45 पर रहा। भारतीय रुपया भी दिन की बढ़त गंवाकर डॉलर के मुकाबले 23 पैसे कमजोर होकर 92.76 पर बंद हुआ, जबकि पिछला बंद भाव 92.53 था।",
-   "cat": "vyapar",
-   "id": "2026-12-10-17-vyapar-1",
-   "img": "https://images.moneycontrol.com/static-mcnews/2026/09/20260924073411_fall.jpeg",
+   "id": "2026-12-10-21-duniya-3",
+   "cat": "duniya",
+   "title_hi": "एंथ्रोपिक के प्रमुख डारियो अमोदेई टाइम के 2026 पर्सन ऑफ द ईयर",
+   "title_en": "Anthropic chief Dario Amodei named Time's 2026 Person of the Year",
+   "body_hi": "टाइम पत्रिका ने गुरुवार को एंथ्रोपिक के सह-संस्थापक और मुख्य कार्यकारी डारियो अमोदेई को 2026 का पर्सन ऑफ द ईयर घोषित किया। पत्रिका ने कहा कि यह सम्मान नई तरह की बुद्धिमत्ता की नींव रखने, इस नए युग की संभावनाओं और खतरों दोनों पर आवाज उठाने और एक युग-परिभाषित दौड़ का नेतृत्व करने के लिए दिया गया है।\n\nटाइम का यह खिताब उस व्यक्ति या समूह को मिलता है जिसका साल भर की घटनाओं पर सबसे अधिक प्रभाव माना जाता है। एंथ्रोपिक वही कंपनी है जो क्लॉड एआई चैटबॉट बनाती है और अमोदेई इस साल कंपनी को सार्वजनिक बाजार में भी ले गए।",
+   "body_en": "Time magazine on Thursday named Anthropic co-founder and chief executive Dario Amodei its 2026 Person of the Year. The magazine said the honour was for pioneering a new form of intelligence, giving voice to both the promise and the risks of this new age, and leading an epoch-defining race.\n\nTime's title recognises the individual or group considered to have had the greatest influence on events during the year. Anthropic is the company behind the Claude AI chatbot, and Amodei also took the company public this year.",
    "source": "Moneycontrol",
-   "source_url": "https://www.moneycontrol.com/news/business/markets/taking-stock-sensex-slips-673-pts-nifty-below-25-750-fed-s-hawkish-outlook-weighs-14100665.html",
+   "source_url": "https://www.moneycontrol.com/world/time-magazine-names-anthropic-ceo-dario-amodei-person-of-the-year-2026-for-role-in-ai-boom-article-14101108.html",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/12/20261210144904_darioamodeiafp.png",
    "tags": [
-    "#Sensex",
-    "#Nifty",
-    "#StockMarket",
-    "#TaazaKhabar"
+    "#TimePersonOfTheYear",
+    "#DarioAmodei",
+    "#Anthropic",
+    "#WorldNews"
    ],
-   "title_en": "Sensex slips 673 points, Nifty closes below 25,750 as Fed outlook weighs",
-   "title_hi": "सेंसेक्स 673 अंक फिसला, निफ्टी 25,750 के नीचे बंद; अमेरिकी फेड के रुख का असर",
-   "page": "khabar/2026-12-10-17-vyapar-1.html"
+   "page": "khabar/2026-12-10-21-duniya-3.html"
   },
   {
-   "body_en": "India's exports to free trade agreement partners rose 22.1 per cent in the second quarter of 2026-27 to $42.2 billion despite trade disruptions and geopolitical tensions, Niti Aayog said on Thursday.\n\nIn its Trade Watch Quarterly for the July-September quarter, Niti Aayog pointed out that imports from FTA partners grew by 9.1 per cent, slower than total imports of 13.2 per cent, to $72.5 billion, bringing down the trade deficit to $30.3 billion in the second quarter from $31.9 billion in the corresponding quarter of FY26. The thematic focus of the report was basic chemicals and trade of chemical products.",
-   "body_hi": "नीति आयोग ने गुरुवार को कहा कि व्यापार में बाधाओं और भू-राजनीतिक तनाव के बावजूद मुक्त व्यापार समझौते (FTA) वाले साझेदारों को भारत का निर्यात 2026-27 की दूसरी तिमाही में 22.1 प्रतिशत बढ़कर 42.2 अरब डॉलर हो गया।\n\nआयोग ने अपनी 'ट्रेड वॉच क्वार्टरली' रिपोर्ट में बताया कि FTA साझेदारों से आयात 9.1 प्रतिशत बढ़कर 72.5 अरब डॉलर रहा, जो कुल आयात की 13.2 प्रतिशत वृद्धि से धीमा है, जिससे व्यापार घाटा दूसरी तिमाही में घटकर 30.3 अरब डॉलर रह गया, जबकि पिछले वित्त वर्ष की इसी तिमाही में यह 31.9 अरब डॉलर था। रिपोर्ट का मुख्य विषय मूल रसायन और रासायनिक उत्पादों का व्यापार था।",
-   "cat": "vyapar",
-   "id": "2026-12-10-17-vyapar-2",
-   "img": "https://bl-i.thgim.com/public/incoming/gks954/article71368356.ece/alternates/LANDSCAPE_1200/BL20_Think_FTA.jpg",
-   "source": "The Hindu BusinessLine",
-   "source_url": "https://www.thehindubusinessline.com/economy/indias-exports-to-fta-partners-rise-22-to-422-billion-in-july-september-quarter-niti-aayog/article71799304.ece",
+   "id": "2026-12-10-21-khel-1",
+   "cat": "khel",
+   "title_hi": "महिला टेस्ट: मंधाना 95 पर आउट, हरमनप्रीत-रिचा ने भारत को बढ़त दिलाई",
+   "title_en": "Women's Test: Mandhana falls for 95 as Harmanpreet and Richa put India ahead",
+   "body_hi": "दक्षिण अफ्रीका के खिलाफ एकमात्र महिला टेस्ट के दूसरे दिन भारत ने पहली पारी में बढ़त हासिल कर ली। कप्तान स्मृति मंधाना 145 गेंदों में 15 चौकों के साथ 95 रन बनाकर शतक से पांच रन दूर रह गईं। यास्तिका भाटिया के साथ उनकी शतकीय साझेदारी ने भारत को संभाला था।\n\nइसके बाद हरमनप्रीत कौर और रिचा घोष की अटूट शतकीय साझेदारी ने टीम को दक्षिण अफ्रीका के 276 रन के स्कोर से आगे पहुंचा दिया। रिचा ने अर्धशतक पूरा किया और हरमनप्रीत अपने पहले टेस्ट शतक के करीब पहुंच गईं, जिससे भारत की स्थिति मजबूत हो गई।",
+   "body_en": "India took a first-innings lead on day two of the one-off women's Test against South Africa. Captain Smriti Mandhana made 95 off 145 balls with 15 fours, falling five runs short of a century after a hundred-run stand with Yastika Bhatia had steadied the innings.\n\nHarmanpreet Kaur and Richa Ghosh then shared an unbroken century stand to take India past South Africa's total of 276. Richa completed her fifty and Harmanpreet moved close to a maiden Test century, putting India in a strong position.",
+   "source": "Outlook India",
+   "source_url": "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-2-live-score-sa-w-vs-ind-w-scorecard-commentary-latest",
+   "img": "https://cf-images.assettype.com/outlookindia/2026-12-10/94sscp7e/Yastika.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "tags": [
-    "#NitiAayog",
-    "#Exports",
-    "#FTA",
+    "#INDWvsSAW",
+    "#SmritiMandhana",
+    "#HarmanpreetKaur",
     "#TaazaKhabar"
    ],
-   "title_en": "India's exports to FTA partners rise 22% to $42.2 billion in July-September quarter: Niti Aayog",
-   "title_hi": "FTA साझेदारों को भारत का निर्यात जुलाई-सितंबर तिमाही में 22% बढ़कर 42.2 अरब डॉलर: नीति आयोग",
-   "page": "khabar/2026-12-10-17-vyapar-2.html"
+   "page": "khabar/2026-12-10-21-khel-1.html"
+  },
+  {
+   "id": "2026-12-10-21-khel-2",
+   "cat": "khel",
+   "title_hi": "रोहन बोपन्ना भारत की डेविस कप टीम के नए कप्तान बने",
+   "title_en": "Rohan Bopanna appointed India's Davis Cup captain",
+   "body_hi": "पूर्व युगल स्टार रोहन बोपन्ना को भारत की डेविस कप टीम का कप्तान नियुक्त किया गया है। वह रोहित राजपाल की जगह लेंगे। अखिल भारतीय टेनिस संघ ने उनके अंतरराष्ट्रीय करियर और भारतीय टेनिस में योगदान की सराहना करते हुए यह नियुक्ति की है।\n\n46 वर्षीय बोपन्ना का कार्यकाल 15 दिसंबर 2026 से 31 दिसंबर 2027 तक रहेगा। कप्तान के रूप में उनका पहला मुकाबला कनाडा के खिलाफ घरेलू विश्व ग्रुप क्वालीफायर का पहला दौर होगा, जो संभवतः चेन्नई में खेला जाएगा।",
+   "body_en": "Former doubles star Rohan Bopanna has been appointed captain of India's Davis Cup team, replacing Rohit Rajpal. The All India Tennis Association praised his illustrious international career and contribution to Indian tennis while announcing the appointment.\n\nThe 46-year-old's term will run from December 15, 2026 to December 31, 2027. His first assignment as captain will be a home World Group Qualifier first-round tie against Canada, most likely to be held in Chennai.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/sport/tennis/rohan-bopanna-appointed-indias-davis-cup-captain-replaces-rohit-rajpal/article71795908.ece",
+   "img": "https://th-i.thgim.com/public/incoming/3nmyo/article71795970.ece/alternates/LANDSCAPE_1200/GettyImages-2144348529.jpg",
+   "tags": [
+    "#RohanBopanna",
+    "#DavisCup",
+    "#Tennis",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-10-21-khel-2.html"
+  },
+  {
+   "id": "2026-12-10-21-vyapar-1",
+   "cat": "vyapar",
+   "title_hi": "रुपया 17 पैसे गिरकर डॉलर के मुकाबले 92.75 पर बंद",
+   "title_en": "Rupee falls 17 paise to close at 92.75 against US dollar",
+   "body_hi": "रुपया गुरुवार को तीन दिन की बढ़त के बाद कमजोर हुआ और अमेरिकी डॉलर के मुकाबले 17 पैसे गिरकर 92.75 के अस्थायी स्तर पर बंद हुआ। अंतरबैंक विदेशी मुद्रा बाजार में रुपया बुधवार के 92.58 के बंद स्तर के मुकाबले 92.52 पर मजबूत खुला था।\n\nकारोबार के दौरान रुपया 92.42 के ऊंचे और 92.81 के निचले स्तर तक गया। मुद्रा कारोबारियों के अनुसार डॉलर की मजबूत मांग के साथ अमेरिकी फेडरल रिजर्व की ब्याज दर बढ़ोतरी और आगे सख्ती के संकेत रुपये पर दबाव डाल रहे हैं।",
+   "body_en": "The rupee snapped its three-day winning streak on Thursday and settled 17 paise lower at a provisional 92.75 against the US dollar. At the interbank foreign exchange market, it had opened stronger at 92.52, compared with Wednesday's close of 92.58.\n\nDuring the day the rupee touched a high of 92.42 and a low of 92.81. Forex traders said strong dollar demand, along with the US Federal Reserve's rate hike and signal of further tightening, weighed on the currency.",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-17-paise-to-close-at-9275-against-us-dollar/article71799333.ece",
+   "img": "https://bl-i.thgim.com/public/incoming/mgrjf6/article71796547.ece/alternates/LANDSCAPE_1200/Rupee.jpg",
+   "tags": [
+    "#Rupee",
+    "#Dollar",
+    "#Forex",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-10-21-vyapar-1.html"
+  },
+  {
+   "id": "2026-12-10-21-vyapar-2",
+   "cat": "vyapar",
+   "title_hi": "आंध्र प्रदेश में 5,194 करोड़ रुपये का स्टील प्लांट लगाएगी स्टील एक्सचेंज इंडिया",
+   "title_en": "Steel Exchange India to set up Rs 5,194-crore steel plant in Andhra Pradesh",
+   "body_hi": "स्टील एक्सचेंज इंडिया ने आंध्र प्रदेश में 10 लाख टन क्षमता का स्टील प्लांट लगाने की घोषणा की है, जिस पर करीब 5,194 करोड़ रुपये खर्च होंगे। परियोजना पूरी होने पर कंपनी की कुल उत्पादन क्षमता मौजूदा पांच लाख टन सालाना से बढ़कर 15 लाख टन सालाना हो जाएगी।\n\nयह ग्रीनफील्ड परियोजना तीन चरणों में पूरी की जाएगी। कंपनी के अनुसार राज्य सरकार ने परियोजना के लिए 253.40 एकड़ जमीन, 125 मेगावाट समर्पित हरित बिजली कनेक्टिविटी और 1,715.50 करोड़ रुपये तक के वित्तीय प्रोत्साहन स्वीकृत किए हैं।",
+   "body_en": "Steel Exchange India has announced plans to set up a one million-tonne steel plant in Andhra Pradesh at an estimated cost of Rs 5,194 crore. Once implemented, the project is expected to raise the company's total installed capacity to 1.5 million tonnes per annum from the existing 0.5 million tonnes.\n\nThe greenfield project will be executed in three phases. According to the company, the state government has sanctioned 253.40 acres of land, 125 MW of dedicated green power connectivity and fiscal incentives of up to Rs 1,715.50 crore for the project.",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/companies/steel-exchange-india-announces-5200-crore-steel-project-in-andhra-pradesh/article71799286.ece",
+   "img": "https://bl-i.thgim.com/public/incoming/ady9px/article71751941.ece/alternates/LANDSCAPE_1200/PO29_APL%20Apollo%20tubes.jpg",
+   "tags": [
+    "#Steel",
+    "#AndhraPradesh",
+    "#Investment",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-10-21-vyapar-2.html"
   }
  ]
 }
