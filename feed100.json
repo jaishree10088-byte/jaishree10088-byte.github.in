@@ -1,278 +1,86 @@
 {
- "updated_at": "2026-12-14T05:08:30+05:30",
- "count": 79,
+ "updated_at": "2026-12-14T09:04:53+05:30",
+ "count": 50,
  "items": [
   {
-   "t": "10 most - read articles of 2026 by state reporter Anna Bryson",
-   "u": "https://richmond.com/news/state-regional/government-politics/collection_a073d9f9-943a-4194-ae09-da0bb00bf617.html",
-   "img": "https://bloximages.newyork1.vip.townnews.com/richmond.com/content/tncms/assets/v3/editorial/a/07/a073d9f9-943a-4194-ae09-da0bb00bf617/6b1aeb9fd2310.preview.jpg?crop=1164%2C611%2C5%2C338",
-   "d": "richmond.com",
+   "t": "ओटावा में इस पर वार्ता पूरी होने का एलान",
+   "u": "https://rashtriyakhabar.com/242868/",
+   "img": "https://rashtriyakhabar.com/wp-content/uploads/2026/12/13-dec-india-canada-deal.webp",
+   "d": "rashtriyakhabar.com",
    "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
-   "t": "NSE participates in India - UK financial dialogue , discusses capital markets and fintech cooperation",
-   "u": "http://www.orlandoecho.com/news/279501121/nse-participates-in-india-uk-financial-dialogue-discusses-capital-markets-and-fintech-cooperation",
-   "img": "https://chitra-api.kreatio.com/api/v1/wps/af2f3cf/d7d6baea-c493-45cb-a89e-6fd67151f032/0/ANI-20261213115350-600x315.jpg",
-   "d": "orlandoecho.com",
+   "t": "सर्बिया की विस्फोटक फैक्ट्री में धमाका",
+   "u": "https://rashtriyakhabar.com/242759/",
+   "img": "https://rashtriyakhabar.com/wp-content/uploads/2026/12/12-dec-serbia-explosion.webp",
+   "d": "rashtriyakhabar.com",
    "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
-   "t": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
-   "u": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
-   "img": "https://www.whec.com/wp-content/uploads/apimg/2026/12/APTOPIX_Israel_Politics_7_413.jpg",
-   "d": "whec.com",
+   "t": "इंडिया गठबंधन में बने रहने के लिए अब मैदान में खुद लालू",
+   "u": "https://rashtriyakhabar.com/242879/",
+   "img": "https://rashtriyakhabar.com/wp-content/uploads/2026/12/13-dec-lalu-calls-sonia-gandhi.webp",
+   "d": "rashtriyakhabar.com",
    "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
-   "t": "A 116 - year - old Pennsylvania woman has been named the world oldest person",
-   "u": "https://www.wwno.org/npr-news/2026-12-13/a-116-year-old-pennsylvania-woman-has-been-named-the-worlds-oldest-person",
-   "img": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/39/75/12d29bca4d4a8cfa66463bad0917/img-8546-1.jpg",
-   "d": "wwno.org",
+   "t": "पत्नी कल्पना संग टाइटेनिक वाले पोज में दिखे CM हेमंत सोरेन ! प्राकृतिक वादियों के बीच लतरातु डैम में लिया बोटिंग का मजा",
+   "u": "https://navbharattimes.indiatimes.com/state/jharkhand/khunti/cm-hemant-soren-spotted-striking-titanic-pose-with-wife-kalpana-soren-couple-enjoyed-boating-at-latratu-dam/articleshow/136704727.cms",
+   "img": "https://static.langimg.com/nbt/thumb/136705086/cm-hemant-soren-enjoyed-boating-at-latratu-dambrbr.jpg?imgsize=1055281&resizemode=75",
+   "d": "navbharattimes.indiatimes.com",
    "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
-   "t": "Kusal Mendis re - enters IPL auction after confirming three - year PSL deal",
-   "u": "http://www.austinglobe.com/news/279501341/kusal-mendis-re-enters-ipl-auction-after-confirming-three-year-psl-deal",
-   "img": "https://chitra-api.kreatio.com/api/v1/wps/581e19c/b0c0def0-2b6b-4093-bf8e-de459e107001/0/ANI-20261213144658-600x315.jpg",
-   "d": "austinglobe.com",
+   "t": "मेन स्ट्रीम में लौट रहे अर्जुन मुंडा से पार्टी को उम्मीद",
+   "u": "https://rashtriyakhabar.com/242845/",
+   "img": "https://rashtriyakhabar.com/wp-content/uploads/2026/12/13-dec-jharkhand-bjp.webp",
+   "d": "rashtriyakhabar.com",
    "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
-   "t": "Home Alone  beanie heading to auction , Sothebys says",
-   "u": "https://www.wyff4.com/article/iconic-beanie-original-home-alone-auction/74687164",
-   "img": "https://kubrick.htvapps.com/htv-prod/images/062b63f5-1603-4812-a7e5-cab31ef4c09b.png?crop=1.00xw%3A1.00xh%3B0%2C0",
-   "d": "wyff4.com",
+   "t": "स्वागत के लिए पहुंचीं महिलाओं के नितिन नवीन ने छुए पैर , गजब सादगी दिखी , अलग ही रोल में नजर आईं स्मृति ईरानी",
+   "u": "https://navbharattimes.indiatimes.com/state/chhattisgarh/raipur/nitin-nabin-touches-feet-of-women-arrived-to-welcome-smriti-irani-seen-in-a-different-role/articleshow/136705326.cms",
+   "img": "https://static.langimg.com/nbt/thumb/136705371/nitin-nabin.jpg?imgsize=126589&resizemode=75",
+   "d": "navbharattimes.indiatimes.com",
    "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
-   "t": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal",
-   "u": "https://www.wgal.com/article/zelenskyy-warns-welcoming-russia-trump-presses-deal/74686831",
-   "img": "https://kubrick.htvapps.com/htv-prod/images/04a97695-9d74-4dd9-9183-19e8155cfb3c.jpg?crop=1.00xw%3A0.846xh%3B0%2C0",
-   "d": "wgal.com",
+   "t": "संजय झा बने जदयू के राष्ट्रीय अध्यक्ष , डॉ . संपूर्णानंद मिश्र ने बताया नीतीश कुमार का दूरदर्शी फैसला",
+   "u": "https://ismatimes.com/sanjay-jha-jdu-national-president-dr-sampurnanand-mishra/",
+   "img": "https://ismatimes.com/wp-content/uploads/2026/12/sanjay-jha-jdu-national-president-dr-sampurnanand-mishra-ismatimes.jpg",
+   "d": "ismatimes.com",
    "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
-   "t": "17 casserole recipes for the busy stretch between the holiday parade and Christmas Eve",
-   "u": "https://homenewshere.com/national/features/article_2e8af9b0-604f-5933-bd79-8abf5147e2df.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/homenewshere.com/content/tncms/custom/image/0e896112-c6fa-11e6-ba62-e7651b43ea5e.jpg",
-   "d": "homenewshere.com",
+   "t": "परिसीमन विधेयक पर कांग्रेस सांसदों की एकजुटता की सराहना , राहुल गांधी के नेतृत्व पर जताया भरोसा",
+   "u": "https://ismatimes.com/bihar-congress-leaders-delimitation-bill-rahul-gandhi/",
+   "img": "https://ismatimes.com/wp-content/uploads/2026/08/patna-protest-congress-reaction-vijay-kumar-mithu-ismatimes.jpg",
+   "d": "ismatimes.com",
    "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
-   "t": "MESSAGES OF FAITH : Mary , did you know ?",
-   "u": "http://www.dailyrecordnews.com/townnews/bible/messages-of-faith-mary-did-you-know/article_9e137fde-4434-4166-b062-9ba484d795f3.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/dailyrecordnews.com/content/tncms/assets/v3/editorial/d/bc/dbc8e63e-4e7a-11ee-9d6e-1f15979598a4/64fb70e680903.image.jpg?crop=400%2C400%2C0%2C49",
-   "d": "dailyrecordnews.com",
+   "t": "रायबरेली : अवैध संबंध में बाधा बना बेटा , मां ने प्रेमी संग की हत्या",
+   "u": "https://www.tarunmitra.in/state/uttar-pradesh/son-became-a-hindrance-in-illicit-relationship-mother-murdered-her/article-176482",
+   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/8f0310bceeece81da1f8fde2df10e685_262693419.jpg",
+   "d": "tarunmitra.in",
    "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
-   "t": "Tragically predictable  attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-   "u": "https://www.whec.com/ap-top-news/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
-   "img": "https://www.whec.com/wp-content/uploads/apimg/2026/12/Milwaukee_Mosque_Shooting_9294_.jpg",
-   "d": "whec.com",
+   "t": "आदमखोर बाघ अंततः सकुशल पकड़ा गया",
+   "u": "https://rashtriyakhabar.com/242877/",
+   "img": "https://rashtriyakhabar.com/wp-content/uploads/2026/12/13-dec-tiger-recaptured.webp",
+   "d": "rashtriyakhabar.com",
    "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "How jigsaw puzzles can help you de - stress , focus and even socialize",
-   "u": "https://www.bostonherald.com/2026/12/13/jigsaw-puzzles/",
-   "img": "https://www.bostonherald.com/wp-content/uploads/2026/12/Be_Well_Puzzles_44473-1.jpg",
-   "d": "bostonherald.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "15 Christmas desserts for when you cant face another cookie | Features",
-   "u": "https://homenewshere.com/national/features/article_1ea69f19-9fa0-5e78-b4bd-b68f96a8382c.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/homenewshere.com/content/tncms/custom/image/0e896112-c6fa-11e6-ba62-e7651b43ea5e.jpg",
-   "d": "homenewshere.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Ryanair , Jet2 hit by breach at payment processor APEXX",
-   "u": "http://www.austinglobe.com/news/279500144/ryanair-jet2-hit-by-breach-at-payment-processor-apexx",
-   "img": "https://chitra-api.kreatio.com/api/v1/wps/806fc21/9374cd73-eb71-4898-8872-e6bf138df8a5/2/8-Ryanair-600x315.jpg",
-   "d": "austinglobe.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Wham !  Last Christmas  Tops united kingdom Singles Chart Ahead of 10th Anniversary of George Michael Death",
-   "u": "https://www.klur.com/2026/12/13/whams-last-christmas-tops-uk-singles-chart-ahead-of-10th-anniversary-of-george-michaels-death/",
-   "img": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4023/files/2026/07/17256125-1200x675.jpg",
-   "d": "klur.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Decorated boats parade in Portland Christmas Parade of Lights",
-   "u": "https://wgme.com/news/local/decorated-boats-parade-in-portlands-christmas-parade-of-lights",
-   "img": "https://wgme.com/resources/media2/16x9/808/1320/155x0/90/28e9cd94-924b-455b-9514-e970c71f5a2d-Screenshot20261213095407.png",
-   "d": "wgme.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Murphy Ranch Rustic Canyon Ruins Anchor Long - Running Westside Legend",
-   "u": "https://smmirror.com/murphy-ranch-rustic-canyon-westside-legend/",
-   "img": "https://smmirror.com/wp-content/uploads/2026/12/murphy-ranch-rustic-canyon.png",
-   "d": "smmirror.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "NVIDIA ROIC Hits 80 %: Why Its 2027 Growth Story Isnt Over",
-   "u": "https://www.ibtimes.com/nvidia-roic-hits-80-why-its-2027-growth-story-isnt-over-3810829",
-   "img": "https://d.ibtimes.com/en/full/4650113/despite-tough-year-prospect-nvidia-growing-2027-remains.jpg",
-   "d": "ibtimes.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Rochester Woman Sentenced In Identity Theft Case",
-   "u": "https://kroc.com/ixp/669/p/rochester-mn-identity-theft-conviction/",
-   "img": "https://townsquare.media/site/669/files/2025/07/attachment-rs24511_gettyimages-487297776-scr.jpg?&q=75&format=natural",
-   "d": "kroc.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "BUSTED ! Scott Jennings Uses Mark Kelly OWN Words to Torpedo Dem  Illegal Order Hoax ( WATCH )",
-   "u": "https://twitchy.com/samj/2026/12/13/scott-jennings-mark-kelly-n2435344",
-   "img": "https://media.townhall.com/cdn/hodl/2025/332/ce66b380-cb9f-4931-871b-2f56792e63e2-1200x630.jpg",
-   "d": "twitchy.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "The Creamy Ingredient That Brings Out The Best In Mac And Cheese",
-   "u": "https://www.thedailymeal.com/2337955/add-creamy-brie-ingredient-mac-and-cheese/",
-   "img": "https://www.thedailymeal.com/img/gallery/the-creamy-ingredient-that-brings-out-the-best-in-mac-and-cheese/l-intro-1796659544.jpg",
-   "d": "thedailymeal.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "New law bans Japanese princess from becoming empress , prompting protests",
-   "u": "https://www.aspenpublicradio.org/2026-12-13/new-law-bans-japanese-princess-from-becoming-empress-prompting-protests",
-   "img": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/c6/37/e41b1d2843bfabde2b3bb0802775/ap26343146055055.jpg",
-   "d": "aspenpublicradio.org",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Kojima Wanted Metal Gear to Fund His Weird Game Ideas",
-   "u": "https://www.eteknix.com/kojima-wanted-metal-gear-to-fund-his-weird-game-ideas/",
-   "img": "https://cdn.eteknix.com/wp-content/uploads/2025/07/Hideo-Kojima-May-Take-a-Break-From-Game-Development-After-OD-and-Physint-to-Work-on-a-Movie.jpg",
-   "d": "eteknix.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "National Grid restores power to Princetown horse sanctuary | Business",
-   "u": "https://www.dailygazette.com/news/business/national-grid-peaceful-acres-horses-windstorm/article_9a176c48-fbed-40d9-ab49-00f0769629e2.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/editorial/7/7b/77ba7117-1f89-477a-b6de-00b2b40d47d3/6b1eafd949903.preview.jpg?crop=1200%2C630%2C0%2C4",
-   "d": "dailygazette.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "For 120 runners , a spin through an IKEA store in London becomes a real marathon",
-   "u": "https://www.wbaltv.com/article/marathon-uk-ikea-london/74687428",
-   "img": "https://kubrick.htvapps.com/htv-prod/images/2e038441-0abe-4fe6-98c6-45af8acac594.jpg?crop=1.00xw%3A0.869xh%3B0%2C0",
-   "d": "wbaltv.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Atlantic City , NJ Restaurant Is A Step Back In Time & Hidden Gem",
-   "u": "https://sojo1049.com/ixp/564/p/atlantic-city-restaurant-is-hidden-gem/",
-   "img": "https://townsquare.media/site/564/files/2026/12/attachment-img_3936-2.jpeg?&format=natural",
-   "d": "sojo1049.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
-   "u": "https://abc7.com/story/holiday-delivery-costs-rise-due-fuel-surcharges-steeper-free-shipping-thresholds/20157355/",
-   "img": "https://cdn.abcotvs.com/dip/images/20157382_AP26342591736808.jpg",
-   "d": "abc7.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "It an Insult to Compare Anti - ICE Protesters to the Brave Men & Women of Iran",
-   "u": "https://townhall.com/news/amy-curtis/2026/12/13/vip-iran-protesters-renee-good-alex-pretti-n2687921",
-   "img": "https://media.townhall.com/cdn/hodl/2026/159/44886755-f4bb-4b44-80bf-4a41432fb478-1200x630.png",
-   "d": "townhall.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "How a cap on credit cards would impact borrowers and rewards programs",
-   "u": "https://www.yankton.net/news/national_ap/article_1dfeddf2-9990-53b2-b525-0663e7008597.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/yankton.net/content/tncms/custom/image/4c91c334-88e5-11e7-b820-e722d3f7a1ed.jpg",
-   "d": "yankton.net",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "2 - year - old falls off trailer in North Carolina Christmas parade and gets run over , town says",
-   "u": "https://www.dailypress.com/2026/12/13/2-year-old-falls-off-trailer-and-gets-run-over-in-north-carolina-christmas-parade-town-says/",
-   "img": "https://www.dailypress.com/wp-content/uploads/2026/10/WQ7HVMCOC5BKDGBRYLPVOQPDOQ.jpg",
-   "d": "dailypress.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Last Week At The Sh * t Show – 13Dec26",
-   "u": "https://lobotero.com/2026/12/13/last-week-at-the-sht-show-13dec26/",
-   "img": "http://img.youtube.com/vi/aBdOD7JAVIs/0.jpg",
-   "d": "lobotero.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Why December 13th Matters In Rock History",
-   "u": "https://105thefox.iheart.com/content/2019-12-12-why-december-13th-matters-in-rock-history/",
-   "img": "https://i.iheart.com/v3/re/new_assets/5df2b51a8c3632fcc569655e?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "d": "105thefox.iheart.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "He a SCUMBAG : Dr . Drew Tried Defending Jimmy Kimmel and Jillian Michaels Was Having NONE of It",
-   "u": "https://twitchy.com/samj/2026/12/13/jillian-michael-jimmy-kimmel-n2435341",
-   "img": "https://media.townhall.com/cdn/hodl/tw/images/up/2026/314/ca30330a-36b5-4acf-9ab1-b24031aac463-1200x630.png",
-   "d": "twitchy.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "The Essex Files : Kroger Probe Raises Broader Questions About the Hidden Costs of Offshoring",
-   "u": "https://redstate.com/brad-essex/2026/12/13/the-essex-files-kroger-probe-raises-broader-questions-about-the-hidden-costs-of-offshoring-n2210402",
-   "img": "https://media.townhall.com/cdn/hodl/2018/100/6a26707f-fd50-46bc-9a31-69cd5afb28a8-1200x630.jpg",
-   "d": "redstate.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "A find in Ethiopia shows early human relatives butchered an elephant for food 2 . 6 million years ago",
-   "u": "https://www.whec.com/ap-top-news/a-find-in-ethiopia-shows-early-human-relatives-butchered-an-elephant-for-food-2-6-million-years-ago/",
-   "img": "https://www.whec.com/wp-content/uploads/apimg/2026/12/Ethiopia_Human_Ancestors_Elephants_51283.jpg",
-   "d": "whec.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
+   "cat": "bharat-hi"
   },
   {
    "t": "India , Canada agree on annual summits , sign pacts for CEPA implementation",
@@ -441,46 +249,6 @@
    "d": "businesstoday.in",
    "time": "20261213T164500Z",
    "cat": "bharat-en"
-  },
-  {
-   "t": "TCOM INVESTOR ALERT : Trip . com Group Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 29 , 2027 Deadline",
-   "u": "https://www.prnewswire.com/news-releases/tcom-investor-alert-tripcom-group-limited-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-29-2027-deadline-302964145.html",
-   "img": "",
-   "d": "prnewswire.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Adjuster Deadline Tracker - WorkersCompensation . com",
-   "u": "https://www.workerscompensation.com/archives/adjusters-deadline-tracker/",
-   "img": "",
-   "d": "workerscompensation.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Installation of ITS and traffic signals will restrict Route 322 in Swatara Township",
-   "u": "https://www.wgal.com/article/installation-of-its-and-traffic-signals-will-restrict-route-322-in-swatara-township/74687187",
-   "img": "",
-   "d": "wgal.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "InSight Flight Display System Certified On Falcon 50EX",
-   "u": "https://aero-news.net:443/FullsizeImage.cfm?do=main.textpost&id=BD4CAC88-0105-4165-BC5A-3C8A5DE498BB",
-   "img": "",
-   "d": "aero-news.net",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "INDEPENDENT PUBLISHER : SCRATCH COMICS ⋆ First Comics News",
-   "u": "https://www.firstcomicsnews.com/independent-publisher-scratch-comics/",
-   "img": "",
-   "d": "firstcomicsnews.com",
-   "time": "20261213T164500Z",
-   "cat": "duniya"
   },
   {
    "t": "Instant amla achar by Chef Kunal Kapur : Make this tangy , spicy winter pickle in just 10 minutes",
