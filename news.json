@@ -1,193 +1,187 @@
 {
- "edition": "सोमवार, 14 दिसंबर 2026 — शाम 5 बजे",
- "updated_at": "2026-12-14T17:00:00+05:30",
+ "edition": "सोमवार, 14 दिसंबर 2026 — रात 9 बजे",
+ "updated_at": "2026-12-14T21:00:00+05:30",
  "stories": [
   {
-   "body_en": "A global outage of Microsoft's Azure cloud disrupted IndiGo's reservation and check-in systems on Monday, forcing India's largest airline to cancel 287 of its 2,253 scheduled flights, about 12 per cent of the day's schedule. The Ministry of Civil Aviation said 51,264 passengers were affected, with long queues at check-in counters in Delhi, Mumbai, Bengaluru, Hyderabad and Chennai.\n\nThe ministry said systems were restored by about 6.30 am and operations were expected to return to normal by late evening. Of the affected passengers, 31,134 were rebooked on alternative flights and 3,497 opted for refunds. IndiGo had activated its backup check-in system by 12.30 am and said it did not expect further significant cancellations.",
-   "body_hi": "माइक्रोसॉफ्ट के Azure क्लाउड की वैश्विक खराबी ने सोमवार को भारत की सबसे बड़ी एयरलाइन इंडिगो की रिज़र्वेशन और चेक-इन व्यवस्था ठप कर दी। नागरिक उड्डयन मंत्रालय के मुताबिक दिन की तय 2,253 उड़ानों में से 287 रद्द करनी पड़ीं, यानी करीब 12 प्रतिशत उड़ानें, और 51,264 यात्री प्रभावित हुए। दिल्ली, मुंबई, बेंगलुरु, हैदराबाद और चेन्नई समेत कई बड़े हवाई अड्डों पर चेक-इन काउंटरों पर लंबी कतारें लग गईं।\n\nमंत्रालय ने बताया कि सिस्टम सुबह करीब 6:30 बजे बहाल हो गया और देर शाम तक परिचालन सामान्य होने की उम्मीद है। प्रभावित यात्रियों में से 31,134 को दूसरी उड़ानों में जगह दी गई, जबकि 3,497 ने रिफंड चुना। इंडिगो ने रात 12:30 बजे ही बैकअप चेक-इन सिस्टम चालू कर दिया था और कहा है कि आगे बड़ी संख्या में उड़ानें रद्द होने की आशंका नहीं है।",
+   "body_en": "The Rajasthan Assembly on Monday passed the Uniform Civil Code (UCC) Bill, 2026 by voice vote. The opposition Congress boycotted the debate and walked out after Speaker Vasudev Devnani turned down its demand for a separate discussion on the state's law and order situation. With this, Rajasthan became the fifth state to clear such legislation.\n\nThe Bill makes registration of marriages, divorce decrees and live-in relationships compulsory, prohibits polygamy and lays down uniform rules for property succession. Scheduled Tribes and groups whose customary rights are protected under the Constitution have been exempted. The Bill will now go to the Governor and will need the necessary approval before it can come into force.",
+   "body_hi": "राजस्थान विधानसभा ने सोमवार को समान नागरिक संहिता (UCC) बिल, 2026 ध्वनि मत से पारित कर दिया। विपक्षी कांग्रेस ने राज्य में कानून-व्यवस्था पर अलग चर्चा की मांग ठुकराए जाने के बाद बहस का बहिष्कार किया और सदन से बाहर चली गई। इसके साथ राजस्थान ऐसा बिल पास करने वाला पांचवां राज्य बन गया है।\n\nबिल में शादी, तलाक के आदेश और लिव-इन संबंधों का पंजीकरण अनिवार्य किया गया है, बहुविवाह पर रोक है और संपत्ति के उत्तराधिकार के एकसमान नियम रखे गए हैं। अनुसूचित जनजातियों और संविधान से संरक्षित रीति-रिवाजों वाले समुदायों को इसके दायरे से बाहर रखा गया है। बिल अब राज्यपाल के पास जाएगा और लागू होने से पहले जरूरी मंजूरी लेनी होगी।",
    "cat": "bharat",
-   "id": "2026-12-14-17-bharat-1",
-   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-02/03/thumb/fitandfill/1200X628/1770098985-7072.jpg",
-   "source": "Business Standard",
-   "source_url": "https://www.business-standard.com/industry/aviation/microsoft-azure-outage-disrupts-indigo-287-flights-cancelled-moca-126121400517_1.html",
+   "id": "2026-12-14-21-bharat-1",
+   "img": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTFlMzljYzYwLWY3YmQtMTFmMS1iZjgyLTViMTFiMDUyNWMyNy5qcGc=",
+   "source": "The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/rajasthan/rajasthan-assembly-passes-ucc-bill-amid-congress-walkout/",
    "tags": [
-    "#IndiGo",
-    "#MicrosoftAzure",
-    "#FlightCancelled",
-    "#Aviation",
+    "#RajasthanUCC",
+    "#UniformCivilCode",
+    "#Rajasthan",
     "#TaazaKhabar"
    ],
-   "title_en": "Microsoft outage forces IndiGo to cancel 287 flights, over 51,000 passengers hit",
-   "title_hi": "माइक्रोसॉफ्ट आउटेज से इंडिगो की 287 उड़ानें रद्द, 51 हज़ार से ज़्यादा यात्री प्रभावित",
-   "page": "khabar/2026-12-14-17-bharat-1.html"
+   "title_en": "Rajasthan Assembly passes UCC Bill amid Congress boycott, becomes fifth state to do so",
+   "title_hi": "राजस्थान विधानसभा में UCC बिल पास, कांग्रेस ने किया बहिष्कार; पांचवां राज्य बना राजस्थान",
+   "page": "khabar/2026-12-14-21-bharat-1.html"
   },
   {
-   "body_en": "Eight people were killed and 22 others injured when a goods vehicle collided head-on with a cement-laden truck in Karnataka's Belagavi district on Sunday night. The accident took place near Chandaragi village in Ramdurg taluk at around 9.50 pm, when around 30 people were returning to their village Obalapur after attending a child's naming ceremony.\n\nPolice said six people died on the spot, while two women succumbed to their injuries while being shifted to hospital. The dead include six women and a 10-year-old boy. The injured were taken to BIMS Hospital in Belagavi and a private hospital in Bagalkote. A preliminary assessment suggests the goods vehicle swerved into the opposite lane, and Katakol police have registered a case and begun an investigation.",
-   "body_hi": "कर्नाटक के बेलगावी ज़िले में रविवार रात एक मालवाहक वाहन और सीमेंट से लदे ट्रक की आमने-सामने की टक्कर में आठ लोगों की मौत हो गई और 22 अन्य घायल हो गए। हादसा रामदुर्ग तालुका के चंदरागी गांव के पास रात करीब 9:50 बजे हुआ। करीब 30 लोग मालवाहक वाहन में सवार होकर बच्चे के नामकरण समारोह से अपने गांव ओबलापुर लौट रहे थे।\n\nपुलिस के मुताबिक छह लोगों की मौत मौके पर ही हो गई, जबकि दो महिलाओं ने अस्पताल ले जाते समय दम तोड़ दिया। मृतकों में छह महिलाएं और 10 साल का एक बच्चा भी शामिल है। घायलों को बेलगावी के BIMS अस्पताल और बागलकोट के एक निजी अस्पताल में भर्ती कराया गया है। शुरुआती जांच में वाहन के दूसरी लेन में मुड़ने की बात सामने आई है और कटाकोल पुलिस ने मामला दर्ज कर जांच शुरू कर दी है।",
+   "body_en": "Torii, the Khar restaurant in Mumbai associated with Gauri Khan, on Monday withdrew its Bombay High Court petition challenging the Maharashtra Food and Drug Administration's (FDA) suspension of its food licence. The restaurant will now pursue the alternative statutory remedy available under the law.\n\nThe FDA had inspected 54 food establishments in Mumbai on December 9, suspending the licences or registrations of 25 and issuing improvement notices to 29 others. Officials said inspections found unhygienic conditions, pest infestations and inadequate pest-control arrangements. FDA Commissioner Tukaram Mundhe has said the action was taken as per law and complaints, not based on celebrity ownership or brand.",
+   "body_hi": "मुंबई के खार स्थित रेस्टोरेंट टोरी, जो गौरी खान से जुड़ा है, ने सोमवार को बॉम्बे हाई कोर्ट में दायर अपनी याचिका वापस ले ली। याचिका में महाराष्ट्र खाद्य एवं औषधि प्रशासन (FDA) द्वारा रेस्टोरेंट का लाइसेंस निलंबित करने के आदेश को चुनौती दी गई थी। रेस्टोरेंट अब कानून में उपलब्ध दूसरे उपाय का सहारा लेगा।\n\nFDA ने 9 दिसंबर को मुंबई में 54 खाद्य प्रतिष्ठानों का निरीक्षण किया था, जिनमें से 25 के लाइसेंस या पंजीकरण निलंबित किए गए और 29 को सुधार नोटिस दिए गए। अधिकारियों के मुताबिक जांच में गंदगी, कीड़े-मकोड़ों की मौजूदगी और पेस्ट-कंट्रोल के पर्याप्त इंतजाम न होने जैसी खामियां मिलीं। FDA आयुक्त तुकाराम मुंढे ने कहा है कि कार्रवाई नाम या ब्रांड देखकर नहीं, कानून और शिकायतों के आधार पर हुई है।",
    "cat": "bharat",
-   "id": "2026-12-14-17-bharat-2",
-   "img": "https://cf-images.assettype.com/newindianexpress%2F2026-12-14%2F2wprypxj%2Fa115258.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "source": "The New Indian Express",
-   "source_url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/14/eight-killed-22-injured-as-goods-vehicle-collides-with-truck-in-karnataka",
+   "id": "2026-12-14-21-bharat-2",
+   "img": "https://static.toiimg.com/thumb/msid-136723009,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "source": "Times of India",
+   "source_url": "https://timesofindia.indiatimes.com/city/mumbai/gauri-khan-associated-torii-withdraws-plea-in-bombay-high-court-challenging-maharashtra-fdas-licence-suspension/articleshow/136722498.cms",
    "tags": [
-    "#Karnataka",
-    "#Belagavi",
-    "#RoadAccident",
+    "#Torii",
+    "#GauriKhan",
+    "#MaharashtraFDA",
+    "#Mumbai",
     "#TaazaKhabar"
    ],
-   "title_en": "Eight killed, 22 injured as goods vehicle collides with truck in Karnataka's Belagavi",
-   "title_hi": "कर्नाटक के बेलगावी में मालवाहक वाहन और ट्रक की टक्कर, 8 की मौत, 22 घायल",
-   "page": "khabar/2026-12-14-17-bharat-2.html"
+   "title_en": "Gauri Khan-linked restaurant Torii withdraws Bombay High Court plea against FDA licence suspension",
+   "title_hi": "गौरी खान से जुड़े रेस्टोरेंट टोरी ने FDA कार्रवाई के खिलाफ हाई कोर्ट की याचिका वापस ली",
+   "page": "khabar/2026-12-14-21-bharat-2.html"
   },
   {
-   "body_en": "BJP national president Nitin Nabin on Sunday reconstituted the party's 95-member national executive committee, inducting six functionaries from poll-bound Punjab. Former Punjab BJP presidents Sunil Jakhar and Ashwani Sharma, along with Rajya Sabha MP Raghav Chadha, were named full members, while Rajya Sabha MPs Vikramjit Singh Sahney and Harbhajan Singh and former state minister Rana Gurmit Singh Sodhi were appointed special invitees.\n\nOf the six from Punjab, only Ashwani Sharma is a longtime BJP veteran, while the remaining five crossed over from rival parties in recent years. Chadha, Harbhajan Singh and Sahney were formerly associated with the Aam Aadmi Party before joining the BJP in April. The national executive meeting is expected to be held on December 19-20.",
-   "body_hi": "भाजपा अध्यक्ष नितिन नवीन ने रविवार को पार्टी की 95 सदस्यीय राष्ट्रीय कार्यकारिणी का पुनर्गठन किया, जिसमें पंजाब से छह नेताओं को जगह मिली। पूर्व पंजाब भाजपा अध्यक्ष सुनील जाखड़ और अश्विनी शर्मा के साथ राज्यसभा सांसद राघव चड्ढा पूर्ण सदस्य बनाए गए हैं, जबकि राज्यसभा सांसद विक्रमजीत सिंह साहनी और हरभजन सिंह तथा पूर्व मंत्री राणा गुरमीत सिंह सोढ़ी विशेष आमंत्रित सदस्य होंगे।\n\nपंजाब से चुने गए छह नेताओं में अश्विनी शर्मा ही लंबे समय से भाजपा से जुड़े रहे हैं, बाकी पांच हाल के वर्षों में दूसरी पार्टियों से आए हैं। चड्ढा, हरभजन सिंह और साहनी पहले आम आदमी पार्टी से जुड़े थे और अप्रैल में भाजपा में शामिल हुए थे। नई कार्यकारिणी की बैठक 19–20 दिसंबर को होने की संभावना है।",
+   "body_en": "Karnataka Chief Minister D. K. Shivakumar on Monday sought early clearance from the Centre for a proposed second greenfield international airport in Bengaluru. At a pre-budget meeting chaired by Union Finance Minister Nirmala Sitharaman in New Delhi, he also demanded a special infrastructure package of Rs 26,000 crore for the city in the Union Budget 2027-28.\n\nShivakumar said the state had decided to develop a second airport to ease pressure on the existing facility, and requested early site clearance and in-principle approval under the Greenfield Airports Policy. The Rs 26,000 crore package would cover projects such as the Bengaluru Metro, flood management and the Peripheral Ring Road.",
+   "body_hi": "कर्नाटक के मुख्यमंत्री डी. के. शिवकुमार ने सोमवार को केंद्र से बेंगलुरु में प्रस्तावित दूसरे ग्रीनफील्ड अंतरराष्ट्रीय हवाई अड्डे के लिए जल्द मंजूरी मांगी। नई दिल्ली में वित्त मंत्री निर्मला सीतारमण की अध्यक्षता में हुई बजट-पूर्व बैठक में उन्होंने केंद्रीय बजट 2027-28 में बेंगलुरु के लिए 26,000 करोड़ रुपये के विशेष बुनियादी ढांचा पैकेज की भी मांग रखी।\n\nशिवकुमार ने कहा कि मौजूदा हवाई अड्डे पर दबाव कम करने के लिए राज्य ने दूसरा एयरपोर्ट विकसित करने का फैसला किया है, इसलिए जगह की मंजूरी और ग्रीनफील्ड एयरपोर्ट नीति के तहत सैद्धांतिक स्वीकृति जल्द मिलनी चाहिए। 26,000 करोड़ के पैकेज में बेंगलुरु मेट्रो, बाढ़ प्रबंधन और पेरिफेरल रिंग रोड जैसी परियोजनाएं शामिल हैं।",
    "cat": "bharat",
-   "id": "2026-12-14-17-bharat-3",
-   "img": "https://static.toiimg.com/thumb/msid-136708774,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "source": "The Times of India",
-   "source_url": "https://timesofindia.indiatimes.com/city/chandigarh/6-from-punjab-named-to-bjps-95-member-national-executive/articleshow/136708776.cms",
-   "tags": [
-    "#BJP",
-    "#RaghavChadha",
-    "#HarbhajanSingh",
-    "#Punjab",
-    "#TaazaKhabar"
-   ],
-   "title_en": "BJP names 95-member national executive, Raghav Chadha in, Harbhajan Singh special invitee",
-   "title_hi": "भाजपा की 95 सदस्यीय राष्ट्रीय कार्यकारिणी घोषित, राघव चड्ढा शामिल, हरभजन विशेष आमंत्रित",
-   "page": "khabar/2026-12-14-17-bharat-3.html"
-  },
-  {
-   "body_en": "Iran's Islamic Revolutionary Guard Corps (IRGC) claimed on Monday that it had destroyed a radio guidance and communications centre for US drones at the Ali Al Salem airbase in Kuwait, saying the facility was being used to support oil smuggling in the Strait of Hormuz. Kuwait's army said its air defences were responding to hostile drone attacks.\n\nKuwait's Foreign Ministry strongly condemned what it called repeated and criminal Iranian attacks on the country. The IRGC said the strike was in retaliation for an unsuccessful US air strike on a telecommunications tower on Iran's Hengam Island late on Sunday. It is the first known Iranian strike on Kuwait in weeks.",
-   "body_hi": "ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (IRGC) ने सोमवार को दावा किया कि उसने कुवैत के अली अल सलेम एयरबेस पर अमेरिकी ड्रोन के रेडियो मार्गदर्शन और संचार केंद्र को नष्ट कर दिया। IRGC का कहना है कि यह केंद्र होर्मुज़ जलडमरूमध्य में तेल तस्करी में मदद के लिए इस्तेमाल हो रहा था। कुवैत की सेना ने कहा कि उसके वायु रक्षा तंत्र दुश्मन ड्रोन हमलों का जवाब दे रहे थे।\n\nकुवैत के विदेश मंत्रालय ने इन हमलों को बार-बार होने वाले आपराधिक हमले बताते हुए कड़ी निंदा की। IRGC ने यह भी कहा कि अमेरिका ने रविवार देर रात ईरान के हेंगम द्वीप पर एक दूरसंचार टावर पर असफल हवाई हमला किया था, जिसके जवाब में यह कार्रवाई की गई। यह पिछले कुछ हफ़्तों में कुवैत पर ईरान का पहला ज्ञात हमला है।",
-   "cat": "duniya",
-   "id": "2026-12-14-17-duniya-1",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-02T131608Z_2029272926_RC2BWJAQYS90_RTRMADP_3_IRAN-CRISIS-GULF-KUWAIT-1797223809.jpg?resize=1200%2C630",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
-   "tags": [
-    "#Iran",
-    "#Kuwait",
-    "#IRGC",
-    "#StraitOfHormuz",
-    "#WorldNews"
-   ],
-   "title_en": "Iran claims strike on US drone centre in Kuwait, Kuwait condemns attack",
-   "title_hi": "ईरान का दावा: कुवैत में अमेरिकी ड्रोन केंद्र पर हमला, कुवैत ने की कड़ी निंदा",
-   "page": "khabar/2026-12-14-17-duniya-1.html"
-  },
-  {
-   "body_en": "Lifeguards raised their oars in tribute at Sydney's Bondi Beach on Monday, as mourners laid flowers and the national flag flew at half-mast to mark the first anniversary of the shooting at a Jewish Hanukkah celebration that killed 16 people. The attack was Australia's deadliest mass shooting in three decades.\n\nPrime Minister Anthony Albanese, who is in Florida for the G20 summit, paid tribute to the victims and expressed solidarity with their families and the wider Jewish Australian community. Fifteen people attending the Hanukkah festival on December 14 last year were killed, and one elderly victim died from complications of her wounds in November. Australians were invited to observe a minute's silence at 6.42 pm, marking the time the attack occurred a year earlier.",
-   "body_hi": "सिडनी के बोंडी बीच पर सोमवार को लाइफ़गार्डों ने चप्पू उठाकर श्रद्धांजलि दी, शोक मनाने वालों ने फूल रखे और राष्ट्रीय ध्वज आधा झुका रहा। यह पिछले साल यहूदी हनुक्का समारोह पर हुई गोलीबारी की पहली बरसी थी, जिसमें 16 लोगों की जान गई थी। यह तीन दशकों में ऑस्ट्रेलिया की सबसे घातक सामूहिक गोलीबारी थी।\n\nG20 सम्मेलन के लिए फ्लोरिडा में मौजूद प्रधानमंत्री एंथनी अल्बनीज़ ने पीड़ितों को श्रद्धांजलि दी और यहूदी ऑस्ट्रेलियाई समुदाय के साथ एकजुटता जताई। पिछले साल 14 दिसंबर को हनुक्का उत्सव में शामिल 15 लोगों की मौत हुई थी, जबकि एक बुज़ुर्ग पीड़िता की नवंबर में घावों की जटिलताओं से मृत्यु हो गई। देश भर में शाम 6:42 बजे एक मिनट का मौन रखा जाना था, जो हमले का समय था।",
-   "cat": "duniya",
-   "id": "2026-12-14-17-duniya-2",
-   "img": "https://cassette.sphdigital.com.sg/image/straitstimes/afc78e75c4cede48ba068a1a8bf792740c699bfafe9503938d0bf8a6e3ec60e6?t=og",
-   "source": "The Straits Times",
-   "source_url": "https://www.straitstimes.com/asia/australia-marks-anniversary-of-deadly-bondi-shooting-with-tributes-calls-for-unity",
-   "tags": [
-    "#Australia",
-    "#BondiBeach",
-    "#Sydney",
-    "#WorldNews"
-   ],
-   "title_en": "Australia marks first anniversary of Bondi Beach shooting with tributes, flags at half-mast",
-   "title_hi": "ऑस्ट्रेलिया में बोंडी बीच गोलीबारी की पहली बरसी, झंडे आधे झुके, पीड़ितों को श्रद्धांजलि",
-   "page": "khabar/2026-12-14-17-duniya-2.html"
-  },
-  {
-   "body_en": "Bihar captain Vaibhav Sooryavanshi smashed a 41-ball hundred against Tamil Nadu in the Vijay Hazare Trophy on Monday, hitting three fours and 13 sixes before being dismissed for 102 off 42 balls by Pradosh Ranjan Paul in the 16th over. At 15 years and 262 days, he also became the youngest captain in men's List A cricket history.\n\nEarlier, Tamil Nadu piled up 422/6, powered by captain Sai Sudharsan's 231 off 153 balls and Narayan Jagadeesan's 114, the pair sharing a 350-run opening partnership. Bihar were set a mammoth target of 423, and Sooryavanshi's whirlwind start kept them in the chase.",
-   "body_hi": "बिहार के कप्तान वैभव सूर्यवंशी ने सोमवार को विजय हजारे ट्रॉफ़ी में तमिलनाडु के खिलाफ़ सिर्फ़ 41 गेंदों में शतक जड़ दिया। उनकी पारी में तीन चौके और 13 छक्के शामिल थे, और वह 16वें ओवर में प्रदोष रंजन पॉल की गेंद पर 102 रन (42 गेंद) बनाकर आउट हुए। 15 साल 262 दिन की उम्र में वह पुरुष लिस्ट ए क्रिकेट इतिहास के सबसे युवा कप्तान भी बने।\n\nइससे पहले तमिलनाडु ने साई सुदर्शन के 231 और नारायण जगदीशन के 114 रनों की बदौलत 422/6 का विशाल स्कोर खड़ा किया था, दोनों के बीच पहले विकेट के लिए 350 रन की साझेदारी हुई। बिहार को 423 रनों का लक्ष्य मिला था, और सूर्यवंशी ने तेज़ शुरुआत देकर टीम को दौड़ में बनाए रखा।",
-   "cat": "khel",
-   "id": "2026-12-14-17-khel-1",
-   "img": "https://ss-i.thgim.com/public/incoming/fabogk/article71813471.ece/alternates/LANDSCAPE_1200/VIS_8032.JPG",
-   "source": "Sportstar",
-   "source_url": "https://sportstar.thehindu.com/cricket/domestic/vaibhav-sooryavanshi-hundred-bihar-vs-tamil-vijay-hazare-trophy-score-sixes-fours/article71813476.ece",
-   "tags": [
-    "#VaibhavSooryavanshi",
-    "#VijayHazareTrophy",
-    "#Bihar",
-    "#Cricket",
-    "#TaazaKhabar"
-   ],
-   "title_en": "15-year-old Vaibhav Sooryavanshi smacks 41-ball hundred on Bihar captaincy debut",
-   "title_hi": "15 साल के वैभव सूर्यवंशी का धमाका: कप्तानी डेब्यू पर 41 गेंदों में शतक, 13 छक्के",
-   "page": "khabar/2026-12-14-17-khel-1.html"
-  },
-  {
-   "body_en": "Australian all-rounder Mitchell Marsh has retired from the IPL to prioritise family commitments, leaving Lucknow Super Giants to find a replacement for the 2027 season, while he is set to take up an opportunity in the Pakistan Super League. Marsh said the 11-week IPL season had become too much for him to commit to at this stage of his career.\n\nHe said the decision was made with a heavy heart because he loved the Lucknow organisation and his ten seasons in the IPL, but it would allow him to spend more time at home with his wife and young daughters. The shorter five-week PSL window would give him more family time. Australia are also managing player workloads ahead of next year's 50-over World Cup.",
-   "body_hi": "ऑस्ट्रेलियाई ऑलराउंडर मिचेल मार्श ने परिवार को प्राथमिकता देते हुए IPL से संन्यास ले लिया है, जिससे लखनऊ सुपर जायंट्स को 2027 सीज़न के लिए उनका विकल्प तलाशना होगा। रिपोर्टों के मुताबिक वह पाकिस्तान सुपर लीग में खेलने का मौका लेने जा रहे हैं। मार्श ने कहा कि 11 हफ़्ते का IPL सीज़न करियर के इस पड़ाव पर उनके लिए बहुत लंबा हो गया है।\n\nमार्श ने कहा कि यह फ़ैसला भारी मन से लिया गया है, क्योंकि उन्हें लखनऊ संगठन और IPL के अपने दस सीज़न बहुत पसंद आए, लेकिन अब वह पत्नी और छोटी बेटियों के साथ ज़्यादा समय बिताना चाहते हैं। पांच हफ़्ते का PSL उन्हें परिवार के साथ ज़्यादा समय देगा। ऑस्ट्रेलिया अगले साल होने वाले 50 ओवर के विश्व कप से पहले खिलाड़ियों के कार्यभार को भी संभाल रहा है।",
-   "cat": "khel",
-   "id": "2026-12-14-17-khel-2",
-   "img": "https://th-i.thgim.com/public/incoming/yh0k3v/article71810187.ece/alternates/LANDSCAPE_1200/DSC_6510.JPG",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/sport/cricket/mitchell-marsh-retires-from-ipl-to-prioritise-family-opts-for-psl/article71810181.ece",
-   "tags": [
-    "#MitchellMarsh",
-    "#IPL",
-    "#LucknowSuperGiants",
-    "#PSL",
-    "#TaazaKhabar"
-   ],
-   "title_en": "Mitchell Marsh retires from IPL to prioritise family, set to play in PSL",
-   "title_hi": "मिचेल मार्श ने IPL से संन्यास लिया, परिवार को प्राथमिकता, अब PSL खेलेंगे",
-   "page": "khabar/2026-12-14-17-khel-2.html"
-  },
-  {
-   "body_en": "Benchmark equity indices Sensex and Nifty ended largely unchanged on Monday amid profit-taking in IT, PSU bank and FMCG shares after Friday's rally, as investors turned cautious ahead of retail inflation data released after market hours. The 30-share BSE Sensex slipped 2.64 points to settle at 84,602.55.\n\nThe 50-share NSE Nifty edged up 9.70 points, or 0.04 per cent, to close at 25,931.50. Late-session buying in financial and healthcare shares helped the Sensex pare losses after it had dropped 506.87 points during the day. On Friday, the Sensex had ended 765.42 points higher at 84,605.19 and the Nifty had settled 202.35 points up at 25,921.80.",
-   "body_hi": "सोमवार को बेंचमार्क सूचकांक सेंसेक्स और निफ्टी लगभग सपाट बंद हुए, क्योंकि शुक्रवार की तेज़ी के बाद IT, PSU बैंक और FMCG शेयरों में मुनाफ़ावसूली हुई। निवेशक बाज़ार बंद होने के बाद आने वाले खुदरा महंगाई के आंकड़ों से पहले सतर्क रहे। 30 शेयरों वाला BSE सेंसेक्स 2.64 अंक गिरकर 84,602.55 पर बंद हुआ।\n\n50 शेयरों वाला NSE निफ्टी 9.70 अंक यानी 0.04 प्रतिशत बढ़कर 25,931.50 पर बंद हुआ। दिन के कारोबार में सेंसेक्स 506.87 अंक तक गिरा था, लेकिन अंतिम समय में वित्तीय और स्वास्थ्य शेयरों की खरीदारी से घाटा कम हो गया। शुक्रवार को सेंसेक्स 765.42 अंक बढ़कर 84,605.19 पर और निफ्टी 202.35 अंक बढ़कर 25,921.80 पर बंद हुआ था।",
-   "cat": "vyapar",
-   "id": "2026-12-14-17-vyapar-1",
-   "img": "https://media.assettype.com/deccanherald%2F2026-12-14%2Ffqwxfihx%2Fistockphoto-1323542329-612x612.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+   "id": "2026-12-14-21-bharat-3",
+   "img": "https://media.assettype.com/deccanherald%2F2026-12-14%2F3g7wcpq9%2Ffile88w9j8ukdquu5pf3sex.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
    "source": "Deccan Herald",
-   "source_url": "https://www.deccanherald.com/business/markets/sensex-ends-flat-nifty-edges-higher-amid-profit-taking-in-it-fmcg-stocks-4253629",
+   "source_url": "https://www.deccanherald.com/india/karnataka/karnataka-cm-shivakumar-seeks-early-clearance-from-centre-for-second-bengaluru-airport-rs-26000-crore-package-4253906",
    "tags": [
-    "#Sensex",
-    "#Nifty",
-    "#StockMarket",
-    "#ShareBazaar",
+    "#BengaluruAirport",
+    "#Karnataka",
+    "#DKShivakumar",
     "#TaazaKhabar"
    ],
-   "title_en": "Sensex ends flat at 84,602.55, Nifty edges up 9.70 points to 25,931.50",
-   "title_hi": "शेयर बाज़ार सपाट बंद: सेंसेक्स 84,602.55 पर, निफ्टी 9.70 अंक बढ़कर 25,931.50 पर",
-   "page": "khabar/2026-12-14-17-vyapar-1.html"
+   "title_en": "Karnataka CM seeks early clearance for second Bengaluru airport, Rs 26,000 crore package",
+   "title_hi": "कर्नाटक के मुख्यमंत्री ने बेंगलुरु के दूसरे एयरपोर्ट की मंजूरी और 26,000 करोड़ के पैकेज की मांग की",
+   "page": "khabar/2026-12-14-21-bharat-3.html"
   },
   {
-   "body_en": "Black Box Ltd, a global provider of digital infrastructure solutions, has announced orders worth over $500 million from one of the world's largest hyperscalers for a major data centre infrastructure project in the United States. The company said about $200 million of interim orders and authorisations have been converted into a definitive order, while over $300 million of new business has been added.\n\nThe company will deliver fibre connectivity infrastructure and network services for the hyperscale data centre, with the project to be executed over 24 to 36 months. Black Box ended the first half of FY27 with an order backlog of $1.04 billion, up 88 per cent year-on-year. The order advances the company towards its guidance of a $1.3-1.4 billion order backlog at the end of FY27.",
-   "body_hi": "डिजिटल इंफ्रास्ट्रक्चर समाधान देने वाली कंपनी ब्लैक बॉक्स लिमिटेड ने घोषणा की है कि उसे दुनिया की सबसे बड़ी हाइपरस्केलर कंपनियों में से एक से अमेरिका में एक बड़े डेटा सेंटर प्रोजेक्ट के लिए 500 मिलियन डॉलर से ज़्यादा के ऑर्डर मिले हैं। कंपनी ने कहा कि करीब 200 मिलियन डॉलर के अंतरिम ऑर्डर अब पक्के अनुबंध में बदल गए हैं, जबकि 300 मिलियन डॉलर से ज़्यादा का नया कारोबार जुड़ा है।\n\nकंपनी डेटा सेंटर के लिए फ़ाइबर कनेक्टिविटी इंफ्रास्ट्रक्चर और नेटवर्क सेवाएं देगी और प्रोजेक्ट 24 से 36 महीनों में पूरा होगा। वित्त वर्ष 2027 की पहली छमाही के अंत में कंपनी का ऑर्डर बैकलॉग 1.04 अरब डॉलर था, जो साल-दर-साल 88 प्रतिशत बढ़ा था। यह ऑर्डर कंपनी को वित्त वर्ष 2027 के अंत तक 1.3–1.4 अरब डॉलर के ऑर्डर बैकलॉग के लक्ष्य की ओर ले जाता है।",
-   "cat": "vyapar",
-   "id": "2026-12-14-17-vyapar-2",
-   "img": "https://th-i.thgim.com/public/incoming/kw2l8p/article71813065.ece/alternates/LANDSCAPE_1200/black%20box%20essar.jpg",
+   "body_en": "Russia on Monday declared that it will observe three ceasefires in Ukraine for the holiday season. The first will run from just after midnight on December 24 to December 26, covering Christmas for Catholics and Protestants. The second will run from December 31 to January 2 for the New Year, and the third from January 6 to January 8 for Orthodox Christmas.\n\nRussia's defence ministry said the three 48-hour ceasefires were ordered by President Vladimir Putin, and that artillery fire, missile strikes, airstrikes and drone attacks would be completely halted during these periods. The ministry warned that any violations by Ukrainian forces would prompt an appropriate response from Russian forces.",
+   "body_hi": "रूस ने सोमवार को घोषणा की कि वह यूक्रेन में छुट्टियों के मौसम में तीन युद्धविराम रखेगा। पहला युद्धविराम 24 दिसंबर की आधी रात के बाद से 26 दिसंबर तक रहेगा, जो कैथोलिक और प्रोटेस्टेंट क्रिसमस के समय पड़ेगा। दूसरा 31 दिसंबर से 2 जनवरी तक नए साल के लिए और तीसरा 6 से 8 जनवरी तक ऑर्थोडॉक्स क्रिसमस के लिए होगा।\n\nरूस के रक्षा मंत्रालय के मुताबिक राष्ट्रपति व्लादिमीर पुतिन के आदेश पर इन 48-48 घंटों के दौरान तोपखाने की गोलीबारी, मिसाइल हमले, हवाई हमले और ड्रोन हमले पूरी तरह बंद रहेंगे। मंत्रालय ने चेतावनी दी है कि अगर यूक्रेनी सेना ने युद्धविराम तोड़ा तो रूस उचित जवाब देगा।",
+   "cat": "duniya",
+   "id": "2026-12-14-21-duniya-1",
+   "img": "https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/12/69db9b6b5021ae560f3fb773/original/3100925b-cf0a-48d6-84e6-7e1740bf8b8a-1775999851587.jpg?width=1080&format=jpg&quality=80",
+   "source": "TRT World",
+   "source_url": "https://www.trtworld.com/article/b8114822a690",
+   "tags": [
+    "#RussiaUkraine",
+    "#Ceasefire",
+    "#ChristmasTruce",
+    "#WorldNews"
+   ],
+   "title_en": "Russia announces three holiday ceasefires in Ukraine for Christmas and New Year",
+   "title_hi": "रूस ने यूक्रेन में क्रिसमस और नए साल पर तीन युद्धविरामों की घोषणा की",
+   "page": "khabar/2026-12-14-21-duniya-1.html"
+  },
+  {
+   "body_en": "Israel's new government unanimously approved on Monday the establishment of a state commission of inquiry into the security lapses that allowed Hamas's October 7, 2023 attack, the deadliest day in the country's history. Prime Minister Gadi Eisenkot said establishing an independent and professional state commission, in accordance with the law, is the best way to begin providing answers.\n\nThe commission will scrutinise the policies and decisions of Israel's political leadership and its military regarding Hamas and the Palestinian Authority. The attack killed about 1,200 people, mostly civilians, and took 251 hostages. Eisenkot had campaigned on a vow to launch an inquiry and hold people accountable.",
+   "body_hi": "इजराइल की नई सरकार ने सोमवार को सर्वसम्मति से 7 अक्टूबर 2023 के हमास हमले में हुई सुरक्षा चूक की जांच के लिए राज्य आयोग बनाने को मंजूरी दे दी। प्रधानमंत्री गादी आइजनकोट ने कहा कि कानून के तहत स्वतंत्र और पेशेवर राज्य आयोग बनाना जवाब देने की शुरुआत का सबसे अच्छा तरीका है। यह मांग लंबे समय से उठ रही थी।\n\nआयोग हमास और फिलिस्तीनी प्राधिकरण को लेकर इजराइल की नीति, राजनीतिक नेतृत्व और सेना के फैसलों की जांच करेगा। हमले में करीब 1,200 लोग मारे गए थे और 251 लोगों को बंधक बनाया गया था। आइजनकोट ने जवाबदेही तय करने के वादे पर चुनाव लड़ा था।",
+   "cat": "duniya",
+   "id": "2026-12-14-21-duniya-2",
+   "img": "https://th-i.thgim.com/public/incoming/85emad/article71813690.ece/alternates/LANDSCAPE_1200/2026-12-07T175338Z_1757649432_RC223PAH8SX3_RTRMADP_3_RELIGION-HANNUKAH-ISRAEL-OCT-7-SURVIVORS.JPG",
    "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/business/Industry/black-box-bags-500-million-data-centre-order/article71813023.ece",
+   "source_url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece",
    "tags": [
-    "#BlackBox",
-    "#DataCentre",
-    "#Business",
-    "#TaazaKhabar"
+    "#Israel",
+    "#October7Inquiry",
+    "#GadiEisenkot",
+    "#WorldNews"
    ],
-   "title_en": "Black Box bags over $500 million US data centre order, its largest ever",
-   "title_hi": "ब्लैक बॉक्स को अमेरिका में डेटा सेंटर का 500 मिलियन डॉलर से ज़्यादा का सबसे बड़ा ऑर्डर",
-   "page": "khabar/2026-12-14-17-vyapar-2.html"
+   "title_en": "Israel cabinet unanimously approves state inquiry into October 7 security failures",
+   "title_hi": "इजराइल की नई सरकार ने 7 अक्टूबर के हमले की चूक पर राज्य जांच आयोग को मंजूरी दी",
+   "page": "khabar/2026-12-14-21-duniya-2.html"
   },
   {
-   "body_en": "Dense fog affected several states across northern and eastern India on Monday morning, with visibility dropping to zero at Patiala and Amritsar in Punjab and Ambala in Haryana, according to the India Meteorological Department (IMD). Very dense fog was reported at many places in Punjab and isolated locations in Haryana, Chandigarh and Delhi, while Chandigarh recorded visibility of just 50 metres.\n\nThe IMD has forecast very dense fog over Punjab, Haryana, Chandigarh and Delhi on December 14, followed by dense fog during December 15-17. Cold day conditions are also likely in isolated pockets over Punjab, Haryana and Chandigarh. The department said no significant weather activity is expected over west, central and south peninsular India during the week.",
-   "body_hi": "सोमवार सुबह उत्तर और पूर्वी भारत के कई राज्यों में घने कोहरे ने दृश्यता घटा दी। भारत मौसम विज्ञान विभाग (IMD) के मुताबिक पंजाब के पटियाला और अमृतसर तथा हरियाणा के अंबाला में दृश्यता शून्य तक गिर गई, जबकि चंडीगढ़ में सिर्फ़ 50 मीटर दर्ज हुई। पंजाब के कई स्थानों और हरियाणा, चंडीगढ़ व दिल्ली के कुछ इलाकों में बहुत घना कोहरा रहा।\n\nIMD ने 14 दिसंबर को पंजाब, हरियाणा, चंडीगढ़ और दिल्ली में बहुत घने कोहरे और 15–17 दिसंबर तक घने कोहरे का अनुमान लगाया है। पंजाब, हरियाणा और चंडीगढ़ के कुछ इलाकों में ठंडे दिन की स्थिति भी रहने की संभावना है। विभाग ने कहा है कि पश्चिम, मध्य और दक्षिण प्रायद्वीपीय भारत में सप्ताह भर कोई खास मौसम गतिविधि नहीं होगी।",
-   "cat": "khaas",
-   "id": "2026-12-14-17-khaas-1",
-   "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-102230,resizemode-75,msid-136714406/news/new-updates/weather-today-december-14-check-imd-warning-for-cold-wave-fog-poor-visibility-minimum-and-maximum-temperatures-for-delhi-up-punjab-rajasthan-himachal-and-other-states.jpg",
-   "source": "The Economic Times",
-   "source_url": "https://economictimes.indiatimes.com/news/new-updates/weather-today-december-14-check-imd-warning-for-cold-wave-fog-poor-visibility-minimum-and-maximum-temperatures-for-delhi-up-punjab-rajasthan-himachal-and-other-states/articleshow/136714406.cms",
+   "body_en": "Senior batter KL Rahul was on Monday appointed captain of Delhi Capitals for the 2027 Indian Premier League (IPL) season, taking over from all-rounder Axar Patel, who led the franchise in 2025 and 2026. Rahul will work alongside new head coach Sourav Ganguly and assistant coach Yuvraj Singh.\n\nDelhi will be the third franchise Rahul captains in the IPL, having earlier led Punjab Kings and Lucknow Super Giants. The Capitals will next turn their attention to the player auction in Goa on Wednesday, where they will enter with a purse of Rs 39.5 crore.",
+   "body_hi": "वरिष्ठ बल्लेबाज केएल राहुल को सोमवार को IPL 2027 सीजन के लिए दिल्ली कैपिटल्स का कप्तान नियुक्त किया गया। उन्होंने ऑलराउंडर अक्षर पटेल की जगह ली है, जो पिछले दो सीजन में टीम के कप्तान रहे थे। राहुल अब नए मुख्य कोच सौरव गांगुली और सहायक कोच युवराज सिंह के साथ काम करेंगे।\n\nयह तीसरी फ्रेंचाइजी होगी जिसकी कप्तानी राहुल करेंगे; इससे पहले वह पंजाब किंग्स और लखनऊ सुपर जायंट्स की अगुवाई कर चुके हैं। दिल्ली कैपिटल्स अब बुधवार को गोवा में होने वाली खिलाड़ियों की नीलामी पर ध्यान देगी, जहां टीम के पास 39.5 करोड़ रुपये का पर्स है।",
+   "cat": "khel",
+   "id": "2026-12-14-21-khel-1",
+   "img": "https://th-i.thgim.com/public/incoming/p9nfks/article71813765.ece/alternates/LANDSCAPE_1200/2026-05-24T150035Z_898840110_UP1EM5O15OY05_RTRMADP_3_CRICKET-IPL-KKR-DC.JPG",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/sport/cricket/kl-rahul-named-delhi-capitals-captain-for-ipl-2027/article71813686.ece",
    "tags": [
-    "#IMD",
-    "#DenseFog",
-    "#DelhiWeather",
-    "#NorthIndia",
+    "#KLRahul",
+    "#DelhiCapitals",
+    "#IPL2027",
     "#TaazaKhabar"
    ],
-   "title_en": "Dense fog grips north India, visibility zero in Punjab and Haryana, IMD alert for Delhi",
-   "title_hi": "उत्तर भारत में घना कोहरा: पंजाब-हरियाणा में दृश्यता शून्य, दिल्ली समेत कई राज्यों में अलर्ट",
-   "page": "khabar/2026-12-14-17-khaas-1.html"
+   "title_en": "KL Rahul named Delhi Capitals captain for IPL 2027, replaces Axar Patel",
+   "title_hi": "केएल राहुल IPL 2027 के लिए दिल्ली कैपिटल्स के नए कप्तान बने",
+   "page": "khabar/2026-12-14-21-khel-1.html"
+  },
+  {
+   "body_en": "Tamil Nadu held their nerve in a remarkable run-fest to beat Bihar by four runs in a Vijay Hazare Trophy match in Rajkot on Monday. Captain Sai Sudharsan smashed 231 off 153 balls with 26 fours and nine sixes, and with a century from Narayan Jagadeesan, Tamil Nadu piled up 422/6 in 50 overs.\n\nIn reply, 15-year-old Vaibhav Sooryavanshi hit 102 off just 42 balls and, with a determined effort from Piyush Singh, Bihar finished at 418/8, agonisingly short of a record chase. The four-run win gave Tamil Nadu a winning start to their campaign.",
+   "body_hi": "विजय हजारे ट्रॉफी के रोमांचक मुकाबले में तमिलनाडु ने सोमवार को राजकोट में बिहार को चार रन से हरा दिया। कप्तान साई सुदर्शन ने 153 गेंदों में 26 चौकों और नौ छक्कों की मदद से 231 रन बनाए और नारायण जगदीशन के शतक के साथ तमिलनाडु ने 50 ओवर में 422/6 का विशाल स्कोर खड़ा किया।\n\nजवाब में 15 साल के वैभव सूर्यवंशी ने सिर्फ 42 गेंदों में 102 रन ठोककर बिहार को मैच में बनाए रखा और पीयूष सिंह के प्रयास से टीम 418/8 तक पहुंच गई, लेकिन जीत से चार रन दूर रह गई। इस जीत के साथ तमिलनाडु ने अपने अभियान की विजयी शुरुआत की।",
+   "cat": "khel",
+   "id": "2026-12-14-21-khel-2",
+   "img": "https://images.mykhel.com/img/2026/12/vaibhav-sooryavanshi-sai-sudharsan-vht-1200-55621797256080.jpg",
+   "source": "myKhel",
+   "source_url": "https://www.mykhel.com/cricket/sai-sudharsan-231-vaibhav-sooryavanshi-102-tamil-nadu-bihar-vijay-hazare-trophy-461779.html",
+   "tags": [
+    "#SaiSudharsan",
+    "#VijayHazareTrophy",
+    "#VaibhavSooryavanshi",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Sai Sudharsan's 231 trumps Vaibhav Sooryavanshi's 42-ball ton as Tamil Nadu beat Bihar by four runs",
+   "title_hi": "साई सुदर्शन के 231 रन भारी पड़े, तमिलनाडु ने बिहार को 4 रन से हराया; वैभव का 42 गेंदों में शतक बेकार",
+   "page": "khabar/2026-12-14-21-khel-2.html"
+  },
+  {
+   "body_en": "India's retail inflation rose to 6.17 per cent in November from 6.09 per cent in October, according to data released by the National Statistical Office on Monday. Inflation stayed above the Reserve Bank's upper tolerance limit of 6 per cent for the second consecutive month, mainly due to costlier food items.\n\nFood inflation rose to 9.04 per cent in November from 8.94 per cent in the preceding month. The figures show continued pressure on household budgets, driven largely by kitchen essentials. This is factual information only, not investment advice.",
+   "body_hi": "देश की खुदरा महंगाई नवंबर में बढ़कर 6.17 प्रतिशत हो गई, जो अक्टूबर के 6.09 प्रतिशत से अधिक है। राष्ट्रीय सांख्यिकी कार्यालय के सोमवार को जारी आंकड़ों के मुताबिक महंगाई लगातार दूसरे महीने रिजर्व बैंक की 6 प्रतिशत की ऊपरी सीमा से ऊपर रही, जिसकी बड़ी वजह खाने-पीने की चीजों के दाम हैं।\n\nखाद्य महंगाई नवंबर में 9.04 प्रतिशत रही, जो अक्टूबर में 8.94 प्रतिशत थी। आंकड़े बताते हैं कि घरेलू बजट पर दबाव बना हुआ है, खासकर रसोई के सामान की कीमतों की वजह से। यह जानकारी केवल तथ्यों के लिए है, किसी तरह की निवेश सलाह नहीं है।",
+   "cat": "vyapar",
+   "id": "2026-12-14-21-vyapar-1",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/10/thumb/fitandfill/1200X628/1789057326-6433.jpg",
+   "source": "Business Standard",
+   "source_url": "https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html",
+   "tags": [
+    "#Inflation",
+    "#RetailInflation",
+    "#RBI",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Retail inflation rises to 6.17% in November, stays above RBI's 6% ceiling for second month",
+   "title_hi": "नवंबर में खुदरा महंगाई बढ़कर 6.17% हुई, लगातार दूसरे महीने RBI की सीमा से ऊपर",
+   "page": "khabar/2026-12-14-21-vyapar-1.html"
+  },
+  {
+   "body_en": "India's merchandise exports grew by 11.2 per cent to $42.08 billion in November, Commerce Secretary Rajesh Agrawal said on Monday. Imports, however, rose much faster, by 45.64 per cent to $91.71 billion, driven by higher shipments of crude oil, gold and electronics.\n\nWith imports outpacing exports by a wide margin, the trade deficit widened to $49.63 billion during the month. The data shows that despite growth in exports, India's import bill remained far larger.",
+   "body_hi": "भारत का वस्तु निर्यात नवंबर में 11.2 प्रतिशत बढ़कर 42.08 अरब डॉलर हो गया, वाणिज्य सचिव राजेश अग्रवाल ने सोमवार को यह जानकारी दी। वहीं आयात 45.64 प्रतिशत बढ़कर 91.71 अरब डॉलर पहुंच गया, जिसकी वजह कच्चे तेल, सोने और इलेक्ट्रॉनिक्स की अधिक खेप बताई गई है।\n\nआयात निर्यात से कहीं तेजी से बढ़ने के कारण महीने का व्यापार घाटा बढ़कर 49.63 अरब डॉलर हो गया। आंकड़े बताते हैं कि निर्यात में बढ़त के बावजूद बाहर से आने वाले सामान का बिल उससे कहीं बड़ा रहा।",
+   "cat": "vyapar",
+   "id": "2026-12-14-21-vyapar-2",
+   "img": "https://th-i.thgim.com/public/incoming/dd5a48/article71267363.ece/alternates/LANDSCAPE_1200/iStock-2200960338.jpg",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/business/Economy/indias-exports-up-11-to-4208-billion-in-november/article71813757.ece",
+   "tags": [
+    "#IndiaExports",
+    "#TradeDeficit",
+    "#Commerce",
+    "#TaazaKhabar"
+   ],
+   "title_en": "India's exports up 11.2% to $42.08 billion in November, trade deficit widens",
+   "title_hi": "नवंबर में भारत का निर्यात 11.2% बढ़कर 42.08 अरब डॉलर, व्यापार घाटा भी बढ़ा",
+   "page": "khabar/2026-12-14-21-vyapar-2.html"
+  },
+  {
+   "body_en": "The Food Safety and Standards Authority of India (FSSAI) has asked KRBL Ltd. to recall a particular batch of its 'India Gate' Pure Basmati Rice after a sample was found unsafe due to the presence of a fungicide beyond the prescribed limit. The sample was collected from the premises of Avenue Supermarts Ltd.\n\nThe initial laboratory analysis found the sample non-compliant with the prescribed limit for Isoprothiolane, and on re-analysis the referral food laboratory declared it unsafe. The regulator has also granted sanction to initiate prosecution against the company and directed it to immediately recall the entire implicated batch and submit recall status reports. The order applies to that specific batch.",
+   "body_hi": "खाद्य सुरक्षा नियामक FSSAI ने KRBL लिमिटेड को उसके 'इंडिया गेट' प्योर बासमती चावल का एक खास बैच बाजार से वापस लेने का आदेश दिया है। नियामक के मुताबिक नमूने में फफूंदनाशक आइसोप्रोथियोलेन तय सीमा से अधिक पाया गया, जिसके बाद नमूना असुरक्षित घोषित किया गया।\n\nयह नमूना एवेन्यू सुपरमार्ट्स के परिसर से लिया गया था। अपील के बाद रेफरल प्रयोगशाला ने भी दोबारा जांच में नमूने को असुरक्षित बताया। FSSAI ने कंपनी के खिलाफ मुकदमा चलाने की मंजूरी भी दी है और कहा है कि पूरा संबंधित बैच तुरंत वापस लेकर रिपोर्ट सौंपी जाए। आदेश सिर्फ उसी बैच पर लागू है।",
+   "cat": "khaas",
+   "id": "2026-12-14-21-khaas-1",
+   "img": "https://th-i.thgim.com/public/incoming/blkz3r/article71813261.ece/alternates/LANDSCAPE_1200/St1DjcT9.jpg",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/national/fssai-finds-india-gate-basmati-rice-sample-unsafe-orders-krbl-to-recall-batch/article71813212.ece",
+   "tags": [
+    "#FSSAI",
+    "#IndiaGateRice",
+    "#FoodSafety",
+    "#TaazaKhabar"
+   ],
+   "title_en": "FSSAI finds India Gate basmati rice sample unsafe, orders KRBL to recall batch",
+   "title_hi": "FSSAI ने इंडिया गेट बासमती चावल के एक बैच को असुरक्षित पाया, KRBL को वापस लेने का आदेश",
+   "page": "khabar/2026-12-14-21-khaas-1.html"
   }
  ]
 }
