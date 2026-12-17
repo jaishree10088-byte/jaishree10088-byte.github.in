@@ -1,186 +1,196 @@
 {
- "edition": "गुरुवार, 17 दिसंबर 2026 — सुबह 5 बजे",
- "updated_at": "2026-12-17T05:00:00+05:30",
+ "edition": "गुरुवार, 17 दिसंबर 2026 — सुबह 9 बजे",
+ "updated_at": "2026-12-17T09:00:00+05:30",
  "stories": [
   {
-   "id": "2026-12-17-05-bharat-1",
+   "id": "2026-12-17-09-bharat-1",
    "cat": "bharat",
-   "title_hi": "G20 में पीएम मोदी का प्रस्ताव: बच्चों के लिए सुरक्षित AI और Global South को कंप्यूट साझेदारी",
-   "title_en": "At G20, PM Modi proposes child-safe AI and compute partnership for Global South",
-   "body_hi": "प्रधानमंत्री नरेंद्र मोदी ने मियामी में G20 शिखर सम्मेलन के दूसरे पूर्ण सत्र में कहा कि कृत्रिम बुद्धिमत्ता की प्रगति के केंद्र में मानव कल्याण रहना चाहिए। उन्होंने AI Compute Access Partnership का प्रस्ताव रखा, जिसके तहत सरकारें और प्रौद्योगिकी कंपनियां मिलकर Global South के शोधकर्ताओं और स्टार्टअप को कंप्यूटिंग क्रेडिट देंगी। भारत ने अपनी कंप्यूटिंग सुविधाएं, डेटा सेट और मॉडल देने की तैयारी जताई।\n\nमोदी ने Global South के युवाओं के लिए G20 के जरिए AI प्रशिक्षण और एक G20 Startup Innovation Fund का भी सुझाव दिया, जिसे राष्ट्रीय फंड, विश्व बैंक, विकास वित्त संस्थानों और निजी निवेशकों से जोड़ा जा सकता है। उन्होंने बच्चों के लिए सुरक्षित AI सुनिश्चित करने के ठोस कदमों और डेटा सुरक्षा, जवाबदेही व पारदर्शिता पर भी जोर दिया।",
-   "body_en": "Prime Minister Narendra Modi told the second plenary session of the G20 summit in Miami that human welfare must remain at the centre of artificial intelligence's progress. He proposed an AI Compute Access Partnership under which governments and technology companies would jointly provide computing credits to researchers and startups in the Global South, with India ready to contribute its computing facilities, datasets and models.\n\nModi also suggested AI training for young people in the Global South through the G20 and a G20 Startup Innovation Fund linked to national funds, the World Bank, development finance institutions and private investors. He called for concrete steps to ensure child-safe AI and stressed data security, accountability and transparency.",
-   "source": "Business Today",
-   "source_url": "https://www.businesstoday.in/amp/technology/news/story/pm-modi-has-a-new-g20-agenda-child-safe-ai-global-ai-access-for-startups-and-clean-energy-573601-2026-12-16",
-   "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b220e3f4668f-pm-modi-addresses-session-on-energy-at-g20-summit-in-miami-154611552-16x9.jpeg",
-   "tags": [
-    "#PMModi",
-    "#G20",
-    "#ArtificialIntelligence",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-17-05-bharat-1.html"
-  },
-  {
-   "id": "2026-12-17-05-bharat-2",
-   "cat": "bharat",
-   "title_hi": "दिल्ली SIR: सुप्रीम कोर्ट ने फॉर्म जमा करने की तारीख 31 दिसंबर तक बढ़ाई, अंतिम मतदाता सूची 31 जनवरी को",
-   "title_en": "Delhi SIR: Supreme Court extends form deadline to December 31, final voter roll by January 31",
-   "body_hi": "सुप्रीम कोर्ट ने बुधवार को चुनाव आयोग से कहा कि दिल्ली में मतदाता सूचियों के विशेष गहन पुनरीक्षण (SIR) के तहत गणना फॉर्म जमा करने की समय सीमा 31 दिसंबर तक बढ़ाई जाए और अंतिम मतदाता सूची 31 जनवरी 2027 तक प्रकाशित की जाए। मुख्य न्यायाधीश सूर्यकांत और न्यायमूर्ति जॉयमाल्य बागची व वी. मोहना की पीठ ने कहा कि हर बूथ लेवल अधिकारी के पास भौतिक फॉर्म उपलब्ध हों और इसकी जानकारी अंग्रेजी व क्षेत्रीय भाषाओं में विज्ञापनों से व्यापक रूप से दी जाए।\n\nअदालत ने दावे और आपत्तियों का निपटारा 15 जनवरी 2027 तक पूरा करने को भी कहा। पहले फॉर्म जमा करने की अंतिम तारीख 7 दिसंबर और अंतिम सूची 22 दिसंबर को आनी थी। यह निर्देश RTI कार्यकर्ता अंजलि भारद्वाज और अमृता जोहरी की याचिका पर सुनवाई के दौरान दिए गए।",
-   "body_en": "The Supreme Court on Wednesday asked the Election Commission to extend the deadline for submitting enumeration forms under the Special Intensive Revision of electoral rolls in Delhi to December 31, and to publish the final electoral roll by January 31, 2027. A bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana said physical forms must be available with every Booth Level Officer and their availability widely publicised in English and vernacular languages.\n\nThe court also asked that claims and objections be disposed of by January 15, 2027. Earlier, the form deadline was December 7 and the final roll was due on December 22. The directions came while hearing a petition by RTI activists Anjali Bharadwaj and Amrita Johri.",
-   "source": "Live Law",
-   "source_url": "https://www.livelaw.in/top-stories/delhi-sir-supreme-court-asks-eci-to-extend-deadline-to-submit-enumeration-forms-to-december-31-final-voter-roll-by-january-31-562808",
-   "img": "https://www.livelaw.in/h-upload/2026/10/13/706307-750x450700657-sir-delhi-and-sc-1.jpg",
-   "tags": [
-    "#DelhiSIR",
-    "#SupremeCourt",
-    "#VoterList",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-17-05-bharat-2.html"
-  },
-  {
-   "id": "2026-12-17-05-bharat-3",
-   "cat": "bharat",
-   "title_hi": "दिल्ली 6.7 डिग्री पर ठिठुरी, यूपी के 21 जिलों में घने कोहरे और कड़ाके की ठंड का ऑरेंज अलर्ट",
-   "title_en": "Delhi shivers at 6.7°C, orange alert for dense fog and severe cold in 21 UP districts",
-   "body_hi": "दिल्ली और उत्तर प्रदेश के कई हिस्सों में ठंड की लहर तेज हो गई है। राजधानी के सफदरजंग केंद्र पर न्यूनतम तापमान 6.7 डिग्री सेल्सियस दर्ज किया गया, जबकि पालम और आयानगर में पारा 6.1 डिग्री तक गिर गया, भारतीय मौसम विभाग ने बताया। विभाग ने आगे भी न्यूनतम तापमान में गिरावट का अनुमान जताया है।\n\nउत्तर प्रदेश के लिए मौसम विभाग ने बुधवार को 21 जिलों में बहुत घने कोहरे और गंभीर ठंडे दिन की स्थिति के लिए ऑरेंज अलर्ट जारी किया, जबकि कई अन्य जिलों में घने कोहरे का येलो अलर्ट है। सहारनपुर, मेरठ, बरेली, लखीमपुर खीरी और गोंडा समेत इन जिलों में बर्फीली हवाओं और कम दृश्यता से आवाजाही प्रभावित हो सकती है।",
-   "body_en": "A cold wave has intensified across Delhi and several parts of Uttar Pradesh. The national capital recorded a minimum temperature of 6.7 degrees Celsius at Safdarjung, while the mercury dropped to 6.1 degrees in Palam and Ayanagar, according to the India Meteorological Department, which has forecast a further fall in minimum temperatures.\n\nFor Uttar Pradesh, the IMD issued an orange alert on Wednesday for very dense fog and severe cold-day conditions in 21 districts, with a yellow alert for dense fog in several others. Icy winds and reduced visibility could disrupt movement in districts including Saharanpur, Meerut, Bareilly, Lakhimpur Kheri and Gonda.",
-   "source": "ABP Live",
-   "source_url": "https://news.abplive.com/news/india/delhi-ncr-weather-up-weather-cold-wave-orange-alert-in-21-districts-fog-winter-news-1880334/amp",
-   "img": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/16/a3ca46687111107d7b7197245970e2451797393391827272_original.jpg",
-   "tags": [
-    "#ColdWave",
-    "#DelhiWeather",
-    "#UttarPradesh",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-17-05-bharat-3.html"
-  },
-  {
-   "id": "2026-12-17-05-duniya-1",
-   "cat": "duniya",
-   "title_hi": "रूस-यूक्रेन ने दूसरे दिन भी 1,000 कैदी बदले, दो दिन में कुल 2,000 घर लौटे",
-   "title_en": "Russia and Ukraine swap 1,000 more prisoners, 2,000 exchanged over two days",
-   "body_hi": "यूक्रेन और रूस ने बुधवार को लगातार दूसरे दिन 1,000 कैदियों का आदान-प्रदान किया। यह युद्ध का सबसे बड़ा कैदी विनिमय बताया जा रहा है और अमेरिकी दूत जेरेड कुशनर व स्टीव विटकॉफ की मौजूदगी में बेलारूस-यूक्रेन सीमा के बर्फ से ढके नोवाया गुटा क्रॉसिंग पर बसों से कैदियों को सौंपा गया।\n\nदोनों पक्षों के आंकड़ों के अनुसार दो दिन में कुल 2,000 कैदी बदले गए, हर दिन 1,000। यूक्रेनी प्रतिनिधिमंडल के दाविद अराखामिया ने बताया कि साल के अंत से पहले करीब 700 और लोगों के एक और बड़े विनिमय पर प्रारंभिक सहमति बन गई है। दोनों देश कैद में बचे कैदियों की सटीक संख्या सार्वजनिक नहीं करते।",
-   "body_en": "Ukraine and Russia exchanged 1,000 prisoners for a second straight day on Wednesday, part of a swap billed as the war's biggest. Busloads of prisoners were handed over at the snowbound Novaya Guta border crossing between Belarus and Ukraine, under the gaze of US envoys Jared Kushner and Steve Witkoff.\n\nFigures from both sides indicated 2,000 prisoners were swapped in total, 1,000 on each day of the two-day operation. Davyd Arakhamia, part of the Ukrainian delegation, said a preliminary agreement had been reached for another large exchange of approximately 700 people before the end of 2026. Neither side publishes exact figures for prisoners still held.",
-   "source": "The Straits Times",
-   "source_url": "https://www.straitstimes.com/world/europe/us-envoys-arrive-in-belarus-for-second-day-of-major-prisoner-swap",
-   "img": "https://cassette.sphdigital.com.sg/image/straitstimes/46703ea29e5795f4bbbc132ad8d57a22d58eb7254271226fb6d5a3c69e726883?t=og",
-   "tags": [
-    "#RussiaUkraine",
-    "#PrisonerSwap",
-    "#Belarus",
-    "#WorldNews"
-   ],
-   "page": "khabar/2026-12-17-05-duniya-1.html"
-  },
-  {
-   "id": "2026-12-17-05-duniya-2",
-   "cat": "duniya",
-   "title_hi": "ट्रंप बोले पुतिन समझौता चाहते हैं, जेलेंस्की नहीं; G20 में यूक्रेन पर मतभेद गहराए",
-   "title_en": "Trump says Putin wants a deal, Zelenskyy does not, as Ukraine rift deepens at G20",
-   "body_hi": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने मंगलवार को यूक्रेन के राष्ट्रपति वोलोदिमीर जेलेंस्की पर शांति समझौते को ठुकराने का आरोप लगाया और रूस के राष्ट्रपति व्लादिमीर पुतिन के साथ अपने संबंधों का बचाव किया। मियामी में G20 सम्मेलन के समापन संवाददाता सम्मेलन में ट्रंप ने कहा कि उन्हें विश्वास है पुतिन समझौता करना चाहते हैं, लेकिन जेलेंस्की नहीं चाहते।\n\nपुतिन ने सम्मेलन के पहले दिन वीडियो लिंक से संबोधित किया था, जबकि जेलेंस्की को आमंत्रित ही नहीं किया गया था। ट्रंप ने जेलेंस्की से चुनाव कराने की मांग दोहराई और कहा कि वह शांति बनाने के लिए हैं। G20 घोषणा पत्र में यूक्रेन युद्ध का कोई उल्लेख नहीं था।",
-   "body_en": "US President Donald Trump on Tuesday accused Ukraine's Volodymyr Zelenskyy of scorning a peace deal and defended his relationship with Russia's Vladimir Putin. At the closing news conference of the G20 summit in Miami, Trump said he believed Putin wants to make a deal, but Zelenskyy does not.\n\nPutin had addressed the summit by video link on its first day, while Zelenskyy was not invited at all. Trump repeated his push for the Ukrainian leader to hold elections and said he was there to make peace. The G20 summit declaration contained no mention of the Ukraine war.",
+   "title_hi": "आसनसोल कोयला खदान धमाका: मृतक 18, करीब 40 मजदूर अब भी लापता, मैनेजर गिरफ्तार",
+   "title_en": "Asansol coal mine blast: toll at 18, about 40 workers still missing, manager arrested",
+   "body_hi": "पश्चिम बंगाल के आसनसोल के कुल्टी इलाके में चिनाकुड़ी नंबर 3 कोयला खदान में रविवार शाम हुए धमाके के बाद बचाव काम चौथे दिन भी जारी है। अब तक 17 शव बाहर निकाले जा चुके हैं और मृतकों की संख्या 18 बताई गई है, जबकि करीब 40 मजदूर अब भी लापता हैं। खदान के मैनेजर राकेश गराई को गिरफ्तार किया गया है; इससे पहले निजी ऑपरेटर कंपनी के दो लोग भी पकड़े गए थे।\n\nप्रधानमंत्री ने मृतकों के परिजनों के लिए पीएमएनआरएफ से 2 लाख रुपये और घायलों के लिए 50 हजार रुपये की सहायता घोषित की है। राज्य सरकार और कोल इंडिया की ओर से हर मृतक के परिवार को कुल 97 लाख रुपये देने की घोषणा भी हुई है। रात भर चले अभियान में बचाव दल कई बार खदान के अंदर गए और आठ टीमें भूमिगत काम में लगी बताई गई हैं।",
+   "body_en": "Rescue work continued for a fourth day after Sunday evening's explosion at the Chinakuri No. 3 colliery in the Kulti area of Asansol, West Bengal. Seventeen bodies have been recovered so far and the death toll stands at 18, while about 40 workers remain missing. Mine manager Rakesh Garai has been arrested; two people from the private operator company were arrested earlier.\n\nThe Prime Minister has announced Rs 2 lakh from the PMNRF for the next of kin of each deceased worker and Rs 50,000 for the injured. The state government and Coal India together have announced Rs 97 lakh for each bereaved family. Rescue teams made repeated underground visits through the night, with eight teams reported deployed below ground.",
    "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/national/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit-pushes-to-hold-elections-in-ukraine/article71820759.ece",
-   "img": "https://th-i.thgim.com/public/incoming/algbtq/article71820781.ece/alternates/LANDSCAPE_1200/G2__Summit_47783.jpg",
+   "source_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+   "img": "https://th-i.thgim.com/public/incoming/67cx5m/article71825443.ece/alternates/LANDSCAPE_1200/2026-12-16T193145Z_1652455965_RC2S8PA8O80U_RTRMADP_3_INDIA-BLAST-MINE.JPG",
    "tags": [
-    "#Trump",
-    "#G20",
-    "#UkraineWar",
-    "#WorldNews"
+    "#AsansolMine",
+    "#WestBengal",
+    "#CoalMine",
+    "#RescueOperation",
+    "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-17-05-duniya-2.html"
+   "page": "khabar/2026-12-17-09-bharat-1.html"
   },
   {
-   "id": "2026-12-17-05-duniya-3",
+   "id": "2026-12-17-09-bharat-2",
+   "cat": "bharat",
+   "title_hi": "जम्मू-श्रीनगर तीसरी वंदे भारत आज रवाना होगी, दोपहर में जम्मू तवी से झंडी",
+   "title_en": "Third Jammu-Srinagar Vande Bharat to be flagged off from Jammu Tawi at noon today",
+   "body_hi": "जम्मू तवी और श्रीनगर के बीच तीसरी वंदे भारत एक्सप्रेस सेवा आज शुरू होने जा रही है। रेल मंत्री अश्विनी वैष्णव दोपहर में जम्मू रेलवे स्टेशन से उद्घाटन विशेष ट्रेन को झंडी दिखाएंगे; इस मौके पर उपराज्यपाल मनोज सिन्हा और केंद्रीय मंत्री जितेंद्र सिंह भी मौजूद रहेंगे। आठ कोच वाली यह ट्रेन उद्घाटन यात्रा में दोपहर 1 बजे जम्मू तवी से चलकर शाम 5:40 बजे श्रीनगर पहुंचेगी।\n\nरास्ते में ट्रेन उधमपुर के शहीद कैप्टन तुषार महाजन स्टेशन और श्री माता वैष्णो देवी कटरा स्टेशन पर रुकेगी। नियमित सेवा 26407/26408 नंबर से सप्ताह में छह दिन चलेगी, जिसकी अधिसूचना जल्द जारी होने की बात कही गई है। यह सेवा घाटी तक हर मौसम में रेल संपर्क और पर्यटन को और मजबूती देगी।",
+   "body_en": "The third Vande Bharat Express service between Jammu Tawi and Srinagar is set to begin today. Railway Minister Ashwini Vaishnaw will flag off the inaugural special from Jammu railway station at noon, joined by Lieutenant Governor Manoj Sinha and Union Minister Jitendra Singh. The eight-coach train will leave Jammu Tawi at 1 pm on its inaugural run and reach Srinagar at 5:40 pm.\n\nOn the way it will stop at Martyr Captain Tushar Mahajan station in Udhampur and at Shri Mata Vaishno Devi Katra. Regular services will run six days a week as trains 26407 and 26408, with the notification expected soon. The new service strengthens all-weather rail connectivity and tourism links to the Valley.",
+   "source": "Greater Kashmir",
+   "source_url": "https://www.greaterkashmir.com/jammu/vaishnaw-to-flag-off-3rd-vande-bharat-express-service-to-srinagar-from-jammu-today-12916817",
+   "img": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/12/17/vaishnaw-to-flag-off-3rd-vande-bharat-express-service-to-srinagar-from-jammu-today-2026-12-17-08-00-03.jpg",
+   "tags": [
+    "#VandeBharat",
+    "#JammuSrinagar",
+    "#IndianRailways",
+    "#Kashmir",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-17-09-bharat-2.html"
+  },
+  {
+   "id": "2026-12-17-09-bharat-3",
+   "cat": "bharat",
+   "title_hi": "गगनयान की सुरक्षित वापसी की तैयारी: वायुसेना ने पैराशूट सिस्टम का सटीक एयरड्रॉप परीक्षण किया",
+   "title_en": "Gaganyaan homecoming prep: IAF conducts precision airdrop test of crew module parachute system",
+   "body_hi": "भारतीय वायुसेना ने बुधवार को अपने IL-76 विमान से गगनयान क्रू मॉड्यूल रिकवरी पैराशूट सिस्टम का ऊंची सटीकता वाला एयरड्रॉप परीक्षण सफलतापूर्वक किया। यह परीक्षण इसरो और डीआरडीओ के वैज्ञानिकों के साथ मिलकर किया गया और भारत के पहले मानव अंतरिक्ष कार्यक्रम की दिशा में एक और अहम कदम माना जा रहा है।\n\nइससे एक दिन पहले, 15 दिसंबर को मध्य प्रदेश के श्योपुर में नए मुख्य पैराशूट डिजाइन का परीक्षण हुआ था, जिसमें करीब 5.25 टन का प्लेटफॉर्म 2.5 किलोमीटर ऊंचाई से गिराया गया और मुख्य पैराशूट 1 किलोमीटर पर दो चरणों में खुले। इसरो के अनुसार दो-चरण वाली यह व्यवस्था भारत में पहली बार किसी पैराशूट सिस्टम में आजमाई गई है।",
+   "body_en": "The Indian Air Force on Wednesday successfully carried out a high-precision airdrop test of the Gaganyaan crew module recovery parachute system from its IL-76 aircraft. The test, done in coordination with ISRO and DRDO scientists, is another milestone in India's first human spaceflight programme.\n\nA day earlier, on December 15, a redesigned main parachute was validated at Sheopur in Madhya Pradesh, where a platform of about 5.25 tonnes was dropped from 2.5 km and the main parachutes deployed at 1 km through a two-stage reefing process. ISRO says this two-stage configuration was introduced and tested in a parachute system in India for the first time.",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/news/india/iaf-successfully-tests-gaganyaan-crew-module-recovery-parachute-system-in-high-precision-airdrop-14105505.html?utm_source=inshorts&utm_medium=referral&utm_campaign=fullarticle",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/12/20261216125952_Army.jpg",
+   "tags": [
+    "#Gaganyaan",
+    "#ISRO",
+    "#IndianAirForce",
+    "#SpaceMission",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-17-09-bharat-3.html"
+  },
+  {
+   "id": "2026-12-17-09-duniya-1",
    "cat": "duniya",
-   "title_hi": "क्रिसमस से पहले क्यूबा ने 709 कैदियों को राष्ट्रपति क्षमादान दिया",
-   "title_en": "Cuba announces presidential pardons for 709 prisoners ahead of Christmas",
-   "body_hi": "क्यूबा ने क्रिसमस से पहले 709 कैदियों को राष्ट्रपति क्षमादान देने की घोषणा की है। सरकार ने कहा कि यह फैसला पोप लियो XIV को सूचित किया गया है। मंगलवार को मुख्य टेलीविजन समाचार में पढ़े गए संक्षिप्त आधिकारिक बयान में रिहाई की समयसीमा या क्षमादान के योग्य अपराधों के प्रकार स्पष्ट नहीं किए गए।\n\nराज्य मीडिया के अनुसार रिहा होने वालों का चयन अपराधों की प्रकृति, जेल में आचरण, काटी गई सजा की अवधि और स्वास्थ्य के आधार पर किया गया। यह इस साल क्षमादान का तीसरा दौर है। अधिकार समूह सियुदादानिया वाई लिबर्टाड के अनुसार बुधवार सुबह तक कम से कम चार लोग रिहा हो चुके थे।",
-   "body_en": "Cuba has announced presidential pardons for 709 prisoners ahead of Christmas, in a decision the government said it had communicated to Pope Leo XIV. Authorities read a brief official statement during the main television news broadcast on Tuesday, without specifying the timeline for releases or the types of offences that would qualify.\n\nState media said those to be released were selected based on the nature of their offences, their conduct in prison, the time already served and their health. This is the third round of pardons this year, and rights group Ciudadania y Libertad said at least four people had been freed by early Wednesday morning.",
+   "title_hi": "सऊदी अरब के जज़ान बिजली संयंत्र पर हूती हमला, कुछ इलाकों में बिजली गुल",
+   "title_en": "Houthi attack on Saudi power plant in Jazan causes limited outage",
+   "body_hi": "सऊदी अरब के दक्षिणी जज़ान क्षेत्र में एक बिजली संयंत्र पर हूती हमले से कुछ उपभोक्ताओं की बिजली आपूर्ति बाधित हो गई। सऊदी ऊर्जा मंत्रालय के अनुसार हमले में कोई हताहत नहीं हुआ और बिजली बहाल करने का काम जारी है। मुस्लिम वर्ल्ड लीग ने सऊदी अरब पर लगातार हमलों की कड़ी निंदा की है।\n\nइस बीच सऊदी नेतृत्व वाले गठबंधन का कहना है कि पूर्वी प्रांत की ओर दागी गई दो बैलिस्टिक मिसाइलों को हवा में ही नष्ट कर दिया गया। क्षेत्र में तनाव के बीच कच्चे तेल की कीमतों में भी बढ़ोतरी देखी गई; ब्रेंट क्रूड करीब 0.6 प्रतिशत बढ़कर 86.68 डॉलर प्रति बैरल के आसपास पहुंचा।",
+   "body_en": "A Houthi attack on a power plant in Saudi Arabia's southern Jazan region disrupted electricity supplies to a limited number of subscribers. The Saudi energy ministry said there were no casualties and that power was being restored. The Muslim World League strongly condemned the continued attacks on Saudi Arabia.\n\nThe Saudi-led coalition said air defences intercepted and destroyed two ballistic missiles launched towards the Eastern Province. Oil prices also gained amid the regional tension, with Brent crude climbing about 0.6 per cent to around $86.68 a barrel in early trade.",
    "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?update=5253177",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261103__D69F8JF__v2__HighRes__TopshotYemenSaudiUsIsraelIranWar-1797460617.jpg?resize=1920%2C1440",
    "tags": [
-    "#Cuba",
-    "#Christmas",
-    "#Pardon",
+    "#SaudiArabia",
+    "#Houthi",
+    "#Jazan",
+    "#MiddleEast",
     "#WorldNews"
    ],
-   "page": "khabar/2026-12-17-05-duniya-3.html"
+   "page": "khabar/2026-12-17-09-duniya-1.html"
   },
   {
-   "id": "2026-12-17-05-khel-1",
-   "cat": "khel",
-   "title_hi": "रोहित के 179 रन, भारत ने श्रीलंका को 96 रन से हराकर वनडे सीरीज 1-1 से बराबर की",
-   "title_en": "Rohit's 179 powers India to 96-run win over Sri Lanka, ODI series levelled 1-1",
-   "body_hi": "रोहित शर्मा के 122 गेंदों में 179 रन की बदौलत भारत ने बुधवार को बेंगलुरु में 397/8 का स्कोर बनाया और श्रीलंका को 301 रन पर आउट कर दूसरे वनडे में 96 रन से जीत दर्ज की। इसके साथ तीन मैचों की सीरीज 1-1 से बराबर हो गई; श्रीलंका ने पहला मैच विशाखापत्तनम में जीता था।\n\nश्रीलंका एक समय 140/6 पर था, फिर वानिंदु हसरंगा और दुनिथ वेलालागे ने सातवें विकेट के लिए 142 रन जोड़े। साझेदारी 36वें ओवर में टूटने के बाद भारत ने निचले क्रम को जल्दी समेटा और श्रीलंका 39.4 ओवर में 301 पर ऑलआउट हो गया। निर्णायक मैच 19 दिसंबर को अहमदाबाद में होगा।",
-   "body_en": "Rohit Sharma's 179 off 122 balls lifted India to 397/8 in Bengaluru on Wednesday, before India bowled Sri Lanka out for 301 to win the second ODI by 96 runs and level the three-match series 1-1. Sri Lanka had won the opener in Visakhapatnam.\n\nSri Lanka slipped to 140/6 before Wanindu Hasaranga and Dunith Wellalage added 142 runs for the seventh wicket. Once that partnership ended in the 36th over, India wrapped up the tail quickly, bowling Sri Lanka out in 39.4 overs to set up the series decider on December 19 in Ahmedabad.",
-   "source": "Outlook India",
-   "source_url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-2nd-odi-2026-match-report",
-   "img": "https://cf-images.assettype.com/outlookindia/2026-12-16/c0gw0rh1/India.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "id": "2026-12-17-09-duniya-2",
+   "cat": "duniya",
+   "title_hi": "सीरिया में संयुक्त राष्ट्र चौकी पर हमला, 3 नेपाली शांतिरक्षक शहीद; भारत ने की कड़ी निंदा",
+   "title_en": "India condemns attack on UN post in Syria that killed three Nepali peacekeepers",
+   "body_hi": "भारत ने दक्षिणी सीरिया में संयुक्त राष्ट्र शांतिरक्षक चौकी पर हुए हमले की कड़ी निंदा की है, जिसमें नेपाल के तीन शांतिरक्षक मारे गए। विदेश मंत्रालय ने शहीद ब्लू हेलमेट्स को श्रद्धांजलि देते हुए घायलों के जल्द ठीक होने की कामना की और घटना की पूरी जांच की मांग की।\n\nरिपोर्टों के अनुसार माउंट हर्मोन के पास बफर जोन में स्थित यूएनडीओएफ चौकी पर इजरायली तोपखाने का गोला गिरा था। इजरायली सेना ने कहा है कि गोला गलती से संयुक्त राष्ट्र सुविधा पर लगा और मामले की जांच होगी। भारत ने शांतिरक्षकों के खिलाफ अपराधों पर जवाबदेही से जुड़े संयुक्त राष्ट्र सुरक्षा परिषद प्रस्ताव 2589 के पालन पर भी जोर दिया; भारतीय शांतिरक्षक सुरक्षित बताए गए हैं।",
+   "body_en": "India has strongly condemned the attack on a United Nations peacekeeping post in southern Syria that killed three peacekeepers from Nepal. The Ministry of External Affairs paid tribute to the fallen Blue Helmets, wished the injured an early recovery and called for a thorough investigation.\n\nAn Israeli artillery shell reportedly hit the UNDOF post in the buffer zone near Mount Hermon. The Israeli military said the shell inadvertently struck the UN facility and that the incident would be investigated. India also stressed full adherence to UN Security Council Resolution 2589 on accountability for crimes against peacekeepers; Indian peacekeepers are reported safe.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+   "img": "https://th-i.thgim.com/public/incoming/cqxtyp/article71825421.ece/alternates/LANDSCAPE_1200/2026-12-16T182248Z_2072233984_RC229PAKT2EL_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN.JPG",
    "tags": [
-    "#RohitSharma",
+    "#Syria",
+    "#UNPeacekeepers",
+    "#Nepal",
+    "#India",
+    "#WorldNews"
+   ],
+   "page": "khabar/2026-12-17-09-duniya-2.html"
+  },
+  {
+   "id": "2026-12-17-09-duniya-3",
+   "cat": "duniya",
+   "title_hi": "छह दशक की लड़ाई रंग लाई: WHO ने भूटान को मलेरिया-मुक्त घोषित किया",
+   "title_en": "Six decades of effort pay off: WHO certifies Bhutan malaria-free",
+   "body_hi": "विश्व स्वास्थ्य संगठन ने भूटान को मलेरिया-मुक्त प्रमाणित किया है। यह उपलब्धि छह दशक के लगातार राजनीतिक संकल्प, प्रभावी जनस्वास्थ्य उपायों और सीमा-पार सहयोग का परिणाम बताई गई है। भूटान में 1994 में मलेरिया के करीब 40 हजार मामले दर्ज हुए थे, जबकि देश में आखिरी स्थानीय मामला नवंबर 2021 में सामने आया था।\n\nWHO यह प्रमाणन तब देता है जब कोई देश साबित कर दे कि उसके यहां कम से कम तीन लगातार वर्षों से स्थानीय मलेरिया संक्रमण रुका हुआ है और निगरानी व प्रतिक्रिया व्यवस्था मजबूत है। भूटान समेत अब 48 देश और एक क्षेत्र मलेरिया-मुक्त प्रमाणित हो चुके हैं; दक्षिण-पूर्व एशिया क्षेत्र में मालदीव, श्रीलंका और तिमोर-लेस्ते के बाद भूटान चौथा देश है।",
+   "body_en": "The World Health Organization has certified Bhutan as malaria-free, the culmination of six decades of sustained political commitment, effective public health measures and cross-border collaboration. Bhutan reported nearly 40,000 malaria cases at the height of its burden in 1994, while its last indigenous case was recorded in November 2021.\n\nWHO grants this certification when a country proves indigenous transmission has been interrupted nationwide for at least three consecutive years, with strong surveillance and response systems in place. Including Bhutan, 48 countries and one territory are now certified malaria-free; in WHO's South-East Asia Region, Bhutan is the fourth after Maldives, Sri Lanka and Timor-Leste.",
+   "source": "WHO",
+   "source_url": "https://www.who.int/southeastasia/news/detail/16-12-2026-bhutan-certified-malaria-free-by-who",
+   "img": "https://cdn.who.int/media/images/default-source/topics/diseases-and-conditions/malaria/malaria_2026.jpeg?sfvrsn=5229174b_2",
+   "tags": [
+    "#Bhutan",
+    "#MalariaFree",
+    "#WHO",
+    "#PublicHealth",
+    "#WorldNews"
+   ],
+   "page": "khabar/2026-12-17-09-duniya-3.html"
+  },
+  {
+   "id": "2026-12-17-09-khel-1",
+   "cat": "khel",
+   "title_hi": "भारत ने रचा इतिहास: एक ही टीम के खिलाफ 100 वनडे जीतने वाली दुनिया की पहली टीम बनी",
+   "title_en": "India make history: first team ever to win 100 ODIs against a single opponent",
+   "body_hi": "भारत अंतरराष्ट्रीय क्रिकेट में एक ही प्रतिद्वंद्वी के खिलाफ 100 वनडे जीतने वाली दुनिया की पहली टीम बन गया है। यह उपलब्धि बेंगलुरु में श्रीलंका को 96 रन से हराने के साथ मिली, जिससे तीन मैचों की सीरीज 1-1 से बराबर हो गई।\n\nभारत और श्रीलंका के बीच अब तक 173 वनडे हुए हैं, जिनमें भारत ने 100 और श्रीलंका ने 60 मैच जीते हैं; दो मैच टाई रहे और 11 का कोई परिणाम नहीं निकला। इस सूची में पाकिस्तान दूसरे स्थान पर है, जिसने श्रीलंका को 98 बार हराया है, जबकि ऑस्ट्रेलिया ने न्यूजीलैंड के खिलाफ 96 वनडे जीते हैं।",
+   "body_en": "India have become the first team in international cricket to win 100 One-Day Internationals against a single opponent. The landmark came with the 96-run win over Sri Lanka in Bengaluru, which also levelled the three-match series 1-1.\n\nIndia and Sri Lanka have now played 173 ODIs, with India winning 100 and Sri Lanka 60; two matches were tied and 11 produced no result. Pakistan are second on this list with 98 wins over Sri Lanka, while Australia have beaten New Zealand 96 times in ODIs.",
+   "source": "The Times of India",
+   "source_url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/first-team-ever-in-international-cricket-india-create-history-with-96-run-win-over-sri-lanka/articleshow/136806374.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136806374,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "tags": [
+    "#TeamIndia",
     "#INDvsSL",
+    "#ODIRecord",
     "#Cricket",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-17-05-khel-1.html"
+   "page": "khabar/2026-12-17-09-khel-1.html"
   },
   {
-   "id": "2026-12-17-05-khel-2",
+   "id": "2026-12-17-09-khel-2",
    "cat": "khel",
-   "title_hi": "पथिराना IPL इतिहास के सबसे महंगे खिलाड़ी, मुंबई इंडियंस ने 28 करोड़ में खरीदा",
-   "title_en": "Pathirana becomes IPL's most expensive signing as Mumbai Indians bag him for Rs 28 crore",
-   "body_hi": "श्रीलंकाई तेज गेंदबाज मथीशा पथिराना बुधवार को इंडियन प्रीमियर लीग के इतिहास के सबसे महंगे खिलाड़ी बन गए। IPL 2027 मिनी नीलामी में कड़ी बोली के बाद मुंबई इंडियंस ने उन्हें 28 करोड़ रुपये में खरीदा। 23 वर्षीय पथिराना को पिछली बार कोलकाता नाइट राइडर्स ने 18 करोड़ में लिया था और उन्होंने ऋषभ पंत का रिकॉर्ड पीछे छोड़ा।\n\nचेन्नई सुपर किंग्स ने 2 करोड़ से बोली शुरू की थी, लेकिन दिल्ली कैपिटल्स के हटने के बाद मुंबई ने उन्हें अपने नाम किया। हालांकि पथिराना को 18 करोड़ रुपये ही मिलेंगे, क्योंकि विदेशी खिलाड़ियों के पारिश्रमिक पर IPL की यही सीमा है; बाकी 10 करोड़ IPL कल्याण कोष में जाएंगे।",
-   "body_en": "Sri Lankan fast bowler Matheesha Pathirana became the most expensive signing in the history of the Indian Premier League on Wednesday, with Mumbai Indians sealing his services for Rs 28 crore at the IPL 2027 mini auction after an intense bidding war. The 23-year-old, bought by Kolkata Knight Riders for Rs 18 crore last time, surpassed Rishabh Pant's record.\n\nChennai Super Kings opened the bidding at Rs 2 crore, but after Delhi Capitals finally pulled out, Mumbai had their man. Pathirana will however take home only Rs 18 crore, the IPL's cap on overseas players' remuneration for the ongoing cycle, with the remaining Rs 10 crore going to the IPL Welfare Fund.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/sport/cricket/ipl-auction-2027-matheesa-pathirana-mumbai-indians-record-bid-most-expensive/article71821527.ece",
-   "img": "https://th-i.thgim.com/public/incoming/p8zgjn/article71821532.ece/alternates/LANDSCAPE_1200/IMG_TH20-PATHIRANA_2_1_5AFSELEF.jpg",
+   "title_hi": "30 लाख से 19.75 करोड़ तक: सिद्धार्थ जून IPL इतिहास के सबसे महंगे अनकैप्ड खिलाड़ी बने",
+   "title_en": "From Rs 30 lakh to Rs 19.75 crore: Siddharth Joon becomes IPL's most expensive uncapped player",
+   "body_hi": "दिल्ली के 20 वर्षीय विकेटकीपर-बल्लेबाज सिद्धार्थ जून IPL नीलामी इतिहास के सबसे महंगे अनकैप्ड खिलाड़ी बन गए हैं। गोवा में हुई IPL 2027 नीलामी में लखनऊ सुपर जायंट्स ने उन्हें 19.75 करोड़ रुपये में खरीदा, जबकि उनका आधार मूल्य सिर्फ 30 लाख रुपये था।\n\nजून को लेकर दिल्ली कैपिटल्स और लखनऊ के बीच लंबी बोली की जंग चली और कीमत पिछले अनकैप्ड रिकॉर्ड 14.20 करोड़ रुपये से काफी आगे निकल गई। खास बात यह है कि जून ने अब तक दिल्ली के लिए सीनियर स्तर पर रणजी ट्रॉफी, विजय हजारे या सैयद मुश्ताक अली ट्रॉफी में पदार्पण भी नहीं किया है।",
+   "body_en": "Delhi's 20-year-old wicketkeeper-batter Siddharth Joon has become the most expensive uncapped player in IPL auction history. At the IPL 2027 auction in Goa, Lucknow Super Giants bought him for Rs 19.75 crore, even though his base price was just Rs 30 lakh.\n\nDelhi Capitals and Lucknow fought a long bidding battle for Joon, pushing the price well past the previous uncapped record of Rs 14.20 crore. Remarkably, Joon is yet to make his senior debut for Delhi in the Ranji Trophy, Vijay Hazare Trophy or Syed Mushtaq Ali Trophy.",
+   "source": "Sportstar",
+   "source_url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/who-is-siddharth-joon-most-expensive-uncapped-player-ipl-auction-dpl-young-indian-player/article71821943.ece",
+   "img": "https://ss-i.thgim.com/public/incoming/t82416/article71821947.ece/alternates/LANDSCAPE_1200/snapgram.io_tsatw4s5gxkq.jpg",
    "tags": [
-    "#IPL2027",
-    "#Pathirana",
-    "#MumbaiIndians",
+    "#SiddharthJoon",
+    "#IPLAuction",
+    "#LSG",
+    "#Cricket",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-17-05-khel-2.html"
+   "page": "khabar/2026-12-17-09-khel-2.html"
   },
   {
-   "id": "2026-12-17-05-vyapar-1",
+   "id": "2026-12-17-09-vyapar-1",
    "cat": "vyapar",
-   "title_hi": "सेंसेक्स 923 अंक गिरा, निफ्टी 25,667 पर बंद; बैंक और IT शेयरों में भारी बिकवाली",
-   "title_en": "Sensex plunges 923 points, Nifty closes at 25,667 as banks and IT drag",
-   "body_hi": "भारतीय शेयर बाजार बुधवार 16 दिसंबर को तेज गिरावट के साथ बंद हुए, क्योंकि बैंकिंग, वित्तीय सेवाओं, ऑटो और IT शेयरों में भारी बिकवाली हुई। बीएसई सेंसेक्स 922.59 अंक यानी 1.09 प्रतिशत गिरकर 83,537.32 पर बंद हुआ, जबकि एनएसई निफ्टी50 233.90 अंक यानी 0.90 प्रतिशत गिरकर 25,666.70 पर रहा।\n\nनिफ्टी मिडकैप 100 में 0.78 प्रतिशत और स्मॉलकैप 100 में 0.84 प्रतिशत की गिरावट आई। निफ्टी PSU बैंक सूचकांक 3 प्रतिशत से अधिक गिरकर सबसे खराब रहा, जबकि निफ्टी FMCG एकमात्र क्षेत्रीय बढ़त वाला सूचकांक रहा। निवेशक भारत-EU व्यापार समझौते, कच्चे तेल की कीमतों और संस्थागत प्रवाह पर भी नजर रखे हुए थे।",
-   "body_en": "Indian equity benchmarks ended sharply lower on Wednesday, December 16, as heavy selling in banking, financial services, auto and IT stocks weighed on sentiment. The BSE Sensex plunged 922.59 points, or 1.09 per cent, to settle at 83,537.32, while the NSE Nifty50 declined 233.90 points, or 0.90 per cent, to close at 25,666.70.\n\nThe Nifty MidCap 100 fell 0.78 per cent and the Nifty SmallCap 100 slipped 0.84 per cent. The Nifty PSU Bank index was the worst-performing sectoral gauge, tumbling over 3 per cent, while Nifty FMCG was the sole sectoral gainer. Investors also tracked the India-EU trade agreement, crude oil prices and institutional flows.",
-   "source": "ABP Live",
-   "source_url": "https://news.abplive.com/business/mutual-funds/share-markets-december-16-sensex-nifty50-stock-market-today-1880429/amp",
-   "img": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/04/30/0cca25c72b8159b846eccdcf9e1b036117775204926131379_original.jpg",
+   "title_hi": "गिफ्ट निफ्टी के संकेत कमजोर शुरुआत के, एशियाई बाजारों में तेजी के बावजूद सतर्कता",
+   "title_en": "GIFT Nifty signals a weak start despite gains in Asian markets",
+   "body_hi": "गुरुवार को भारतीय शेयर बाजार की शुरुआत कमजोर रहने के संकेत मिले हैं। गिफ्ट निफ्टी करीब 99 अंक गिरकर 25,629 के आसपास कारोबार कर रहा था, जिससे निफ्टी के गैप-डाउन खुलने का अनुमान लगाया गया। पश्चिम एशिया में टैंकरों पर हमलों से आपूर्ति की चिंता बढ़ने के बीच ब्रेंट क्रूड करीब 0.62 प्रतिशत बढ़कर 86.97 डॉलर प्रति बैरल पर पहुंच गया।\n\nदूसरी ओर एशिया-प्रशांत बाजारों में शुरुआती कारोबार में तेजी रही; जापान का निक्केई 2.13 प्रतिशत और दक्षिण कोरिया का कोस्पी 2.14 प्रतिशत ऊपर रहा। इससे पहले अमेरिकी बाजार भी बढ़त के साथ बंद हुए थे, जहां डाउ जोंस 0.43 प्रतिशत, एसएंडपी 500 1.17 प्रतिशत और नैसडैक 1.48 प्रतिशत चढ़ा था।",
+   "body_en": "Indian equities looked set for a weak start on Thursday, with GIFT Nifty quoted around 25,629, down 99 points, indicating a gap-down open for the Nifty. Brent crude rose about 0.62 per cent to $86.97 a barrel as attacks on tankers in West Asia renewed supply concerns.\n\nAsia-Pacific markets, meanwhile, rose in early trade, with Japan's Nikkei 225 up 2.13 per cent and South Korea's Kospi up 2.14 per cent. US markets had also settled higher overnight, with the Dow Jones up 0.43 per cent, the S&P 500 up 1.17 per cent and the Nasdaq up 1.48 per cent.",
+   "source": "Business Standard",
+   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/29/thumb/fitandfill/1200X628/1795924444-075.jpg",
    "tags": [
+    "#StockMarket",
+    "#GiftNifty",
     "#Sensex",
     "#Nifty",
-    "#StockMarket",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-17-05-vyapar-1.html"
+   "page": "khabar/2026-12-17-09-vyapar-1.html"
   },
   {
-   "id": "2026-12-17-05-vyapar-2",
+   "id": "2026-12-17-09-vyapar-2",
    "cat": "vyapar",
-   "title_hi": "भारत-EU मुक्त व्यापार समझौते पर हस्ताक्षर, मोदी बोले यह ऐतिहासिक मोड़",
-   "title_en": "India and EU sign free trade agreement, Modi calls it a historic turning point",
-   "body_hi": "करीब दो दशक पहले शुरू हुई व्यापार वार्ताओं के बाद भारत और यूरोपीय संघ ने बुधवार को प्रधानमंत्री नरेंद्र मोदी की ब्रुसेल्स यात्रा के दौरान मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए। मोदी ने इसे भारत-EU संबंधों में ऐतिहासिक मोड़ बताया, जबकि यूरोपीय आयोग की अध्यक्ष उर्सुला वॉन डेर लेयेन ने इसे सभी सौदों की जननी कहा। यह समझौता करीब दो अरब लोगों और वैश्विक GDP के एक चौथाई हिस्से को जोड़ेगा।\n\nवाणिज्य मंत्री पीयूष गोयल और EU व्यापार आयुक्त मारोश शेफचोविच ने मोदी, वॉन डेर लेयेन और यूरोपीय परिषद के अध्यक्ष एंटोनियो कोस्टा की मौजूदगी में हस्ताक्षर किए। सरकार के अनुसार EU को भारतीय निर्यात के व्यापार मूल्य का 90.7 प्रतिशत हिस्सा शुल्क-मुक्त होगा। वाणिज्य सचिव राजेश अग्रवाल ने कहा कि पुष्टि प्रक्रिया में कम से कम तीन से चार महीने लग सकते हैं।",
-   "body_en": "About two decades after they launched trade talks, India and the European Union signed a Free Trade Agreement during Prime Minister Narendra Modi's visit to Brussels on Wednesday. Modi described it as a historic turning point in India-EU relations and European Commission President Ursula von der Leyen called it the mother of all deals; it will bring together about two billion people and a quarter of global GDP.\n\nCommerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic signed the deal in the presence of Modi, von der Leyen and European Council President Antonio Costa. According to the government, 90.7 per cent of the trade value of Indian exports to the EU would be tariff-free. Commerce Secretary Rajesh Agrawal said ratification could take three to four months at least.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
-   "img": "https://th-i.thgim.com/public/incoming/ze6a9u/article71824322.ece/alternates/LANDSCAPE_1200/20261216779L.jpg",
+   "title_hi": "कार्ल्सबर्ग इंडिया का 3,673 करोड़ का IPO आज खुला, एंकर निवेशकों से 1,102 करोड़ जुटाए",
+   "title_en": "Carlsberg India's Rs 3,673 crore IPO opens today after raising Rs 1,102 crore from anchors",
+   "body_hi": "डेनमार्क की कार्ल्सबर्ग समूह की भारतीय इकाई कार्ल्सबर्ग इंडिया का करीब 3,673 करोड़ रुपये का IPO आज, 17 दिसंबर से अभिदान के लिए खुल गया है। यह निर्गम 21 दिसंबर को बंद होगा और इसका मूल्य दायरा 404 से 425 रुपये प्रति शेयर तय किया गया है।\n\nIPO खुलने से पहले कंपनी ने 98 एंकर निवेशकों को 425 रुपये प्रति शेयर के भाव पर 2.59 करोड़ शेयर आवंटित कर करीब 1,102 करोड़ रुपये जुटाए, जिनमें ब्लैकरॉक, गोल्डमैन सैक्स, मॉर्गन स्टैनली और अबू धाबी इन्वेस्टमेंट अथॉरिटी जैसे नाम शामिल रहे। यह IPO पूरी तरह बिक्री पेशकश है, जिसमें प्रमोटर साउथ एशियन ब्रुअरीज 8.64 करोड़ तक शेयर बेचेगी; शेयरों की सूचीबद्धता 24 दिसंबर को प्रस्तावित है।",
+   "body_en": "Carlsberg India, the Indian arm of Danish brewing major Carlsberg Group, opened its roughly Rs 3,673 crore IPO for subscription today, December 17. The issue closes on December 21, with a price band of Rs 404 to Rs 425 per share.\n\nAhead of the opening, the company allotted 2.59 crore shares to 98 anchor investors at Rs 425 apiece, raising about Rs 1,102 crore; the anchor book included names such as BlackRock, Goldman Sachs, Morgan Stanley and the Abu Dhabi Investment Authority. The IPO is entirely an offer for sale of up to 8.64 crore shares by promoter South Asian Breweries, with listing proposed on December 24.",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/markets/carlsberg-india-raises-1102-cr-from-anchor-investors-3673-cr-ipo-opens-on-dec-17/article71824386.ece",
+   "img": "https://bl-i.thgim.com/public/incoming/k5czcl/article71817596.ece/alternates/LANDSCAPE_1200/Retail-participGPVGC8SL9.4.jpg.jpg",
    "tags": [
-    "#IndiaEU",
-    "#FTA",
-    "#TradeDeal",
+    "#CarlsbergIPO",
+    "#IPO",
+    "#StockMarket",
+    "#BusinessNews",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-17-05-vyapar-2.html"
+   "page": "khabar/2026-12-17-09-vyapar-2.html"
   }
  ]
 }
