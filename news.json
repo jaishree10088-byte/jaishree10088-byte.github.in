@@ -1,186 +1,186 @@
 {
- "edition": "शनिवार, 19 दिसंबर 2026 — दोपहर 1 बजे",
- "updated_at": "2026-12-19T13:00:00+05:30",
+ "edition": "शनिवार, 19 दिसंबर 2026 — शाम 5 बजे",
+ "updated_at": "2026-12-19T17:00:00+05:30",
  "stories": [
   {
-   "body_en": "The Unique Identification Authority of India (UIDAI) has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals. The exercise is meant to keep the Aadhaar database accurate and prevent identity fraud, including misuse of credentials to claim welfare benefits or other services. The deactivated numbers will never be assigned to anyone else.\n\nUIDAI collected the data from several sources, including the Registrar General of India, state governments and Union Territories, the Public Distribution System, major banks and the National Social Assistance Programme. It has also enabled a 'Reporting of Death of a Family Member' facility on the myAadhaar portal, so families need not visit a physical centre. After obtaining a death certificate, an authenticated family member can submit the deceased person's Aadhaar number and Death Registration Number online.",
-   "body_hi": "भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) ने मृत व्यक्तियों के 3 करोड़ से ज़्यादा आधार नंबर बंद कर दिए हैं। यह कदम आधार डेटाबेस को सही और भरोसेमंद बनाए रखने और पहचान के दुरुपयोग को रोकने के लिए उठाया गया है। बंद किए गए नंबर किसी दूसरे व्यक्ति को कभी नहीं दिए जाएंगे, ताकि मृतक के नाम पर सरकारी योजनाओं या अन्य सेवाओं का गलत लाभ न उठाया जा सके।\n\nUIDAI ने यह जानकारी भारत के महापंजीयक, राज्य सरकारों, सार्वजनिक वितरण प्रणाली, बड़े बैंकों और राष्ट्रीय सामाजिक सहायता कार्यक्रम जैसे कई स्रोतों से जुटाई है। साथ ही myAadhaar पोर्टल पर परिवार के सदस्य की मृत्यु की रिपोर्ट करने की सुविधा भी शुरू की गई है, जिसके लिए किसी आधार केंद्र जाने की ज़रूरत नहीं है। मृत्यु प्रमाण पत्र मिलने के बाद परिवार का सदस्य मृतक का आधार नंबर और मृत्यु पंजीकरण संख्या दर्ज करके ऑनलाइन रिपोर्ट कर सकता है।",
+   "body_en": "A Delhi court on Saturday directed police to register an FIR against Congress leader Sonia Gandhi over allegations that her name appeared in the electoral roll in 1980, nearly three years before she acquired Indian citizenship on April 30, 1983. The court said the complaint disclosed prima facie cognisable offences and criticised Delhi Police for not acting earlier.\n\nAdditional Chief Judicial Magistrate Vinod Joshi of the Rouse Avenue Courts directed the SHO of Tughlaq Road police station to register the FIR, investigate as per law and file a compliance report by December 22. Police inquiry records cited in court confirmed entries in the 1980 and 1983 rolls. The allegations remain under investigation and are not proven.",
+   "body_hi": "दिल्ली की एक अदालत ने शनिवार को कांग्रेस नेता सोनिया गांधी के खिलाफ FIR दर्ज करने का निर्देश दिया। मामला इस आरोप से जुड़ा है कि 1980 में उनका नाम मतदाता सूची में शामिल था, जबकि उन्हें भारतीय नागरिकता 30 अप्रैल 1983 को मिली थी। अदालत ने कहा कि शिकायत में संज्ञेय अपराध के प्रथम दृष्टया तत्व दिखते हैं और पुलिस की निष्क्रियता पर भी सवाल उठाया।\n\nराउज एवेन्यू कोर्ट के अतिरिक्त मुख्य न्यायिक मजिस्ट्रेट विनोद जोशी ने तुगलक रोड थाने के SHO को FIR दर्ज कर कानून के अनुसार जांच करने और 22 दिसंबर तक अनुपालन रिपोर्ट पेश करने को कहा है। पुलिस जांच में 1980 और 1983 की मतदाता सूचियों में नाम होने की पुष्टि का उल्लेख है। ये आरोप अभी जांच के अधीन हैं और सिद्ध नहीं हुए हैं।",
    "cat": "bharat",
-   "id": "2026-12-19-13-bharat-1",
-   "img": "https://th-i.thgim.com/public/incoming/n2hhvq/article71834176.ece/alternates/LANDSCAPE_1200/Aadhaar.jpeg",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/national/how-can-you-deactivate-the-aadhaar-number-of-a-deceased-family-member/article71834315.ece",
+   "id": "2026-12-19-17-bharat-1",
+   "img": "https://bl-i.thgim.com/public/incoming/15h0mq/article71834844.ece/alternates/LANDSCAPE_1200/PTI12_10_2026_000098B.jpg",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-fraudulent-voter-registration-in-1980/article71834830.ece",
    "tags": [
-    "#Aadhaar",
-    "#UIDAI",
+    "#SoniaGandhi",
+    "#DelhiCourt",
     "#IndiaNews",
     "#TaazaKhabar"
    ],
-   "title_en": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
-   "title_hi": "मृतकों के 3 करोड़ से ज़्यादा आधार नंबर बंद, UIDAI ने शुरू की ऑनलाइन रिपोर्ट सुविधा",
-   "page": "khabar/2026-12-19-13-bharat-1.html"
+   "title_en": "Delhi court orders FIR against Sonia Gandhi over 1980 electoral roll entry",
+   "title_hi": "सोनिया गांधी के खिलाफ FIR दर्ज करने का दिल्ली कोर्ट का आदेश, 1980 की मतदाता सूची का मामला",
+   "page": "khabar/2026-12-19-17-bharat-1.html"
   },
   {
-   "body_en": "The National Commission for Protection of Child Rights (NCPCR) has released draft guidelines on children's use of social media and gaming platforms. It proposes that autoplay, algorithmic feeds and recommendation engines stay switched off by default for all users below 18, with neither children nor parents able to turn them back on. Notifications would be muted during quiet hours from 10 p.m. to 7 a.m. and during school hours.\n\nThe draft divides children into two bands, 13–15 and 16–17 years. For those below 16, it recommends disabling infinite scrolling, livestreaming, video calls and AI chatbots or companions altogether, while accounts for children under 13 would need verifiable parental consent and full parental visibility. The commission has invited public and stakeholder comments on the draft until January 20, 2027.",
-   "body_hi": "राष्ट्रीय बाल अधिकार संरक्षण आयोग (NCPCR) ने बच्चों के सोशल मीडिया और गेमिंग प्लेटफॉर्म इस्तेमाल पर मसौदा दिशानिर्देश जारी किए हैं। प्रस्ताव है कि 18 साल से कम उम्र के सभी उपयोगकर्ताओं के लिए ऑटोप्ले, एल्गोरिदम वाली फीड और रिकमेंडेशन इंजन डिफ़ॉल्ट रूप से बंद रहें और इन्हें बच्चे या माता-पिता भी चालू न कर सकें। रात 10 बजे से सुबह 7 बजे तक और स्कूल के घंटों में नोटिफिकेशन भी बंद रखने का सुझाव है।\n\nमसौदे में बच्चों को 13–15 और 16–17 साल के दो वर्गों में बांटा गया है। 16 साल से कम उम्र के बच्चों के लिए अनंत स्क्रॉलिंग, लाइवस्ट्रीमिंग, वीडियो कॉल और AI चैटबॉट या साथी पूरी तरह बंद करने का प्रस्ताव है, जबकि 13 साल से कम उम्र के खाते केवल माता-पिता की सत्यापित सहमति से बन सकेंगे। आयोग ने इस मसौदे पर 20 जनवरी 2027 तक जनता और हितधारकों से टिप्पणियां मांगी हैं।",
+   "body_en": "A Delhi court on Saturday granted former JNU student Umar Khalid four days of interim bail, from December 22 to December 26, to be with his ailing mother ahead of her heart procedure scheduled at a private hospital on December 23. Khalid had sought relief from December 22 to January 4, but the Karkardooma court allowed four days and directed him to surrender on December 26.\n\nKhalid has been in judicial custody in Tihar Jail since his arrest in September 2020 in the case alleging a larger conspiracy linked to the February 2020 north-east Delhi riots. His regular bail pleas have been rejected earlier, and his latest challenge is pending before the Supreme Court. A detailed order is awaited.",
+   "body_hi": "दिल्ली की कड़कड़डूमा अदालत ने शनिवार को पूर्व JNU छात्र उमर खालिद को चार दिन की अंतरिम जमानत दी। वह 22 से 26 दिसंबर तक अपनी बीमार मां के पास रह सकेंगे, जिनकी हृदय संबंधी प्रक्रिया 23 दिसंबर को एक निजी अस्पताल में तय है। खालिद ने 22 दिसंबर से 4 जनवरी तक राहत मांगी थी, लेकिन अदालत ने चार दिन की ही अनुमति दी और 26 दिसंबर को आत्मसमर्पण का निर्देश दिया।\n\nखालिद सितंबर 2020 से न्यायिक हिरासत में तिहाड़ जेल में हैं और फरवरी 2020 के उत्तर-पूर्वी दिल्ली दंगों से जुड़ी कथित बड़ी साजिश के मामले में आरोपी हैं। उनकी नियमित जमानत याचिकाएं पहले खारिज हो चुकी हैं और नवीनतम चुनौती सुप्रीम कोर्ट में लंबित है। विस्तृत आदेश का इंतजार है।",
    "cat": "bharat",
-   "id": "2026-12-19-13-bharat-2",
-   "img": "https://th-i.thgim.com/public/incoming/3nc2cw/article71834395.ece/alternates/LANDSCAPE_1200/vbk-social%20media%20children%20india-iStock-1395154390.jpg",
+   "id": "2026-12-19-17-bharat-2",
+   "img": "https://th-i.thgim.com/public/incoming/zftzck/article71834730.ece/alternates/LANDSCAPE_1200/Opposition-to-dGHAGHE678.4.jpg.jpg",
    "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+   "source_url": "https://www.thehindu.com/news/cities/Delhi/2020-delhi-riots-court-grants-4-days-interim-bail-to-umar-khalid-to-meet-ailing-mother/article71834677.ece",
    "tags": [
-    "#NCPCR",
-    "#ChildSafety",
-    "#SocialMedia",
+    "#UmarKhalid",
+    "#DelhiCourt",
+    "#IndiaNews",
     "#TaazaKhabar"
    ],
-   "title_en": "NCPCR draft proposes switching off autoplay and AI chatbots for children on social media",
-   "title_hi": "बच्चों के सोशल मीडिया पर सख्त नियमों का मसौदा: ऑटोप्ले बंद, AI चैटबॉट पर रोक का प्रस्ताव",
-   "page": "khabar/2026-12-19-13-bharat-2.html"
+   "title_en": "Umar Khalid gets four-day interim bail to be with mother ahead of heart procedure",
+   "title_hi": "उमर खालिद को मां की हृदय प्रक्रिया के लिए 4 दिन की अंतरिम जमानत, 22 से 26 दिसंबर तक रिहाई",
+   "page": "khabar/2026-12-19-17-bharat-2.html"
   },
   {
-   "body_en": "The Brihanmumbai Municipal Corporation (BMC) has imposed strict restrictions on the use of drinking water for construction activities, cement-concrete road works, gardening and vehicle washing across Mumbai. The restrictions will remain in force until the onset of the next monsoon. The civic body said non-potable water or treated wastewater must be used for these activities and warned of strict action against violators.\n\nThe decision comes amid fears of a possible water shortage in the coming months. Maharashtra's Water Resources Department has forecast below-average rainfall due to the potential impact of El Niño and the Indian Ocean Dipole, and has directed local bodies to plan water availability until August 31, 2027. A 10 per cent water cut has already been in effect across Mumbai and its suburbs since May 15, 2026.",
-   "body_hi": "मुंबई महानगरपालिका (BMC) ने शहर में निर्माण कार्यों, सीमेंट-कंक्रीट सड़क कार्यों, बागवानी और गाड़ी धुलाई के लिए पीने के पानी के इस्तेमाल पर सख्त रोक लगा दी है। यह पाबंदी अगले मानसून के आने तक लागू रहेगी। निगम ने कहा है कि इन कामों के लिए गैर-पीने योग्य पानी या उपचारित गंदा पानी ही इस्तेमाल करना होगा और नियम तोड़ने वालों पर सख्त कार्रवाई होगी।\n\nयह फैसला आने वाले महीनों में पानी की संभावित कमी की आशंका को देखते हुए लिया गया है। महाराष्ट्र सरकार के जल संसाधन विभाग ने अल नीनो और हिंद महासागर द्विध्रुव के असर से सामान्य से कम बारिश का अनुमान लगाया है और स्थानीय निकायों को 31 अगस्त 2027 तक पानी की उपलब्धता की योजना बनाने को कहा है। मुंबई और उपनगरों में 15 मई 2026 से पहले से ही 10 प्रतिशत पानी कटौती लागू है।",
+   "body_en": "Amid a heavy rush at Kerala's Sabarimala temple, pilgrims without a virtual queue or spot booking are being stopped from proceeding to the shrine. A traffic snarl of about 28 kilometres between Perunad and Nilakkal left thousands stranded for hours, and the 2,000 spot-booking slots at Erumeli were exhausted on Saturday morning with no additional passes issued for the day.\n\nUnder the High Court's direction, daily entry is capped at 90,000 pilgrims — 71,000 through the virtual queue and 19,000 through spot booking. The Mandala Puja is scheduled for December 27, with bookings open until December 25. Authorities have appealed to devotees not to travel without a confirmed booking.",
+   "body_hi": "केरल के सबरिमाला मंदिर में श्रद्धालुओं की भारी भीड़ के बीच बिना वर्चुअल क्यू या स्पॉट बुकिंग वाले भक्तों को आगे जाने से रोका जा रहा है। पेरुनाड से निलक्कल के बीच करीब 28 किलोमीटर लंबा जाम लगा, जिससे हजारों श्रद्धालु घंटों फंसे रहे। एरुमेली में 2,000 स्पॉट बुकिंग स्लॉट शनिवार सुबह ही खत्म हो गए और उस दिन के लिए अतिरिक्त पास नहीं दिए गए।\n\nहाई कोर्ट के निर्देश के अनुसार रोज़ अधिकतम 90,000 श्रद्धालुओं को दर्शन की अनुमति है — 71,000 वर्चुअल क्यू से और 19,000 स्पॉट बुकिंग से। मंडला पूजा 27 दिसंबर को है और बुकिंग 25 दिसंबर तक खुली बताई गई है। अधिकारियों ने श्रद्धालुओं से पक्की बुकिंग के बिना यात्रा न करने की अपील की है।",
    "cat": "bharat",
-   "id": "2026-12-19-13-bharat-3",
-   "img": "https://th-i.thgim.com/public/incoming/3yw81d/article71832752.ece/alternates/LANDSCAPE_1200/2026-12-18T073225Z_1125617411_RC24APASL30R_RTRMADP_3_INDIA-DAILYLIFE.JPG",
+   "id": "2026-12-19-17-bharat-3",
+   "img": "https://img.onmanorama.com/content/dam/mm/en/archive/kerala/top-news/images/2026/12/19/sabarimala-pilgrims.jpg",
+   "source": "Onmanorama",
+   "source_url": "https://www.onmanorama.com/news/kerala/2026/12/19/sabarimala-pilgrims-stranded-for-hours-traffic-jam-spot-booking-slots-exhausted.html",
+   "tags": [
+    "#Sabarimala",
+    "#Kerala",
+    "#IndiaNews",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Sabarimala rush: unbooked pilgrims turned back, daily cap fixed at 90,000",
+   "title_hi": "सबरिमाला में भारी भीड़, बिना बुकिंग वाले श्रद्धालुओं को रोका गया; रोज़ 90,000 की सीमा तय",
+   "page": "khabar/2026-12-19-17-bharat-3.html"
+  },
+  {
+   "body_en": "The European Union on Friday opened the remaining areas of accession negotiations with Ukraine and Moldova, meaning all six negotiating clusters are now formally open for both countries. The step is a significant milestone towards membership, but the process still involves lengthy reforms, benchmarks and political decisions by EU capitals.\n\nEU Enlargement Commissioner Marta Kos said she hoped to agree interim benchmarks with Ukraine early next year, paving the way to start closing negotiating chapters in 2027. She said Moldova remained on track to join in 2028, while no completion date has been set for Ukraine.",
+   "body_hi": "यूरोपीय संघ ने शुक्रवार को यूक्रेन और मोल्दोवा के साथ सदस्यता वार्ता के बचे हुए क्षेत्र भी खोल दिए। इसके साथ दोनों देशों के सभी छह वार्ता क्लस्टर औपचारिक रूप से खुल गए हैं, जो EU सदस्यता की दिशा में एक महत्वपूर्ण पड़ाव माना जा रहा है। हालांकि सदस्यता की प्रक्रिया में अभी लंबे सुधार, बेंचमार्क और सदस्य देशों के राजनीतिक फैसले बाकी हैं।\n\nEU की विस्तार आयुक्त मार्ता कोस ने कहा कि अगले साल की शुरुआत में यूक्रेन के साथ अंतरिम बेंचमार्क तय करने की उम्मीद है, जिससे 2027 में अध्याय बंद करने की प्रक्रिया शुरू हो सके। मोल्दोवा के बारे में उन्होंने कहा कि वह 2028 तक सदस्यता के रास्ते पर है। यूक्रेन के लिए कोई अंतिम तारीख तय नहीं की गई है।",
+   "cat": "duniya",
+   "id": "2026-12-19-17-duniya-1",
+   "img": "https://th-i.thgim.com/public/incoming/55e7qw/article71832548.ece/alternates/LANDSCAPE_1200/2026-12-14T072635Z_616895557_RC2J7PA1ZZWS_RTRMADP_3_EU-FOREIGN.JPG",
    "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/cities/mumbai/bmc-bans-use-of-drinking-water-for-construction-vehicle-washing-and-gardening-amid-water-shortage-concerns/article71832542.ece",
+   "source_url": "https://www.thehindu.com/news/international/ukraine-moldova-take-new-step-in-eu-accession-bids/article71832515.ece",
    "tags": [
-    "#Mumbai",
-    "#BMC",
-    "#WaterCrisis",
-    "#TaazaKhabar"
+    "#Ukraine",
+    "#EuropeanUnion",
+    "#Moldova",
+    "#WorldNews"
    ],
-   "title_en": "Mumbai bans use of drinking water for construction and vehicle washing till next monsoon",
-   "title_hi": "मुंबई में अगले मानसून तक निर्माण और गाड़ी धुलाई में पीने के पानी पर रोक",
-   "page": "khabar/2026-12-19-13-bharat-3.html"
+   "title_en": "EU opens all six accession clusters for Ukraine and Moldova",
+   "title_hi": "यूक्रेन और मोल्दोवा के लिए EU सदस्यता वार्ता के सभी 6 क्लस्टर खुले, सदस्यता अभी दूर",
+   "page": "khabar/2026-12-19-17-duniya-1.html"
   },
   {
-   "body_en": "A magnitude 7.2 earthquake struck off the eastern coast of Japan's northern island of Hokkaido on Friday night. According to the Japan Meteorological Agency, the quake hit at 9.55 p.m. local time at a depth of about 40 kilometres. There was no tsunami danger and no reports of casualties or damage.\n\nAuthorities have since issued a special advisory warning of an increased risk of earthquakes of magnitude 8.0 or stronger along the Pacific ocean's northern trenches. Officials said the probability of such a major quake within a week, normally around 0.1 per cent, has risen to around 1 per cent. Residents in seven prefectures from Chiba, next to Tokyo, to Hokkaido have been asked to stay ready to evacuate quickly and maintain emergency supplies.",
-   "body_hi": "जापान के उत्तरी द्वीप होक्काइडो के पूर्वी तट के पास शुक्रवार रात 7.2 तीव्रता का शक्तिशाली भूकंप आया। जापान मौसम विज्ञान एजेंसी के अनुसार झटका स्थानीय समय रात 9 बजकर 55 मिनट पर करीब 40 किलोमीटर गहराई में आया। सुनामी का कोई खतरा नहीं बताया गया और नुकसान या हताहतों की कोई रिपोर्ट नहीं मिली।\n\nभूकंप के बाद अधिकारियों ने प्रशांत महासागर की उत्तरी खाइयों के साथ 8.0 या उससे अधिक तीव्रता के भूकंप के बढ़े हुए खतरे की विशेष चेतावनी जारी की है। अधिकारियों ने कहा कि सामान्य समय में एक सप्ताह के भीतर ऐसे बड़े भूकंप की संभावना करीब 0.1 प्रतिशत होती है, जो अब बढ़कर करीब 1 प्रतिशत हो गई है। टोक्यो के पास चिबा से होक्काइडो तक सात प्रान्तों के लोगों को तुरंत निकासी के लिए तैयार रहने और आपातकालीन सामान रखने को कहा गया है।",
+   "body_en": "The death toll from a mudslide in Huancavelica in Peru's Andes has risen to 21, with 11 people still listed as missing. Officials said the torrent of mud and rocks that swept through the Ascension district on Wednesday night destroyed about 40 houses and damaged 48 more, while about 350 people have been moved to shelters in schools.\n\nThe mudslide followed the breaking of a water channel after several days of heavy rain and hailstorms. A 2018 technical report had warned of a very high landslide risk in the area. Peru is under a nationwide state of emergency to address the effects of the El Nino weather phenomenon.",
+   "body_hi": "पेरू के एंडीज क्षेत्र के हुआंकावेलिका में आए कीचड़-भूस्खलन में मरने वालों की संख्या बढ़कर 21 हो गई है, जबकि 11 लोग अब भी लापता बताए जा रहे हैं। अधिकारियों के अनुसार बुधवार रात असेंशन जिले में कीचड़ और चट्टानों के सैलाब से करीब 40 घर नष्ट हो गए और 48 घर क्षतिग्रस्त हुए। करीब 350 लोगों को स्कूलों में बने आश्रयों में रखा गया है।\n\nबताया गया है कि कई दिनों की भारी बारिश और ओलावृष्टि के बाद एक जल-नहर टूट गई, जिससे यह हादसा हुआ। 2018 की एक तकनीकी रिपोर्ट में इस क्षेत्र में भूस्खलन के बहुत ऊंचे खतरे की चेतावनी दी गई थी। पेरू इस समय अल नीनो के प्रभावों से निपटने के लिए राष्ट्रव्यापी आपात स्थिति में है।",
    "cat": "duniya",
-   "id": "2026-12-19-13-duniya-1",
-   "img": "https://dam.mediacorp.sg/image/upload/s--jmeMJ9eS--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/19/ap26352598947505.jpg?itok=d0UEpXyN",
-   "source": "Channel NewsAsia",
-   "source_url": "https://www.channelnewsasia.com/east-asia/japan-earthquake-hokkaido-warning-advisory-6726611",
+   "id": "2026-12-19-17-duniya-2",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261218__E2YQ4HW__v1__HighRes__PeruMudslideAftermath-1797638614.jpg?resize=1920%2C1440",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
    "tags": [
-    "#JapanEarthquake",
-    "#Hokkaido",
-    "#WorldNews",
-    "#TaazaKhabar"
+    "#Peru",
+    "#Landslide",
+    "#ElNino",
+    "#WorldNews"
    ],
-   "title_en": "Japan warns of possible major quake after magnitude 7.2 tremor off Hokkaido",
-   "title_hi": "जापान के होक्काइडो के पास 7.2 तीव्रता का भूकंप, बड़े झटके की चेतावनी जारी",
-   "page": "khabar/2026-12-19-13-duniya-1.html"
+   "title_en": "Death toll from Peru Andes mudslide rises to 21, 11 still missing",
+   "title_hi": "पेरू के एंडीज में भूस्खलन से मरने वालों की संख्या 21 हुई, 11 अब भी लापता",
+   "page": "khabar/2026-12-19-17-duniya-2.html"
   },
   {
-   "body_en": "US President Donald Trump has tied the future of American troops in South Korea to Washington's trade deficit with Seoul. Ahead of his summit with South Korean President Lee Jae Myung at Mar-a-Lago in Florida, Trump said the US could not allow a $90 billion trade deficit while also paying for South Korea's military, adding that if no deal is worked out, American forces will have to leave.\n\nAround 28,500 American troops are stationed in South Korea. Under a five-year agreement signed in 2024, Seoul agreed to pay 1.52 trillion won (about $1.13 billion) this year toward the cost of hosting US forces. Lee said South Korea is increasing its defence spending with the long-term goal of reaching 3.5 per cent of GDP, as Trump has asked.",
-   "body_hi": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प ने दक्षिण कोरिया में तैनात अमेरिकी सेना के भविष्य को वॉशिंगटन के व्यापार घाटे से जोड़ दिया है। फ्लोरिडा के मार-ए-लागो में दक्षिण कोरियाई राष्ट्रपति ली जे-म्युंग से मुलाकात से पहले ट्रम्प ने कहा कि अमेरिका दक्षिण कोरिया के साथ 90 अरब डॉलर का व्यापार घाटा और साथ में उसकी सेना का खर्च नहीं उठा सकता। उन्होंने कहा कि अगर कोई समझौता नहीं हुआ तो अमेरिका को वहां से हटना पड़ेगा।\n\nदक्षिण कोरिया में करीब 28,500 अमेरिकी सैनिक तैनात हैं। 2024 में हुए पांच साल के समझौते के तहत सियोल इस साल अमेरिकी सेना की मेज़बानी के खर्च के लिए 1.52 ट्रिलियन वॉन (करीब 1.13 अरब डॉलर) देने पर सहमत हुआ था। ली ने कहा कि दक्षिण कोरिया अपना रक्षा खर्च बढ़ा रहा है और लंबे समय में इसे GDP के 3.5 प्रतिशत तक ले जाने का लक्ष्य है, जैसा ट्रम्प ने मांगा है।",
+   "body_en": "French President Emmanuel Macron is likely to visit India in February, with preparations for the proposed trip understood to be underway amid sustained high-level engagement between New Delhi and Paris. The visit would give Prime Minister Narendra Modi and Macron an opportunity to review the India-France Special Global Strategic Partnership and explore new avenues of cooperation. No formal announcement has been made so far.\n\nMacron's previous trip to India was in February 2026, when he visited Mumbai and New Delhi from February 17 to 19 for the AI Impact Summit. The proposed visit would also follow Modi's meeting with Macron in Nice, France, on June 14, 2026.",
+   "body_hi": "फ्रांस के राष्ट्रपति इमैनुएल मैक्रों के फरवरी में भारत आने की संभावना है और प्रस्तावित यात्रा की तैयारियां चल रही बताई जा रही हैं। यह यात्रा प्रधानमंत्री नरेंद्र मोदी और मैक्रों को भारत-फ्रांस विशेष वैश्विक रणनीतिक साझेदारी की प्रगति की समीक्षा और सहयोग के नए क्षेत्रों पर चर्चा का अवसर देगी। हालांकि अभी तक कोई औपचारिक घोषणा नहीं हुई है।\n\nमैक्रों की पिछली भारत यात्रा फरवरी 2026 में हुई थी, जब वह 17 से 19 फरवरी तक मुंबई और नई दिल्ली आए थे और AI इम्पैक्ट समिट में शामिल हुए थे। प्रस्तावित यात्रा जून 2026 में नीस में मोदी-मैक्रों मुलाकात के बाद होगी, जिससे दोनों देशों के संबंधों को नई गति मिलने की उम्मीद है।",
    "cat": "duniya",
-   "id": "2026-12-19-13-duniya-2",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/19/news-p.v1.20261219.223c13f594b94e88a659f86066668ee8_P1.jpg",
-   "source": "The Korea Herald",
-   "source_url": "https://m.koreaherald.com/article/10974551",
+   "id": "2026-12-19-17-duniya-3",
+   "img": "https://bl-i.thgim.com/public/incoming/jc3b87/article71834485.ece/alternates/LANDSCAPE_1200/20240126579L.jpg",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/news/french-president-macron-may-visit-india-in-february-preparations-underway/article71834216.ece",
    "tags": [
-    "#Trump",
-    "#SouthKorea",
-    "#WorldNews",
-    "#TaazaKhabar"
+    "#Macron",
+    "#IndiaFrance",
+    "#Diplomacy",
+    "#WorldNews"
    ],
-   "title_en": "Trump ties future of US troops in South Korea to trade deficit",
-   "title_hi": "ट्रम्प ने दक्षिण कोरिया को दी चेतावनी: व्यापार घाटा न घटा तो अमेरिकी सेना हटेगी",
-   "page": "khabar/2026-12-19-13-duniya-2.html"
+   "title_en": "French President Macron may visit India in February, preparations underway",
+   "title_hi": "फ्रांस के राष्ट्रपति मैक्रों फरवरी में भारत आ सकते हैं, तैयारियां जारी; औपचारिक घोषणा बाकी",
+   "page": "khabar/2026-12-19-17-duniya-3.html"
   },
   {
-   "body_en": "At least 200 confirmed attacks have struck commercial vessels in and around the Strait of Hormuz since the start of the Middle East war, according to a tally of incident reports. The vital route for energy shipments has become a key theatre of the US-Iran war. The International Maritime Organization says the attacks have killed at least 27 seafarers, left five missing and injured more than 60.\n\nTwo-thirds of the confirmed attacks have targeted oil tankers. At least six vessels have been sunk during nearly 300 days of conflict, including two following US strikes, while two others were damaged beyond repair. According to maritime data provider Kpler, oil flows through the waterway averaged 9.9 million barrels per day between December 10 and 16, around 58 per cent of the pre-war level.",
-   "body_hi": "मध्य पूर्व युद्ध शुरू होने के बाद से होर्मुज जलडमरूमध्य और उसके आसपास वाणिज्यिक जहाज़ों पर कम से कम 200 पुष्ट हमले हो चुके हैं। घटना रिपोर्टों के आधार पर तैयार किए गए एक आकलन के अनुसार ऊर्जा आपूर्ति का यह अहम रास्ता अमेरिका-ईरान युद्ध का प्रमुख मोर्चा बन गया है। अंतरराष्ट्रीय समुद्री संगठन के अनुसार इन हमलों में कम से कम 27 नाविक मारे गए हैं, पांच लापता हैं और 60 से ज़्यादा घायल हुए हैं।\n\nपुष्ट हमलों में से दो-तिहाई तेल टैंकरों को निशाना बनाकर किए गए हैं। करीब 300 दिनों के संघर्ष में कम से कम छह जहाज़ डूब चुके हैं, जिनमें दो अमेरिकी हमलों के बाद डूबे, जबकि दो अन्य जहाज़ मरम्मत से परे क्षतिग्रस्त हुए हैं। समुद्री डेटा प्रदाता केप्लर के अनुसार 10 से 16 दिसंबर के बीच इस जलमार्ग से रोज़ाना औसतन 99 लाख बैरल तेल गुज़रा, जो युद्ध से पहले के स्तर का करीब 58 प्रतिशत है।",
-   "cat": "duniya",
-   "id": "2026-12-19-13-duniya-3",
-   "img": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/2ee12eaf-hormuz.jpg",
-   "source": "Free Malaysia Today",
-   "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/at-least-200-ships-attacked-in-hormuz-since-start-of-war",
-   "tags": [
-    "#Hormuz",
-    "#IranWar",
-    "#WorldNews",
-    "#TaazaKhabar"
-   ],
-   "title_en": "At least 200 ships attacked in Hormuz since start of war",
-   "title_hi": "होर्मुज जलडमरूमध्य में युद्ध शुरू होने से अब तक 200 से ज़्यादा जहाज़ों पर हमले",
-   "page": "khabar/2026-12-19-13-duniya-3.html"
-  },
-  {
-   "body_en": "Delhi captain Rishabh Pant roared back to form in the Vijay Hazare Trophy, scoring a century in just 79 balls against Rajasthan. After managing only four runs in his first two matches, Pant made 112 from 82 balls with 10 fours and six sixes at the Gokulbhai Somabhai Patel Stadium in Nadiad on Saturday. It was his third century in List A cricket.\n\nBatting at No. 4, Pant added 107 runs for the fourth wicket with Himmat Singh, who made 33 from 38 balls. Pant was dismissed by Deepak Chahar on the fourth ball of the 43rd over, with Delhi at 292 for 5. Yash Dhull scored 67 from 58 balls and Ayush Badoni made 47 off 57. The match was a must-win for Delhi to stay in contention for the next round.",
-   "body_hi": "दिल्ली के कप्तान ऋषभ पंत ने विजय हजारे ट्रॉफी में राजस्थान के खिलाफ शानदार वापसी करते हुए 79 गेंदों में शतक जड़ दिया। पहले दो मैचों में सिर्फ 4 और 0 रन बनाने वाले पंत ने शनिवार को नाडियाड के गोकुलभाई सोमाभाई पटेल स्टेडियम में 82 गेंदों पर 10 चौकों और छह छक्कों की मदद से 112 रन बनाए। यह लिस्ट ए क्रिकेट में उनका तीसरा शतक है।\n\nचौथे नंबर पर बल्लेबाजी करने आए पंत ने हिम्मत सिंह के साथ चौथे विकेट के लिए 107 रन जोड़े, जिन्होंने 38 गेंदों में 33 रन बनाए। पंत को दीपक चाहर ने 43वें ओवर की चौथी गेंद पर आउट किया, जब दिल्ली का स्कोर 292 रन पर पांच विकेट था। यश धुल ने 58 गेंदों में 67 और आयुष बडोनी ने 57 गेंदों में 47 रन बनाए। अगले दौर की दौड़ में बने रहने के लिए दिल्ली के लिए यह मैच जीतना ज़रूरी था।",
+   "body_en": "Hyderabad Kingsmen owner Fawad Sarwar has publicly floated a $50 million, roughly Rs 462 crore, three-year contract to sign Virat Kohli for the Pakistan Super League, saying he would pay the entire sum upfront. Sarwar himself conceded such a signing could only happen in an 'alternative reality'.\n\nUnder BCCI regulations, active Indian players are prohibited from playing in overseas T20 franchise leagues unless they formally retire from Indian cricket, and no Indian cricketer has ever featured in the PSL. Former IPL commissioner Lalit Modi also reacted sharply to Sarwar's remarks on social media.",
+   "body_hi": "पाकिस्तान सुपर लीग की टीम हैदराबाद किंग्समेन के मालिक फवाद सरवर ने विराट कोहली को तीन साल के लिए 5 करोड़ डॉलर, करीब 462 करोड़ रुपये, का प्रस्ताव सार्वजनिक रूप से रखा और कहा कि पूरी रकम अग्रिम देने को तैयार हैं। हालांकि उन्होंने खुद माना कि ऐसा सौदा केवल एक 'वैकल्पिक वास्तविकता' में ही संभव है।\n\nBCCI के नियमों के तहत सक्रिय भारतीय खिलाड़ी विदेशी T20 फ्रेंचाइज़ी लीगों में नहीं खेल सकते, जब तक वे भारतीय क्रिकेट से औपचारिक संन्यास न लें। PSL के इतिहास में अब तक कोई भारतीय क्रिकेटर नहीं खेला है। सरवर की इस टिप्पणी पर पूर्व IPL आयुक्त ललित मोदी ने भी सोशल मीडिया पर तीखी प्रतिक्रिया दी।",
    "cat": "khel",
-   "id": "2026-12-19-13-khel-1",
-   "img": "https://images.indianexpress.com/2018/01/pant-ie-m.jpg",
-   "source": "News18",
-   "source_url": "https://www.news18.com/cricket/after-scores-of-4-and-0-captain-rishabh-pant-scores-79-ball-century-for-delhi-in-vijay-hazare-trophy-10474297.html",
+   "id": "2026-12-19-17-khel-1",
+   "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b261165d3cc4-in-a-viral-video-clip-circulating-on-x-formally-twitter--sarwar-was-asked-about-the-possibility-of-190852802-16x9.png",
+   "source": "Business Today",
+   "source_url": "https://www.businesstoday.in/amp/sports/ipl/story/ipl-vs-psl-psl-team-owner-pitches-upfront-rs462-crore-offer-to-virat-kohli-who-is-fawad-sarwar-574492-2026-12-19",
    "tags": [
-    "#RishabhPant",
-    "#VijayHazareTrophy",
+    "#ViratKohli",
+    "#PSL",
     "#Cricket",
     "#TaazaKhabar"
    ],
-   "title_en": "Rishabh Pant scores 79-ball century for Delhi in Vijay Hazare Trophy",
-   "title_hi": "4 और 0 के बाद ऋषभ पंत का तूफानी शतक, 79 गेंदों में सेंचुरी पूरी की",
-   "page": "khabar/2026-12-19-13-khel-1.html"
+   "title_en": "PSL owner floats Rs 462 crore hypothetical offer for Virat Kohli",
+   "title_hi": "PSL टीम मालिक का विराट कोहली को 462 करोड़ रुपये का काल्पनिक प्रस्ताव, BCCI नियमों से संभव नहीं",
+   "page": "khabar/2026-12-19-17-khel-1.html"
   },
   {
-   "body_en": "Australia opener Travis Head created Test cricket history on Saturday, scoring his fifth successive century at the Adelaide Oval on day three of the second Test against New Zealand. He became only the second batter to score centuries in five consecutive Tests at the same ground, after former New Zealand captain Kane Williamson achieved the feat at Seddon Park in Hamilton between 2019 and 2024.\n\nHead brought up his 14th Test century with a cover drive off Jacob Duffy and also crossed 5,000 Test runs during the innings. At lunch Australia were 207 for 4 with Head unbeaten on 121, replying to New Zealand's first-innings total of 384. Stand-in captain Steve Smith contributed 42 and Cameron Green departed for 24.",
-   "body_hi": "ऑस्ट्रेलिया के सलामी बल्लेबाज ट्रैविस हेड ने न्यूजीलैंड के खिलाफ दूसरे टेस्ट के तीसरे दिन अपने घरेलू मैदान एडिलेड ओवल पर लगातार पांचवां शतक जड़कर इतिहास रच दिया। वह एक ही मैदान पर लगातार पांच टेस्ट शतक बनाने वाले सिर्फ दूसरे बल्लेबाज बने हैं। उनसे पहले न्यूजीलैंड के पूर्व कप्तान केन विलियमसन ने 2019 से 2024 के बीच हैमिल्टन के सेडन पार्क में यह कारनामा किया था।\n\nहेड ने जैकब डफी की गेंद पर कवर ड्राइव लगाकर अपना 14वां टेस्ट शतक पूरा किया और इस पारी के साथ टेस्ट क्रिकेट में 5,000 रन भी पूरे कर लिए। लंच तक ऑस्ट्रेलिया ने चार विकेट पर 207 रन बनाए थे और हेड 121 रन बनाकर नाबाद थे, जबकि न्यूजीलैंड ने पहली पारी में 384 रन बनाए थे। कार्यवाहक कप्तान स्टीव स्मिथ 42 और कैमरून ग्रीन 24 रन बनाकर आउट हुए।",
+   "body_en": "In the third and deciding ODI between India and Sri Lanka at Ahmedabad's Narendra Modi Stadium, captain Shubman Gill won the toss and chose to bowl first with the series level at 1-1. Sri Lanka opener Pathum Nissanka brought up his half-century to give his side a strong start, and Sri Lanka held the edge at 80 for one at the end of 15 overs.\n\nRavindra Jadeja gave India their first breakthrough by dismissing Kamindu Mendis for 20, with Sri Lanka at 70 for one in 12.2 overs at that stage. Sri Lanka's batting kept pressure on India's bowlers in the early phase of the match.",
+   "body_hi": "अहमदाबाद के नरेंद्र मोदी स्टेडियम में भारत और श्रीलंका के बीच तीसरे और निर्णायक ODI में कप्तान शुभमन गिल ने टॉस जीतकर पहले गेंदबाजी चुनी। श्रृंखला 1-1 से बराबर है। श्रीलंका के सलामी बल्लेबाज पथुम निसांका ने अर्धशतक पूरा किया और टीम को मजबूत शुरुआत दी, जबकि 15 ओवर के अंत तक श्रीलंका 80 रन पर एक विकेट के साथ आगे था।\n\nभारत को पहली सफलता रवींद्र जडेजा ने दिलाई, जिन्होंने कामिंडु मेंडिस को 20 रन पर आउट किया। इससे पहले श्रीलंका 12.2 ओवर में 70 रन पर एक विकेट की स्थिति में था। मैच के शुरुआती चरण में श्रीलंका की बल्लेबाजी भारत के गेंदबाजों पर दबाव बनाए हुए थी।",
    "cat": "khel",
-   "id": "2026-12-19-13-khel-2",
-   "img": "https://static.toiimg.com/thumb/msid-136868113,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "source": "The Times of India",
-   "source_url": "https://timesofindia.indiatimes.com/sports/cricket/news/travis-head-scripts-history-becomes-only-the-second-after-kane-williamson-to-achieve-this-rare-test-feat/articleshow/136868080.cms",
+   "id": "2026-12-19-17-khel-2",
+   "img": "https://cf-images.assettype.com/outlookindia/2026-12-19/j6lb620g/kusal.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "source": "Outlook India",
+   "source_url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-3rd-odi-live-score-updates-ind-vs-sl-match-virat-kohli-rohit-sharma-scorecard-commentary-dec-19-liveblog",
    "tags": [
-    "#TravisHead",
-    "#TestCricket",
-    "#Australia",
+    "#INDvsSL",
+    "#Cricket",
+    "#ODI",
     "#TaazaKhabar"
    ],
-   "title_en": "Travis Head scores fifth consecutive Test century at Adelaide Oval",
-   "title_hi": "ट्रैविस हेड ने रचा इतिहास: एडिलेड में लगातार पांचवां टेस्ट शतक",
-   "page": "khabar/2026-12-19-13-khel-2.html"
+   "title_en": "Ahmedabad ODI decider: Nissanka fifty as Jadeja gives India first breakthrough",
+   "title_hi": "अहमदाबाद ODI निर्णायक मैच: निसांका का अर्धशतक, जडेजा ने दिलाई भारत को पहली सफलता",
+   "page": "khabar/2026-12-19-17-khel-2.html"
   },
   {
-   "body_en": "Union Commerce and Industry Minister Piyush Goyal has said India's recent trade agreements with the United States, the European Union and Canada will give Indian exporters a tariff advantage over China and other competing economies. Addressing a press conference in New Delhi, Goyal said the three agreements, finalised over a span of days, would provide India preferential access to nearly 50 per cent of the global economy, expanding opportunities for labour-intensive industries, farmers and MSMEs.\n\nGoyal said Canada has committed $250 billion in foreign direct investment in India over the next 15 years as part of the Comprehensive Economic Partnership Agreement. The three markets together import $416 billion worth of textiles and apparel, $172 billion worth of gems and jewellery, and $156 billion worth of leather products and footwear. The India-EU FTA, signed on December 16, will provide preferential access covering 99.5 per cent of India's exports by value.",
-   "body_hi": "केंद्रीय वाणिज्य और उद्योग मंत्री पीयूष गोयल ने कहा है कि अमेरिका, यूरोपीय संघ (EU) और कनाडा के साथ हुए हालिया व्यापार समझौते भारतीय निर्यातकों को चीन और अन्य प्रतिस्पर्धी अर्थव्यवस्थाओं पर शुल्क की बढ़त देंगे। नई दिल्ली में पत्रकारों से बातचीत में गोयल ने कहा कि कुछ ही दिनों में तय हुए ये तीन समझौते भारत को दुनिया की करीब 50 प्रतिशत अर्थव्यवस्था तक तरजीही पहुंच देंगे, जिससे श्रम-प्रधान उद्योगों, किसानों और छोटे-मझोले उद्यमों के लिए मौके बढ़ेंगे।\n\nगोयल ने बताया कि कनाडा ने व्यापक आर्थिक साझेदारी समझौते के तहत अगले 15 वर्षों में भारत में 250 अरब डॉलर के प्रत्यक्ष विदेशी निवेश का वादा किया है। तीनों बाज़ार मिलकर 416 अरब डॉलर के कपड़ा और परिधान, 172 अरब डॉलर के रत्न-आभूषण और 156 अरब डॉलर के चमड़ा उत्पाद आयात करते हैं। 16 दिसंबर को हस्ताक्षरित भारत-EU समझौता मूल्य के हिसाब से भारत के 99.5 प्रतिशत निर्यात को तरजीही पहुंच देगा।",
+   "body_en": "India's foreign exchange reserves rose by $3.454 billion to $702.042 billion in the week ended December 11, snapping a four-week declining streak, according to RBI data released on December 18. In the previous week, reserves had fallen by $802 million to $698.588 billion.\n\nThe increase was driven by foreign currency assets, the largest component of the reserves, which rose by $4.119 billion to $583.709 billion. Gold reserves, however, declined by $555 million to $95.379 billion, partly offsetting the overall gain.",
+   "body_hi": "भारत का विदेशी मुद्रा भंडार 11 दिसंबर को समाप्त सप्ताह में 3.454 अरब डॉलर बढ़कर 702.042 अरब डॉलर हो गया, जिससे चार सप्ताह से जारी गिरावट थम गई। RBI के 18 दिसंबर को जारी आंकड़ों के अनुसार पिछले सप्ताह भंडार 80.2 करोड़ डॉलर घटकर 698.588 अरब डॉलर रह गया था।\n\nबढ़ोतरी का मुख्य कारण विदेशी मुद्रा परिसंपत्तियों में 4.119 अरब डॉलर की वृद्धि रही, जो बढ़कर 583.709 अरब डॉलर हो गईं। वहीं स्वर्ण भंडार का मूल्य 55.5 करोड़ डॉलर घटकर 95.379 अरब डॉलर रह गया, जिससे कुल वृद्धि कुछ हद तक सीमित हुई।",
    "cat": "vyapar",
-   "id": "2026-12-19-13-vyapar-1",
-   "img": "https://images.moneycontrol.com/static-mcnews/2026/12/20261209101437_Piyush-Goyal-PIB-cabinet-decisions-new.png",
+   "id": "2026-12-19-17-vyapar-1",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/11/20261123100519_RBIbbg.png",
    "source": "Moneycontrol",
-   "source_url": "https://www.moneycontrol.com/news/business/trade-deals-with-us-eu-and-canada-to-give-indian-exporters-tariff-edge-over-china-piyush-goyal-14107378.html/amp",
+   "source_url": "https://www.moneycontrol.com/news/business/banks/india-s-forex-reserves-rise-3-45-billion-to-702-billion-snap-four-week-declining-streak-14107299.html/amp",
    "tags": [
-    "#TradeDeal",
-    "#PiyushGoyal",
-    "#IndianExports",
+    "#ForexReserves",
+    "#RBI",
+    "#Economy",
     "#TaazaKhabar"
    ],
-   "title_en": "Trade deals with US, EU and Canada to give Indian exporters tariff edge over China: Goyal",
-   "title_hi": "गोयल बोले: अमेरिका, EU और कनाडा से व्यापार समझौतों से भारतीय निर्यातकों को चीन पर बढ़त",
-   "page": "khabar/2026-12-19-13-vyapar-1.html"
+   "title_en": "India forex reserves rise $3.45 billion to $702 billion, snapping four-week fall",
+   "title_hi": "भारत का विदेशी मुद्रा भंडार 3.45 अरब डॉलर बढ़कर 702 अरब डॉलर, चार सप्ताह की गिरावट थमी",
+   "page": "khabar/2026-12-19-17-vyapar-1.html"
   },
   {
-   "body_en": "The Bombay High Court has passed an interim order protecting singer Shreya Ghoshal's personality and publicity rights. In an interim injunction passed on December 17, Justice Kamal Khata barred several artificial intelligence platforms, e-commerce sellers and unidentified entities from unauthorisedly exploiting her name, voice, likeness and persona. The court said a voice is as personal to a singer as her face and body.\n\nIn her plea, Ghoshal said she discovered in the last week of June 2026 that five AI platforms — VoiceStars, Lalals, ModelsLab, Jammable and Any Voice Lab — were offering AI models featuring her name and voice to generate synthesised cover songs and voice conversions. The court restrained misuse through AI voice models, deepfakes and merchandise. The matter will be heard again on March 30, 2027, and the interim protection will remain in force until March 31.",
-   "body_hi": "बॉम्बे हाई कोर्ट ने मशहूर गायिका श्रेया घोषाल के व्यक्तित्व और प्रचार अधिकारों की रक्षा करते हुए अंतरिम आदेश दिया है। न्यायमूर्ति कमल खाटा ने 17 दिसंबर को दिए अंतरिम आदेश में कई AI प्लेटफॉर्मों, ऑनलाइन विक्रेताओं और अज्ञात संस्थाओं को बिना अनुमति घोषाल के नाम, आवाज़, छवि और पहचान का दुरुपयोग करने से रोक दिया है। कोर्ट ने कहा कि गायिका के लिए उसकी आवाज़ उतनी ही निजी है जितना उसका चेहरा और शरीर।\n\nघोषाल ने अपनी याचिका में कहा था कि जून 2026 के आखिरी सप्ताह में उन्हें पता चला कि पांच AI प्लेटफॉर्म — VoiceStars, Lalals, ModelsLab, Jammable और Any Voice Lab — उनके नाम और आवाज़ वाले मॉडल पेश कर रहे हैं, जिनसे सिंथेसाइज़्ड कवर गाने और आवाज़ बदली जा सकती है। कोर्ट ने AI वॉयस मॉडल, डीपफेक और मर्चेंडाइज़ के ज़रिए दुरुपयोग पर रोक लगाई है। मामले की अगली सुनवाई 30 मार्च 2027 को होगी और अंतरिम सुरक्षा 31 मार्च तक लागू रहेगी।",
-   "cat": "khaas",
-   "id": "2026-12-19-13-khaas-1",
-   "img": "https://cf-images.assettype.com/newindianexpress%2F2026-10-20%2Fa2dgw24r%2F202610203985361.jpeg?rect=0%2C0%2C449%2C236&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "source": "The New Indian Express",
-   "source_url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/19/bombay-hc-protects-shreya-ghoshals-personality-rights-restrains-ai-platforms-from-cloning-voice",
+   "body_en": "The Bank of Japan on Friday raised its policy rate by 25 basis points to 1.5 per cent, taking borrowing costs to levels unseen since 1995. The decision was made by a 7-2 vote and is the third hike this year after moves in June and September. The central bank stressed its resolve to keep raising rates amid upside inflation risks and the yen's weakness.\n\nJapan's core consumer inflation hit 2.6 per cent in November, above the bank's 2 per cent target. The yen strengthened from a four-month low after the announcement and stood at 161.15 per dollar on Friday. The move is part of Japan's gradual exit from decades of ultra-loose monetary policy.",
+   "body_hi": "बैंक ऑफ जापान ने शुक्रवार को अपनी नीतिगत ब्याज दर 25 आधार अंक बढ़ाकर 1.5 प्रतिशत कर दी, जो 1995 के बाद सबसे ऊंचा स्तर है। यह फैसला 7-2 के मत से लिया गया और इस साल जून व सितंबर के बाद तीसरी बढ़ोतरी है। केंद्रीय बैंक ने महंगाई के बढ़ते जोखिम और येन की कमजोरी के बीच आगे भी दरें बढ़ाने का संकल्प जताया।\n\nजापान की कोर उपभोक्ता महंगाई नवंबर में 2.6 प्रतिशत रही, जो बैंक के 2 प्रतिशत लक्ष्य से ऊपर है। घोषणा के बाद येन चार महीने के निचले स्तर से संभलकर शुक्रवार को 161.15 प्रति डॉलर पर रहा। यह कदम दशकों की अति-ढीली मौद्रिक नीति से धीरे-धीरे बाहर निकलने की प्रक्रिया का हिस्सा है।",
+   "cat": "vyapar",
+   "id": "2026-12-19-17-vyapar-2",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-06/03/thumb/fitandfill/1200X628/1780454047-8646.jpg",
+   "source": "Business Standard",
+   "source_url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
    "tags": [
-    "#ShreyaGhoshal",
-    "#AIVoiceCloning",
-    "#BombayHighCourt",
-    "#TaazaKhabar"
+    "#BankOfJapan",
+    "#InterestRates",
+    "#Economy",
+    "#WorldNews"
    ],
-   "title_en": "Bombay HC protects Shreya Ghoshal's personality rights, restrains AI voice cloning",
-   "title_hi": "श्रेया घोषाल को AI आवाज़ क्लोनिंग से सुरक्षा, बॉम्बे हाई कोर्ट ने प्लेटफॉर्मों पर रोक लगाई",
-   "page": "khabar/2026-12-19-13-khaas-1.html"
+   "title_en": "Bank of Japan raises rates to 1.5%, highest since 1995, signals more hikes",
+   "title_hi": "बैंक ऑफ जापान ने ब्याज दर 1.5% की, 1995 के बाद सबसे ऊंचा स्तर; आगे और बढ़ोतरी के संकेत",
+   "page": "khabar/2026-12-19-17-vyapar-2.html"
   }
  ]
 }
