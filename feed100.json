@@ -1,366 +1,38 @@
 {
- "updated_at": "2026-12-22T17:08:05+05:30",
+ "updated_at": "2026-12-22T21:07:26+05:30",
  "count": 100,
  "items": [
-  {
-   "t": "चिनाकुड़ी खदान हादसा : नौ दिन बाद झारखंड के तीन श्रमिकों के शव रवाना",
-   "u": "https://www.tarunmitra.in/state/west-bengal/bodies-of-three-jharkhand-workers-released-after-nine-days-of/article-177794",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/086f513545d7115332f02975e0bfc0a3_1286778584.jpeg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "सुप्रीम कोर्ट को मिलेंगे दो नए जज , सीजेआई सूर्यकांत दिलाएंगे शपथ",
-   "u": "https://www.tarunmitra.in/state/supreme-court-will-get-two-new-judges-cji-surya-kant/article-177795",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/22dec21234567.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "सड़क हादसे ने उजाड़ा परिवार , मासूम सहित चाचा - भतीजे की मौत",
-   "u": "https://www.tarunmitra.in/state/rajasthan/6b2a01c8b8a05/article-177780",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/4a2549c02d2b5fc2f9a72421829efda4_1287328655-(1).jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "मंदसौर : दिल्ली - मुंबई एक्सप्रेस - वे पर पलटी बस , 30 यात्री घायल",
-   "u": "https://www.tarunmitra.in/state/madhya-pradesh/mandsaur-bus-overturns-on-delhi-mumbai-expressway-30-passengers-injured/article-177788",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/a174cc84ec8daf919963abf5c4bd55c2_1293905663.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "नोएडा : मुठभेड़ के बाद शाहरुख उर्फ गब्बर के पैर में लगी गोली , साथी गिरफ्तार",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/shahrukh-alias-gabbar-shot-in-leg-after-noida-encounter-accomplice/article-177781",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/22dec2.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "दुनिया के सबसे अच्‍छे पापा , एक्‍टर राजा भेरवानी की मौत पर बेटे जहान का रुला देने वाला पोस्‍ट , दक्ष को भी सदमा",
-   "u": "https://navbharattimes.indiatimes.com/entertainment/news-from-bollywood/raja-bherwani-son-jahaan-shared-emotional-post-after-father-death-says-world-best-dad-daksh-ajit-singh-also-shocked/articleshow/136940067.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136940727/raja-bherwani-son-jahaan-calls-him-bestest-papa-ever.jpg?imgsize=1362436&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "कर्नाटक में भूकंप के झटके , तीन जिलों में दहशत ; घरों से बाहर निकले लोग",
-   "u": "https://www.tarunmitra.in/state/earthquake-tremors-in-karnataka-panic-in-three-districts-people-came/article-177797",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/22dec212345678.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "डॉलर के मुकाबले रुपया कमजोर , पाउंड के सामने भारतीय मुद्रा में तेजी",
-   "u": "https://www.tarunmitra.in/business/rupee-rises-against-dollar-as-indian-currency-weakens-against-pound/article-177798",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/75c26f2dbc52090a17b44892ff229532_399869024.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "दिल्ली - NCR में ठंड के साथ प्रदूषण का कहर , कई इलाकों में AQI 400 पार",
-   "u": "https://www.tarunmitra.in/state/delhi/pollution-wreaks-havoc-with-cold-in-delhi-ncr-aqi-crosses-400/article-177787",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/22dec2123.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "ग्लोबल मार्केट से मिले - जुले संकेत , एशिया में बिकवाली का दबाव",
-   "u": "https://www.tarunmitra.in/business/mixed-signals-from-global-market-selling-pressure-in-asia/article-177790",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/0ea39a9064011b56370131710c8ad281_143241968.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "जयशंकर आज राज्यसभा में देंगे पीएम मोदी के विदेश दौरे पर बयान",
-   "u": "https://www.tarunmitra.in/national/jaishankar-will-give-statement-in-rajya-sabha-today-on-pm/article-177793",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/fbad1ceb4861dda6bb9de40fefbb1a48_653487601.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "कनाडा के सेबल द्वीप पर है 500 अनोखे घोड़ों का राज , इंसान से रहते हैं मीलों दूर , दिलचस्प है इतिहास",
-   "u": "https://navbharattimes.indiatimes.com/world/science-news/canada-sable-island-unique-horses-no-human-contact-wildlife-news-nova-scotia/articleshow/136939766.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136939800/canada-horses.jpg?imgsize=124870&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "शेयर बाजार पर बिकवाली का दबाव , सेंसेक्स और निफ्टी में गिरावट",
-   "u": "https://www.tarunmitra.in/business/selling-pressure-on-stock-market-decline-in-sensex-and-nifty/article-177796",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/7026fa168e4c8f087546fd059020a9ef_2057768232.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "CM योगी ने आगरा - लखनऊ एक्सप्रेसवे पर हुए हादसे का लिया संज्ञान , एक्सीडेंट में 3 लोगों की गई है जान",
-   "u": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/unnao/agra-lucknow-expressway-accident-3-killed-one-injured-cm-yogi-adityanath/articleshow/136940759.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136940924/unnao-accident.jpg?imgsize=123886&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "इंदौर : मकान में भीषण आग , धुएं में फंसे कई लोग",
-   "u": "https://www.tarunmitra.in/state/madhya-pradesh/massive-fire-in-indore-house-more-than-4-people-trapped/article-177786",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/32ee8ad114363edfb0b9389f79409245_2016653266.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "हर दिन यातना , हाड़तोड़ मेहनत और बदले में बस 20 रुपए , पांच साल बाद बंधुआ मजदूरी से जीतू को मिली आजादी",
-   "u": "https://navbharattimes.indiatimes.com/state/madhya-pradesh/gwalior/jeetu-gained-his-freedom-from-bonded-labor-get-20-rupees-daily-for-backbreaking-labor/articleshow/136940737.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136940797/bonded-labor-get-freedom.jpg?imgsize=275326&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "काशी को पीएम मोदी देंगे बड़ी सौगात , महिलाओं को ₹10 हजार और बेटियों को स्कूटी",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/pm-modi-will-give-a-big-gift-to-kashi-%E2%82%B9/article-177784",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/22dec21.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "मेकेदातु बांध पर बढ़ा विवाद , सीएम विजय ने बुलाई सर्वदलीय बैठक",
-   "u": "https://www.tarunmitra.in/state/controversy-over-mekedatu-dam-increases-cm-vijay-calls-all-party-meeting/article-177791",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/22dec212345.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "दिल्ली के  युगे युगीन भारत  संग्रहालय पर उत्तराखंड में विरोध , आखिर क्यों बैरंग लौटी ASI की टीम ?",
-   "u": "https://navbharattimes.indiatimes.com/metro/delhi/other-news/asi-pauses-plans-to-move-nine-jageshwar-sculptures-to-delhi-museum-after-protests-by-priests-and-local-residents-/articleshow/136940625.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136940725/yuge-yugeen-bharat-museum-jageshwar-sculptures-asi-protestbr.jpg?imgsize=993246&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "Radhika Merchant Gown Look , ​अंबानी की बहू बनने से पहले ऐसा था राधिका का अंदाज , गाउन में की होली पार्टी , 2 साल बाद ग्लैमरस लुक पर नजर अटकी - when radhika merchant stuns in strapless gown with isha ambani and shloka mehta for roman holi party - Fas...",
-   "u": "https://navbharattimes.indiatimes.com/lifestyle/fashion/when-radhika-merchant-stuns-in-strapless-gown-with-isha-ambani-and-shloka-mehta-for-roman-holi-party/articleshow/136940896.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136940896/when-radhika-merchant-stuns-in-strapless-gown-with-isha-ambani-and-shloka-mehta-for-roman-holi-party.jpg?imgsize=915456&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "सीएम भगवंत मान और सुखबीर बादल के खिलाफ मैदान में उतरेगा अमृतपाल सिंह , धुरी और लंबी सीट से लड़ सकता है चुनाव",
-   "u": "https://navbharattimes.indiatimes.com/state/punjab-and-haryana/chandigarh/amritpal-singh-will-contest-against-bhagwant-mann-and-sukhbir-badal-for-dhuri-and-lambi-seats/articleshow/136940854.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136941253/amritpal-singh.jpg?imgsize=297746&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "ग्रेटर नोएडा की प्रिंटिंग प्रेस में भीषण आग , दमकल की 8 गाड़ियां मौके पर",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/massive-fire-in-the-printing-press-of-greater-noida-8/article-177789",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/22dec21234.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "कोचिंग संस्थानों पर सरकार का शिकंजा , लॉन्च होगा पोर्टल",
-   "u": "https://www.tarunmitra.in/state/madhya-pradesh/governments-clampdown-on-coaching-institutes-portal-will-be-launched/article-177777",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/f6738ea1ae30481fde38525c574c50d7_1579319788.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "Shani Rekha In Palmistry : हथेली में शनि रेखा की अलग - अलग बनावट क्या कहती है ?",
-   "u": "https://navbharattimes.indiatimes.com/astro/palmistry/saturn-line-in-palmistry-know-what-your-fate-line-says-about-you/articleshow/136940954.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136940979/shani-rekha-in-palmistry.jpg?imgsize=1843910&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "जब सामने पूरा आसमान खुला है तो ... आनंद महिंद्रा ने विंग कमांडर खुशबू गुप्ता के जज्बे को ऐसे किया सलाम",
-   "u": "https://navbharattimes.indiatimes.com/india/anand-mahindra-monday-motivation-khushboo-gupta-first-woman-iaf-frontline-squadron-commander-historic-achievement/articleshow/136940023.cms",
-   "img": "https://static.langimg.com/nbt/thumb/136940870/anand-mahindra-khushboo-gupta-indian-air-forcebr.jpg?imgsize=146443&resizemode=75",
-   "d": "navbharattimes.indiatimes.com",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "ग्रेटर नोएडा में कंटेनर चालकों के बीच खूनी संघर्ष , मारपीट में एक की मौत",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/one-dead-in-bloody-clash-between-container-drivers-in-greater/article-177792",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/22dec2123456.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "बलरामपुर में वन्यप्राणी हमलों से 7 लोगों की मौत , हाथी बने काल",
-   "u": "https://www.tarunmitra.in/state/chhattisgarh/7-people-died-due-to-wild-animal-attacks-in-balrampur/article-177782",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/38c2cc397ebe81aee6d9ebb09ff76c72_1999361437.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "दो दिवसीय सामूहिक एकादशी उद्यापन कार्यक्रम का भव्य आयोजन सम्पन्न",
-   "u": "https://www.tarunmitra.in/state/uttar-pradesh/grand-and-successful-organization-of-two-day-mass-ekadashi-udyapan/article-177778",
-   "img": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/img_20261222_100020.jpg",
-   "d": "tarunmitra.in",
-   "time": "20261222T063000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "नेत्र रोग निदान शिविर में विधायक राय ने बांटे कंबल",
-   "u": "https://navabharat.com/?p=656078",
-   "img": "https://navabharat.com/wp-content/uploads/2026/12/04-43.jpg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "वीसी में अनुपस्थित रहने पर झोनल अधिकारी निलंबित",
-   "u": "https://navabharat.com/?p=656063",
-   "img": "https://navabharat.com/wp-content/uploads/2026/12/njhh.jpeg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "आज का राशिफल - 22 दिसम्बर 2026 - aaj ka rashifal",
-   "u": "https://www.punjabkesari.in/dharm/news/aaj-ka-rashifal-2411625",
-   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_12image_07_22_136629904rashifal22december.jpg",
-   "d": "punjabkesari.in",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "उच्च न्यायालय ने एससी / एसटी मामले में द्रमुक विधायक को चार जनवरी को कल्लाकुरिची अदालत में आत्मसमर्पण करने का दिया निर्देश",
-   "u": "https://navabharat.com/?p=656000",
-   "img": "https://navabharat.com/wp-content/uploads/2025/02/madras-hc.jpg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "सफाई मजदूर ट्रेड यूनियन कांग्रेस अध्यक्ष बने विन्ना",
-   "u": "https://navabharat.com/?p=656082",
-   "img": "https://navabharat.com/wp-content/uploads/2026/12/03-43.jpg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "आईडीए के प्रॉपर्टी मेले में 28 योजनाओं के 1077 प्लॉट बेचे जाएंगे",
-   "u": "https://navabharat.com/?p=656057",
-   "img": "https://navabharat.com/wp-content/uploads/2026/12/njhg-2-1024x614.jpeg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "बुधनी बनेगा कृषि शिक्षा और तकनीकी नवाचार का नया केन्द्र : शिवराज",
-   "u": "https://navabharat.com/?p=656091",
-   "img": "https://navabharat.com/wp-content/uploads/2026/12/06-40.jpg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "आमला एयरफोर्स स्टेशन के रास्ते बंद करने को चुनौती देने वाली याचिका खारिज",
-   "u": "https://navabharat.com/?p=656035",
-   "img": "https://navabharat.com/wp-content/uploads/2026/12/cort-h.jpeg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "दिल्ली में बेकाबू DTC इलेक्ट्रिक बस का कहर : राहगीरों और गाड़ियों को रौंदा , 8 की मौत - south delhi bus accident dtc electric bus crash sangam vihar mb road accident",
-   "u": "https://www.punjabkesari.in/national/news/south-delhi-bus-accident-dtc-electric-bus-crash-sangam-vihar-mb-road-accident-2411629",
-   "img": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_12image_08_23_128359235dtc.jpg",
-   "d": "punjabkesari.in",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "नपाध्यक्ष के प्रयास से छात्राओं को मिली सेनेटरी मशीन",
-   "u": "https://navabharat.com/?p=656092",
-   "img": "https://navabharat.com/wp-content/uploads/2026/12/05-41.jpg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "पुलिस ने 3 दिन में ढूुढकर छात्र को वापस दिलया बैग",
-   "u": "https://navabharat.com/?p=656051",
-   "img": "https://navabharat.com/wp-content/uploads/2026/12/mkis-1024x614.jpeg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "टी20 सीरीज से पहले  नए खिलाड़ी और नई टीम  तैयार करने पर ध्यान : कुसल मेंडिस -",
-   "u": "https://navabharat.com/?p=656011",
-   "img": "https://navabharat.com/wp-content/uploads/2026/12/03-42.jpg",
-   "d": "navabharat.com",
-   "time": "20261222T040000Z",
-   "cat": "bharat-hi"
-  },
   {
    "t": "Tata stks strong on charts : Jatin Gedia picks Trent , Voltas , Indian Hotels",
    "u": "https://www.business-standard.com/markets/news/tata-group-stocks-strong-on-charts-jatin-gedia-picks-trent-voltas-indian-hotels-here-s-why-126122200225_1.html",
    "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-07/04/thumb/fitandfill/1200X628/1751612858-8895.jpg",
    "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Three Yarm streets set to close to traffic during works",
-   "u": "https://www.thenorthernecho.co.uk/news/26836640.three-yarm-streets-set-close-traffic-works/",
-   "img": "https://www.thenorthernecho.co.uk/resources/images/19155903.jpg?type=og-image&xType=0&yType=0",
-   "d": "thenorthernecho.co.uk",
+   "t": "SpaceX lands Starship booster during test flight , aims for 1st double catch",
+   "u": "https://www.business-standard.com/world-news/spacex-lands-starship-booster-during-test-flight-aims-for-1st-double-catch-126122200201_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/thumb/fitandfill/1200X628/1797913700-7114.jpg",
+   "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Imperial Brands rebuffs sweetened takeover bid ahead of deadline",
-   "u": "http://www.srilankasource.com/news/279517126/imperial-brands-rebuffs-sweetened-takeover-bid-ahead-of-deadline",
-   "img": "https://chitra-api.kreatio.com/api/v1/wps/b81bb7a/35d8b100-187a-4e85-964b-dbffac9e8c3c/1/Cigarettes-600x315.jpg",
-   "d": "srilankasource.com",
+   "t": "Bengaluru Traffic Police Register 125 FIRs For Dangerous Driving In A Week",
+   "u": "https://www.oneindia.com/bengaluru/bengaluru-traffic-police-register-125-firs-for-dangerous-driving-in-a-week-8296383.html",
+   "img": "https://imagesvs.oneindia.com/img/2026/12/bengaluru-police6-38181797918154.jpg",
+   "d": "oneindia.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Ghana Gold Board Freezes Holiday Buy Price",
-   "u": "https://www.riotimesonline.com/ghana-goldbod-christmas-new-year-holiday-gold-price-notice/",
-   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/08/gold-ingots-wikimedia-szaaman.jpg",
-   "d": "riotimesonline.com",
+   "t": "Exploding airbag risks resurface as 30 million vehicles face scrutiny",
+   "u": "https://www.business-standard.com/world-news/exploding-airbag-risks-resurface-as-30-million-vehicles-face-scrutiny-126122200215_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/thumb/fitandfill/1200X628/1797914409-4573.jpg",
+   "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Rago Wright marks record - breaking year with $160 million In sales , New York expansion , new talent",
-   "u": "https://artdaily.com/story/1052",
-   "img": "https://artdaily.com/uploads/format-2/rago-2-3.jpg",
-   "d": "artdaily.com",
-   "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
    "t": "UK faces growing calls to tax AI before profits shift from workers to bots",
@@ -368,15 +40,23 @@
    "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/thumb/fitandfill/1200X628/1797912990-441.jpg",
    "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Euro area construction output fell 0 . 4 % in October as civil engineering rose",
-   "u": "https://marketbusinessnews.com/euro-area-construction-output-fell-0-4-in-october-as-civil-engineering-rose/458573/",
-   "img": "https://marketbusinessnews.com/wp-content/uploads/2026/12/eu-construction-december-2026-cover.webp",
-   "d": "marketbusinessnews.com",
+   "t": "HOUSING OR TOURISM ? IAS OFFICERS AT ODDS OVER CANACONA LAND",
+   "u": "https://www.heraldgoa.in/goa/housing-or-tourism-ias-officers-at-odds-over-canacona-land/499692/",
+   "img": "https://www.heraldgoa.in/wp-content/uploads/2026/12/Screenshot-2026-12-22-083926.png",
+   "d": "heraldgoa.in",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
+  },
+  {
+   "t": "I Would Kick Out The Guy Who Offers Me a Film Like Dhurandhar : Naseeruddin Shah",
+   "u": "https://www.oneindia.com/entertainment/i-would-kick-out-the-guy-who-offers-me-a-film-like-dhurandhar-naseeruddin-shah-8296387.html",
+   "img": "https://imagesvs.oneindia.com/img/2026/12/naseeruddin-shah-01-43141797918244.jpg",
+   "d": "oneindia.com",
+   "time": "20261222T063000Z",
+   "cat": "bharat-en"
   },
   {
    "t": "Acko IPO : Acko posts Rs 114 crore net loss on income of Rs 1 , 866 crore in H1FY27",
@@ -384,15 +64,15 @@
    "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-21392,resizemode-75,msid-136940503/tech/technology/acko-posts-rs-114-crore-net-loss-on-income-of-rs-1866-crore-in-h1fy27.jpg",
    "d": "economictimes.indiatimes.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "King Lynn Magistrate Court hears of drink and drug drivers",
-   "u": "https://www.lynnnews.co.uk/news/court-hears-of-drink-and-drug-drivers-9496462/",
-   "img": "https://www.lynnnews.co.uk/_media/img/FQHY05DNTWH4R1PSO64E.jpg",
-   "d": "lynnnews.co.uk",
+   "t": "Sheikh Hasina Signals Possible Return to Bangladesh Between December 25 and 27",
+   "u": "https://www.heraldgoa.in/globe-and-nation/sheikh-hasina-signals-possible-return-to-bangladesh-between-december-25-and-27/499717/",
+   "img": "https://www.heraldgoa.in/wp-content/uploads/2026/12/Screenshot-2026-12-22-094317.png",
+   "d": "heraldgoa.in",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
    "t": "Muthoot Finance , Manappuram , others fall up to 4 . 5 % as FM asks lender to give gold loan borrowers time before auctions",
@@ -400,7 +80,7 @@
    "img": "https://images.moneycontrol.com/static-mcnews/2026/08/20260827170044_Nirmala-Sitharaman-new-img.png",
    "d": "moneycontrol.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
    "t": "Welspun Living shares fall 5 % after company reports cybersecurity incident",
@@ -408,127 +88,79 @@
    "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/23/thumb/fitandfill/1200X628/1795454073-8992.jpg",
    "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Mexican Peso Firms Back Below 20 per Dollar",
-   "u": "https://www.riotimesonline.com/mexican-peso-firms-below-20-per-dollar-banxico-fix-december-2026/",
-   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/12/mxn2.png",
-   "d": "riotimesonline.com",
+   "t": "Sheikh Hasina announces possible return to Bangladesh between Dec 25 and 27",
+   "u": "https://www.business-standard.com/world-news/sheikh-hasina-announces-possible-return-to-bangladesh-between-dec-25-and-27-126122200203_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/11/thumb/fitandfill/1200X628/1794388009-7429.jpg",
+   "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Birdsong Wood near Castle Carrock for sale for £65 , 000",
-   "u": "https://www.newsandstar.co.uk/news/26834736.birdsong-wood-near-castle-carrock-sale-65-000/",
-   "img": "https://www.newsandstar.co.uk/resources/images/21868845.jpg?type=og-image",
-   "d": "newsandstar.co.uk",
+   "t": "She represented India and won gold in powerlifting , now leads Google AI Search innovation : Who is Bhavana Motwani ?",
+   "u": "https://www.moneycontrol.com/education/she-represented-india-and-won-gold-in-powerlifting-now-leads-google-s-ai-search-innovation-who-is-bhavana-motwani-article-14109157.html",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/12/20261222060800_1.jpg",
+   "d": "moneycontrol.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Sudan Inflation Hits 49 %, Food Prices Double",
-   "u": "https://www.riotimesonline.com/sudan-inflation-49-percent-november-food-prices-double/",
-   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/12/nyala-market-street.jpg",
-   "d": "riotimesonline.com",
+   "t": "Unmarried daughter can get family pension despite sibling objections : HC",
+   "u": "https://www.business-standard.com/finance/personal-finance/unmarried-daughter-can-get-family-pension-despite-siblings-objections-hc-126122200272_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-10/18/thumb/fitandfill/1200X628/1729238831-9051.jpg",
+   "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Trump administration touts surge of investment in Trump accounts",
-   "u": "https://www.kpax.com/life/money/trump-administration-touts-surge-of-investment-in-trump-accounts",
-   "img": "https://ewscripps.brightspotcdn.com/3d/25/1f8691e247a486773f036eac09d4/ap26338692600274.jpg",
-   "d": "kpax.com",
+   "t": "Santner set to join NZ squad for Boxing Day Test at MCG",
+   "u": "https://www.prokerala.com/news/articles/a1852003.html",
+   "img": "https://www.prokerala.com/news/photos/imgs/1280x720/ipl-qualifier-2-punjab-kings-vs-mumbai-indians-1905738.jpg",
+   "d": "prokerala.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Bitcoin Is About to Break One of Its Oldest Market Patterns",
-   "u": "https://bravenewcoin.com/insights/bitcoin-is-about-to-break-one-of-its-oldest-market-patterns",
-   "img": "https://bravenewcoin.com/wp-content/uploads/2026/12/Bitcoin-2.jpg",
-   "d": "bravenewcoin.com",
+   "t": "US Congress passes Bill to tighten chip exports in wake of Nvidia scandal",
+   "u": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/thumb/fitandfill/1200X628/1797913508-3206.jpg",
+   "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Morocco Fuel Price Cap Would Cost US$5 . 6bn",
-   "u": "https://www.riotimesonline.com/morocco-fuel-price-cap-cost-el-mansouri-2026/",
-   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/06/Afriquia_Station_-_Bouznika_-_October_2023-scaled.jpg",
-   "d": "riotimesonline.com",
+   "t": "Rahul Gandhi likely to visit Chinakuri soon to meet families of victims",
+   "u": "https://www.business-standard.com/india-news/rahul-gandhi-likely-to-visit-chinakuri-soon-to-meet-families-of-victims-126122200115_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/17/thumb/fitandfill/1200X628/1797503032-4762.jpg",
+   "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Mauritania Miner Said to Set Sales Record",
-   "u": "https://www.riotimesonline.com/mauritania-snim-record-iron-ore-sales-2026/",
-   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/12/mr_inline.jpg",
-   "d": "riotimesonline.com",
+   "t": "MEET  DEV MORI , GOA GENTLE GIANT",
+   "u": "https://www.heraldgoa.in/goa/meet-dev-mori-goas-gentle-giant/499701/",
+   "img": "https://www.heraldgoa.in/wp-content/uploads/2026/12/Screenshot-2026-12-22-090254.png",
+   "d": "heraldgoa.in",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Northumbria to offer online AI degree for students in China",
-   "u": "https://www.thenorthernecho.co.uk/news/26833972.northumbria-offer-online-ai-degree-students-china/",
-   "img": "https://www.thenorthernecho.co.uk/resources/images/21867793.jpg?type=og-image",
-   "d": "thenorthernecho.co.uk",
+   "t": "Who is Safia Sajad ? Meet Baramulla first woman NCC cadet selected for Republic Day Camp 2027",
+   "u": "https://www.moneycontrol.com/education/who-is-safia-sajad-meet-baramulla-s-first-woman-ncc-cadet-selected-for-republic-day-camp-2027-article-14109101.html",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/12/20261222055926_Sheetal-fi.jpg",
+   "d": "moneycontrol.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Denton detectives link carjacking prankster to dealership theft , car chase",
-   "u": "https://dentonrc.com/news/crime/blotter/denton-detectives-link-carjacking-prankster-to-dealership-theft-car-chase/article_c0b4b8bb-ec5d-496b-a221-f85d65c1c6fb.html",
-   "img": "https://bloximages.newyork1.vip.townnews.com/dentonrc.com/content/tncms/assets/v3/editorial/6/c6/6c6f57c8-57fa-437a-9d99-019b3f53cea1/6a1357c24dd65.image.jpg?crop=1662%2C873%2C0%2C187",
-   "d": "dentonrc.com",
+   "t": "Piyush Goyal to brief Lok Sabha on India trade deals today",
+   "u": "https://www.prokerala.com/news/articles/a1851999.html",
+   "img": "https://www.prokerala.com/news/photos/imgs/1280x720/piyush-goyal-addresses-media-2143879.jpg",
+   "d": "prokerala.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "HiDef moves global headquarters to Workington centre",
-   "u": "https://www.newsandstar.co.uk/news/26837154.hidef-moves-global-headquarters-workington-centre/",
-   "img": "https://www.newsandstar.co.uk/resources/images/21870906.jpg?type=og-image",
-   "d": "newsandstar.co.uk",
-   "time": "20261222T063000Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Congress moves to ban prediction market bets on deaths , assassinations and wars",
-   "u": "https://www.wmtw.com/article/congress-ban-prediction-market-bets-deaths-assassinations-wars/74763062",
-   "img": "https://kubrick.htvapps.com/htv-prod/images/8033dd72-2d2f-4045-ae77-042c559e278f.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.0793xh",
-   "d": "wmtw.com",
-   "time": "20261222T063000Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Five Christmassy Lake District places to visit this December",
-   "u": "https://www.newsandstar.co.uk/news/26823056.five-christmassy-lake-district-places-visit-december/",
-   "img": "https://www.newsandstar.co.uk/resources/images/21754601.jpg?type=og-image",
-   "d": "newsandstar.co.uk",
-   "time": "20261222T063000Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Victorian gas ban overturned : Coalition scraps Labor push for home electrification in new builds",
-   "u": "https://www.smh.com.au/politics/victoria/coalition-scraps-gas-bans-as-critics-warn-of-rising-energy-bills-20261222-p61o54.html",
-   "img": "https://static.ffx.io/images/$zoom_0.1292724609375%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_81/t_crop_custom/q_86%2Cf_auto/d9565926ef7186eddb8e967cb0ca6626b4ae53f8",
-   "d": "smh.com.au",
-   "time": "20261222T063000Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "RBA on tenterhooks about the effect of housing and war",
-   "u": "https://www.juneesoutherncross.com.au/story/9413195/rba-on-tenterhooks-about-the-effect-of-housing-and-war/",
-   "img": "https://www.juneesoutherncross.com.au/images/transform/v1/crop/frm/silverstone-feed-data/633f05f6-734b-4ca1-af93-f3fba2f23205.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-   "d": "juneesoutherncross.com.au",
-   "time": "20261222T063000Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "La Guaira Quake Camp Fire Hits 32 Families",
-   "u": "https://www.riotimesonline.com/la-guaira-quake-camp-fire-hits-32-families/",
-   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/10/venezuela-starlink-licence-2026-catia-la-mar-cover.jpg",
-   "d": "riotimesonline.com",
-   "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
    "t": "Long thaw : How global warming is melting Christmas magic",
@@ -536,47 +168,79 @@
    "img": "https://www.heraldgoa.in/wp-content/uploads/2025/09/herald-goa-Social-Banner-1.jpg",
    "d": "heraldgoa.in",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Doomsday  leads a box - office bonanza despite bad reviews as  Dune  scores with audiences",
-   "u": "http://www.thedailytimes.com/ap/business/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/article_168fde75-14e6-501b-8683-2106d613edd5.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/thedailytimes.com/content/tncms/assets/v3/editorial/5/73/573f337c-2f93-504b-b3ad-b0ed18f889b3/6b24564e66dfb.image.jpg?crop=1763%2C926%2C0%2C124",
-   "d": "thedailytimes.com",
+   "t": "Goa to get maiden Maritime Board in a month",
+   "u": "https://www.heraldgoa.in/goa/goa-to-get-maiden-maritime-board-in-a-month/499698/",
+   "img": "https://www.heraldgoa.in/wp-content/uploads/2025/09/herald-goa-Social-Banner-1.jpg",
+   "d": "heraldgoa.in",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Bank of Jamaica Holds Rate at 6 . 5 %",
-   "u": "https://www.riotimesonline.com/bank-of-jamaica-holds-rate-6-5-percent-december-2026/",
-   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/10/lv25r24b-cover.jpg",
-   "d": "riotimesonline.com",
+   "t": "India rejects Pakistan allegations over Reko Diq attack as baseless",
+   "u": "https://www.business-standard.com/external-affairs-defence-security/news/india-rejects-pakistan-s-allegations-over-reko-diq-attack-as-baseless-126122200030_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/12/thumb/fitandfill/1200X628/1786512465-907.jpg",
+   "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Antiques Roadshow Field Trip : 19th - Century Sioux Artifacts in the Black Hills",
-   "u": "https://artdaily.com/story/24399",
-   "img": "https://artdaily.com/uploads/format-2/trak%201%20y-2-2.jpg",
-   "d": "artdaily.com",
+   "t": "Restrictions on Prayers , Yet Permission for Aarti : What Kind of Preservation is This ?",
+   "u": "https://www.ummid.com/news/2026/12/22/restrictions-on-prayers-yet-permission-for-aarti-what-kind-of-preservation-is-this.html",
+   "img": "https://ummid.com/news/2026/12/22/charminar-hyderabad.webp",
+   "d": "ummid.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Bradford Council responds to  freezing  conditions in market | Bradford Telegraph and Argus",
-   "u": "https://www.thetelegraphandargus.co.uk/news/26837067.bradford-council-responds-freezing-conditions-market/",
-   "img": "https://www.thetelegraphandargus.co.uk/resources/images/21872014.jpg?type=og-image&xType=0&yType=449",
-   "d": "thetelegraphandargus.co.uk",
+   "t": "Cement stocks ACC , Ambuja , HeidelbergCement , India Cements hit 52 - week lows",
+   "u": "https://www.business-standard.com/markets/news/cement-stocks-acc-ambuja-heidelbergcement-india-cements-hit-52-week-lows-126122200241_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/21/thumb/fitandfill/1200X628/1789999254-6468.jpg",
+   "d": "business-standard.com",
    "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "cat": "bharat-en"
   },
   {
-   "t": "Flames vs . Stars Time , TV & Live Stream – 12 / 22 / 2026",
-   "u": "https://khey1380.iheart.com/content/2026-12-22-flames-vs-stars-time-tv-live-stream-12222026/",
-   "img": "https://i.iheart.com/v3/re/assets.getty/6b29d2ac951bb15a6c3f5ccb?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "d": "khey1380.iheart.com",
-   "time": "20261222T063000Z",
-   "cat": "vyapar"
+   "t": "किम जोंग उन के आलीशान ठिकानों में हुए बदलाव क्या उत्तर कोरिया की सत्ता के बारे में कोई संकेत देते हैं?",
+   "u": "https://www.bbc.com/hindi/articles/crz66wdjvy06o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg",
+   "d": "bbc.com",
+   "time": "20261222T145416Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "राहुल गांधी बोले, 'बीजेपी में जाना है तो डरपोक लोग कांग्रेस छोड़कर चले जाएं, मुझे निडर लोग चाहिए'",
+   "u": "https://www.bbc.co.uk/hindi/live/c64ggdlvdjq3t?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/9d053e00-fe19-11f1-83aa-1be806eb3ef7.jpg",
+   "d": "bbc.com",
+   "time": "",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "पीएम मोदी ने याद किया संसद में योगी का रोना, बोले- 'उनके आंसू रुक नहीं रहे थे'",
+   "u": "https://www.bbc.com/hindi/articles/cmrll8j8en5lo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6229/live/be672420-fe08-11f1-946f-6352b676968a.jpg",
+   "d": "bbc.com",
+   "time": "20261222T133816Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "पाकिस्तान के कराची पोर्ट पर आठ महीने से फंसे छह भारतीय नाविक",
+   "u": "https://www.bbc.com/hindi/watch/c60mm0ryk8lyo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/465b/live/22265970-fe0b-11f1-b462-6bbda1ac84cb.png",
+   "d": "bbc.com",
+   "time": "20261222T134013Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "कैसे एक एआई टूल ने साइबर हमलों को दी नई ताक़त?",
+   "u": "https://www.bbc.com/hindi/articles/cw05335d996yo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13c7/live/590a32b0-faf8-11f1-80c4-a99833a66197.jpg",
+   "d": "bbc.com",
+   "time": "20261222T114807Z",
+   "cat": "bharat-hi"
   },
   {
    "t": "'पाकिस्तान में था तो सपने नहीं थे', क्वेटा में मज़दूरी करने वाला शख़्स पेरिस फ़ैशन वीक कैसे पहुँचा?",
@@ -595,14 +259,6 @@
    "cat": "bharat-hi"
   },
   {
-   "t": "जापान में 55 हैम्स्टर को मारने वाले शख़्स को 18 महीने की जेल",
-   "u": "https://www.bbc.co.uk/hindi/live/c64ggdlvdjq3t?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f85/live/0798d7d0-fdf8-11f1-aeca-836e7cd560a6.jpg",
-   "d": "bbc.com",
-   "time": "",
-   "cat": "bharat-hi"
-  },
-  {
    "t": "शाहरुख़ की फ़िल्म 'किंग' में नुसरत फ़तह अली ख़ान का गाना, पाकिस्तान में इसको लेकर कैसी चर्चा",
    "u": "https://www.bbc.com/hindi/articles/cqkgg2nl665lo?at_medium=RSS&at_campaign=rss",
    "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71b2/live/d959a6c0-fde7-11f1-b462-6bbda1ac84cb.jpg",
@@ -611,43 +267,11 @@
    "cat": "bharat-hi"
   },
   {
-   "t": "चावल में तय लिमिट से ज़्यादा पेस्टिसाइड्स कितना ख़तरनाक?",
-   "u": "https://www.bbc.com/hindi/watch/cqdjjelg01k1o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4f3/live/a074c210-fdf4-11f1-aeca-836e7cd560a6.jpg",
-   "d": "bbc.com",
-   "time": "20261222T105353Z",
-   "cat": "bharat-hi"
-  },
-  {
    "t": "पीएसएल की टीम का राजस्थान रॉयल्स पर तंज़, 'आईपीएल के 19 सीजन में सिर्फ़ एक ट्रॉफ़ी', 2008 के मैच का क्यों किया ज़िक्र",
    "u": "https://www.bbc.com/hindi/articles/cm2kkdxqqg1do?at_medium=RSS&at_campaign=rss",
    "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0009/live/62258310-fdcb-11f1-b2f6-7d2aec39299e.jpg",
    "d": "bbc.com",
    "time": "20261222T063017Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "'बार-बार वही पुरानी और घिसी-पिटी बातें', पाकिस्तान के आरोपों पर भारत ने क्या कहा?",
-   "u": "https://www.bbc.com/hindi/articles/cvp88eep0weno?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47a3/live/c175eb60-fdb3-11f1-be4f-9f71e6ccfbe5.jpg",
-   "d": "bbc.com",
-   "time": "20261222T030412Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "'मुझे लगता है कि गर्भनिरोधक इंजेक्शन की वजह से चार ब्रेन ट्यूमर हुए'",
-   "u": "https://www.bbc.com/hindi/articles/cmx2xx4g3zp0o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e97/live/6878ae70-f869-11f1-9530-a1ac7bb3bb16.jpg",
-   "d": "bbc.com",
-   "time": "20261222T045340Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "विदेशी नागरिकों के भारत में प्रदर्शन पर रोक, सरकार ने इमिग्रेशन नियमों में और क्या-क्या बदलाव किए",
-   "u": "https://www.bbc.com/hindi/articles/cmd66qqq629po?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d7c3/live/6cd02ed0-fda5-11f1-8fc6-931fb6ee4b82.jpg",
-   "d": "bbc.com",
-   "time": "20261222T013914Z",
    "cat": "bharat-hi"
   },
   {
@@ -707,6 +331,14 @@
    "cat": "bharat-hi"
   },
   {
+   "t": "'बार-बार वही पुरानी और घिसी-पिटी बातें', पाकिस्तान के आरोपों पर भारत ने क्या कहा?",
+   "u": "https://www.bbc.com/hindi/articles/cvp88eep0weno?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47a3/live/c175eb60-fdb3-11f1-be4f-9f71e6ccfbe5.jpg",
+   "d": "bbc.com",
+   "time": "20261222T030412Z",
+   "cat": "bharat-hi"
+  },
+  {
    "t": "ब्रिटेन में ग्रूमिंग गैंग्स पर जाँच: 'बच्चियों के साथ गैंगरेप, क़ब्र तक खुदवाई गई'",
    "u": "https://www.bbc.com/hindi/articles/cw1ll59yl9veo?at_medium=RSS&at_campaign=rss",
    "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8fcc/live/32b3aaf0-fb35-11f1-876a-434c2f79affa.jpg",
@@ -731,14 +363,6 @@
    "cat": "bharat-hi"
   },
   {
-   "t": "लंदन में बलात्कार के आरोपों के बाद दो सऊदी राजनयिक देश छोड़कर भागे, सऊदी अरब को ब्रिटेन की चेतावनी",
-   "u": "https://www.bbc.com/hindi/articles/cwm22n00z37eo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
-   "d": "bbc.com",
-   "time": "20261221T143518Z",
-   "cat": "bharat-hi"
-  },
-  {
    "t": "'मेल मेनोपॉज़' से जूझ रहे पुरुषों की शिकायत, 'लक्षणों को नज़रअंदाज़ कर दिया जाता है'",
    "u": "https://www.bbc.com/hindi/articles/cwlyynly579ro?at_medium=RSS&at_campaign=rss",
    "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82fa/live/cb63fb80-fae8-11f1-a992-c729a2a68608.jpg",
@@ -752,6 +376,22 @@
    "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df07/live/28bd02b0-fc68-11f1-b7f3-55e8567b0163.jpg",
    "d": "bbc.com",
    "time": "20261221T121744Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "'मुझे लगता है कि गर्भनिरोधक इंजेक्शन की वजह से चार ब्रेन ट्यूमर हुए'",
+   "u": "https://www.bbc.com/hindi/articles/cmx2xx4g3zp0o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e97/live/6878ae70-f869-11f1-9530-a1ac7bb3bb16.jpg",
+   "d": "bbc.com",
+   "time": "20261222T045340Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "विदेशी नागरिकों के भारत में प्रदर्शन पर रोक, सरकार ने इमिग्रेशन नियमों में और क्या-क्या बदलाव किए",
+   "u": "https://www.bbc.com/hindi/articles/cmd66qqq629po?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d7c3/live/6cd02ed0-fda5-11f1-8fc6-931fb6ee4b82.jpg",
+   "d": "bbc.com",
+   "time": "20261222T013914Z",
    "cat": "bharat-hi"
   },
   {
@@ -779,28 +419,388 @@
    "cat": "bharat-hi"
   },
   {
-   "t": "पीएम मोदी ने किया उद्घाटन, 1,800 करोड़ ख़र्च कर बने 30 हज़ार घर, फिर भी मज़दूर क्यों नहीं रहना चाहते यहां?",
-   "u": "https://www.bbc.com/hindi/articles/c64gnnkx89eqo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8602/live/2022fc80-fae3-11f1-9a3b-5d1eca5dc5f4.jpg",
-   "d": "bbc.com",
-   "time": "20261218T130341Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "एक हफ़्ते में विराट कोहली के दो शतक: सचिन के रिकॉर्ड और 2027 विश्व कप को लेकर क्या है चर्चा?",
-   "u": "https://www.bbc.com/hindi/articles/ckdd1d8p6qd3o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a277/live/4632c6e0-fc1d-11f1-b87a-1f584752ee01.jpg",
-   "d": "bbc.com",
-   "time": "20261220T044222Z",
-   "cat": "bharat-hi"
-  },
-  {
    "t": "कैसे बनेगा भारत का नया चुनावी नक़्शा, क्या रुक सकती है 'जेरिमेंडरिंग'?",
    "u": "https://www.bbc.com/hindi/articles/cqvg223xd6ryo?at_medium=RSS&at_campaign=rss",
    "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c78/live/2ecda6c0-fa3b-11f1-9bf3-3358e77b22d3.jpg",
    "d": "bbc.com",
    "time": "20261219T095159Z",
    "cat": "bharat-hi"
+  },
+  {
+   "t": "चावल में तय लिमिट से ज़्यादा पेस्टिसाइड्स कितना ख़तरनाक?",
+   "u": "https://www.bbc.com/hindi/watch/cqdjjelg01k1o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4f3/live/a074c210-fdf4-11f1-aeca-836e7cd560a6.jpg",
+   "d": "bbc.com",
+   "time": "20261222T105353Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "समंदर के छिपे इस ख़ज़ाने को हासिल करना चाहते हैं अमेरिका और चीन- दुनिया जहान",
+   "u": "https://www.bbc.com/hindi/watch/cqr77rxkkp4po?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/105a/live/eb247130-fd49-11f1-83aa-1be806eb3ef7.jpg",
+   "d": "bbc.com",
+   "time": "20261221T142717Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "Backward classes federation urges Karnataka government to release caste survey data for public consultation",
+   "u": "https://www.thehindu.com/news/national/karnataka/backward-classes-federation-urges-karnataka-government-to-release-caste-survey-data-for-public-consultation/article71845481.ece",
+   "img": "https://th-i.thgim.com/public/incoming/8zl0h/article71846130.ece/alternates/LANDSCAPE_1200/_DSC8726.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T153025Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
+   "u": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece",
+   "img": "https://th-i.thgim.com/public/incoming/3qn94w/article71831514.ece/alternates/LANDSCAPE_1200/collage.png",
+   "d": "thehindu.com",
+   "time": "20261222T153015Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Army chief visits Morocco to strengthen bilateral defence ties",
+   "u": "https://www.thehindu.com/news/national/army-chief-visits-morocco-to-strengthen-bilateral-defence-ties/article71845472.ece",
+   "img": "https://th-i.thgim.com/public/incoming/k51d0h/article71846124.ece/alternates/LANDSCAPE_1200/20261216103L.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T152745Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Kannada activists stage protest against singing, dancing to non-Kannada songs inside metro coaches",
+   "u": "https://www.thehindu.com/news/national/karnataka/kannada-activists-stage-protest-against-singing-dancing-to-non-kannada-songs-inside-metro-coaches/article71845597.ece",
+   "img": "https://th-i.thgim.com/public/incoming/xwrdqs/article71846121.ece/alternates/LANDSCAPE_1200/On-board-BengalG99GQ41CL.3.jpg.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T152719Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "DVAC conducts searches at former DMK Minister Sakkarapani’s residence in disproportionate assets case",
+   "u": "https://www.thehindu.com/news/national/tamil-nadu/dvac-conducts-searches-at-former-minister-sakkarapanis-residence-in-disproportionate-assets-case/article71844181.ece",
+   "img": "https://th-i.thgim.com/public/news/national/tamil-nadu/h3ugmk/article71844274.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-22%20at%2011.38.28.jpeg",
+   "d": "thehindu.com",
+   "time": "20261222T152637Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Robbery accused taken to jewellery shop for evidence collection",
+   "u": "https://www.thehindu.com/news/national/kerala/robbery-accused-taken-to-jewellery-shop-for-evidence-collection/article71845855.ece",
+   "img": "https://th-i.thgim.com/public/news/national/kerala/hnquhr/article71845838.ece/alternates/LANDSCAPE_1200/Rob.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T152425Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Coal Minister promises strict action against guilty for Chinakuri mine blast",
+   "u": "https://www.thehindu.com/news/national/coal-minister-promises-strict-action-against-guilty-for-chinakuri-mine-blast/article71845447.ece",
+   "img": "https://th-i.thgim.com/public/incoming/us7tey/article71846087.ece/alternates/LANDSCAPE_1200/20261222547L.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T151835Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Surprise checks reveal rampant violations at blood storage centres in Andhra Pradesh",
+   "u": "https://www.thehindu.com/news/national/andhra-pradesh/surprise-checks-reveal-rampant-violations-at-blood-storage-centres-in-andhra-pradesh/article71844985.ece",
+   "img": "https://th-i.thgim.com/public/incoming/87p8aq/article71846059.ece/alternates/LANDSCAPE_1200/10745_22_12_2026_20_33_47_1_IMG_20261222_WA0076.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T151414Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "APSPDCL takes action against Sun Shine Infratech for failing to complete works",
+   "u": "https://www.thehindu.com/news/national/andhra-pradesh/apspdcl-takes-action-against-sun-shine-infratech-for-failing-to-complete-works/article71845618.ece",
+   "img": "https://th-i.thgim.com/public/incoming/ozs1o8/article71846029.ece/alternates/LANDSCAPE_1200/10745_22_12_2026_19_46_2_1_IMG_20261222_WA0069.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T151246Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Yaduveer takes up human-elephant conflict with Centre",
+   "u": "https://www.thehindu.com/news/national/karnataka/yaduveer-takes-up-human-elephant-conflict-with-centre/article71845994.ece",
+   "img": "https://th-i.thgim.com/public/incoming/z8lq6o/article71846000.ece/alternates/LANDSCAPE_1200/2303_22_12_2026_19_57_18_1_MPHDKMEETING.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T151230Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Andhra Pradesh targets 160 GW renewable energy capacity",
+   "u": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-targets-160-gw-renewable-energy-capacity/article71845381.ece",
+   "img": "https://th-i.thgim.com/public/incoming/ina85t/article71846031.ece/alternates/LANDSCAPE_1200/A.P.-govt.-keepGT1GV3F46.3.jpg.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T151135Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Gen Z’s sense of justice should not become devoid of roots, says Binoy Viswam",
+   "u": "https://www.thehindu.com/news/national/kerala/gen-zs-sense-of-justice-should-not-become-devoid-of-roots-says-binoy-viswam/article71845503.ece",
+   "img": "https://th-i.thgim.com/public/incoming/ftodkv/article71846016.ece/alternates/LANDSCAPE_1200/80692_22_12_2026_19_26_13_1_23TVKZBINOYVISWAM.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T150810Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "53rd National Science Exhibition concludes in Puducherry",
+   "u": "https://www.thehindu.com/news/cities/puducherry/53rd-national-science-exhibition-concludes/article71844769.ece",
+   "img": "https://th-i.thgim.com/public/incoming/1lbyac/article71846006.ece/alternates/LANDSCAPE_1200/2786_22_12_2026_17_23_29_3_12PY22_SCIENCE_STUDENTS_5.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T150722Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Underground pipelines help Raichur farmers move away from water-intensive paddy",
+   "u": "https://www.thehindu.com/news/national/karnataka/underground-pipelines-help-raichur-farmers-move-away-from-water-intensive-paddy/article71831668.ece",
+   "img": "https://th-i.thgim.com/public/news/cities/bangalore/6q0tod/article71831662.ece/alternates/LANDSCAPE_1200/LPI%2019.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T150437Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "M.K. Raghavan flags ₹450-crore Kozhikode railway station redevelopment delay in Lok Sabha",
+   "u": "https://www.thehindu.com/news/national/kerala/mk-raghavan-flags-450-crore-kozhikode-railway-station-redevelopment-delay-in-lok-sabha/article71845308.ece",
+   "img": "https://th-i.thgim.com/public/incoming/cs89f/article71845988.ece/alternates/LANDSCAPE_1200/80692_22_12_2026_19_46_25_1_23TVKZRAILWAY.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T150242Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Ensure all eligible tribals get welfare benefits, Minister tells officials",
+   "u": "https://www.thehindu.com/news/national/andhra-pradesh/ensure-all-eligible-tribals-get-welfare-benefits-minister-tells-officials/article71845850.ece",
+   "img": "https://th-i.thgim.com/public/incoming/qq2cvn/article71845993.ece/alternates/LANDSCAPE_1200/10745_22_12_2026_20_14_16_1_IMG_20261222_WA0072.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T150241Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Ramakrishna Mission spends ₹713 crore on education, benefiting 2.9 lakh students in 2025-26",
+   "u": "https://www.thehindu.com/education/ramakrishna-mission-spends-713-crore-on-education-benefiting-29-lakh-students-in-2025-26/article71845920.ece",
+   "img": "https://th-i.thgim.com/public/education/cyqu2u/article71845976.ece/alternates/LANDSCAPE_1200/image%2020.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T150006Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Forest officers warn against wild elephant movement in Khanapur",
+   "u": "https://www.thehindu.com/news/national/karnataka/forest-officers-warn-against-wild-elephant-movement-in-khanapur/article71845696.ece",
+   "img": "https://th-i.thgim.com/public/incoming/tyupji/article71845979.ece/alternates/LANDSCAPE_1200/9727_17_9_2026_11_3_21_2_18BGMELEPHANTHERDKHANAPUR1.JPEG",
+   "d": "thehindu.com",
+   "time": "20261222T145953Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Mysuru develops six Miyawaki forests with 98,000 saplings",
+   "u": "https://www.thehindu.com/news/national/karnataka/mysuru-develops-six-miyawaki-forests-with-98000-saplings/article71845943.ece",
+   "img": "https://th-i.thgim.com/public/incoming/5eb40d/article71845967.ece/alternates/LANDSCAPE_1200/2303_22_12_2026_15_37_35_1_MIYAWAKIFOREST.JPEG",
+   "d": "thehindu.com",
+   "time": "20261222T145916Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Congress supports women’s reservation, says Yathindra Siddaramaiah",
+   "u": "https://www.thehindu.com/news/national/karnataka/congress-supports-womens-reservation-says-yathindra-siddaramaiah/article71844794.ece",
+   "img": "https://th-i.thgim.com/public/incoming/xu4mjp/article71845959.ece/alternates/LANDSCAPE_1200/E-Khata-drive-tGUJGTPKI7.4.jpg.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T145841Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "UDF’s liquor policy caters to liquor lobby, including other State distilleries, by disallowing liquor manufacturing units in Keralam: CPI(M)",
+   "u": "https://www.thehindu.com/news/national/kerala/udfs-liquor-policy-caters-to-liquor-lobby-including-other-state-distilleries-by-disallowing-liquor-manufacturing-units-in-keralam-cpim/article71845658.ece",
+   "img": "https://th-i.thgim.com/public/incoming/t950ov/article71845960.ece/alternates/LANDSCAPE_1200/Preventing-archGQKGUGBMN.3.jpg.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T145535Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Renowned mathematician Srinivasa Ramanujan remembered",
+   "u": "https://www.thehindu.com/news/national/andhra-pradesh/renowned-mathematician-srinivasa-ramanujan-remembered/article71845470.ece",
+   "img": "https://th-i.thgim.com/public/incoming/s1xm52/article71845941.ece/alternates/LANDSCAPE_1200/10745_22_12_2026_17_53_16_1_IMG_20261222_WA0048.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T145505Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Krishna Byre Gowda cites Assam example to illustrate risks of arbitrary boundary changes",
+   "u": "https://www.thehindu.com/news/national/karnataka/krishna-byre-gowda-cites-assam-example-to-illustrate-risks-of-arbitrary-boundary-changes/article71844983.ece",
+   "img": "https://th-i.thgim.com/public/incoming/p76dfp/article71845928.ece/alternates/LANDSCAPE_1200/_JAI9468.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T145137Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Andhra Pradesh reviewing school safety protocols, says Lokesh",
+   "u": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-reviewing-school-safety-protocols-says-lokesh/article71844734.ece",
+   "img": "https://th-i.thgim.com/public/incoming/373xr2/article71845939.ece/alternates/LANDSCAPE_1200/Mega-Parent-TeaGK4GUL483.3.jpg.jpg",
+   "d": "thehindu.com",
+   "time": "20261222T145133Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "AIISH, Health Dept. sign MoU to strengthen newborn hearing screening",
+   "u": "https://www.thehindu.com/news/national/karnataka/aiish-health-dept-sign-mou-to-strengthen-newborn-hearing-screening/article71845865.ece",
+   "img": "https://th-i.thgim.com/public/incoming/cw5fxc/article71845881.ece/alternates/LANDSCAPE_1200/2303_22_12_2026_15_33_43_1_AIISHMOU.JPG",
+   "d": "thehindu.com",
+   "time": "20261222T144948Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "u": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+   "d": "bbc.com",
+   "time": "20261222T125735Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "China and EU criticise US move to restrict AI chip exports",
+   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "d": "bbc.com",
+   "time": "20261222T143828Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Judges to deliver verdict in trial over Maradona's death",
+   "u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+   "d": "bbc.com",
+   "time": "20261222T152332Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "u": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
+   "d": "bbc.com",
+   "time": "20261222T060017Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "u": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "d": "bbc.com",
+   "time": "20261222T140748Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+   "d": "bbc.com",
+   "time": "20261222T115642Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Iran blames US for deadly drone strike in Iraq",
+   "u": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
+   "d": "bbc.com",
+   "time": "20261222T124713Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "India bans foreigners from joining anti-government protests",
+   "u": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
+   "d": "bbc.com",
+   "time": "20261222T074608Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+   "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+   "d": "bbc.com",
+   "time": "20261222T124234Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "u": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
+   "d": "bbc.com",
+   "time": "20261222T114009Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Singapore jails man who punched passenger for reclining seat on flight",
+   "u": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg",
+   "d": "bbc.com",
+   "time": "20261222T091143Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Beirut port blast judge issues new arrest warrants for former senior officials",
+   "u": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8418/live/5a0c0bf0-fd61-11f1-bba1-1dc7aaef0ea9.jpg",
+   "d": "bbc.com",
+   "time": "20261221T173819Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "US passes bill to ban prediction market bets on death and war",
+   "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+   "d": "bbc.com",
+   "time": "20261222T025557Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+   "d": "bbc.com",
+   "time": "20261221T175927Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Two polar bears killed in Iceland after rare sighting in country",
+   "u": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+   "d": "bbc.com",
+   "time": "20261221T185837Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Greenland's PM says plan made in case he was seized by US",
+   "u": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35cc/live/78cb51f0-fdd8-11f1-b462-6bbda1ac84cb.jpg",
+   "d": "bbc.com",
+   "time": "20261221T164735Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Inside the fight to stop Ebola spreading in DR Congo",
+   "u": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/77b25790-fd7a-11f1-bba7-8df62552dfa9.jpg",
+   "d": "bbc.com",
+   "time": "20261222T073532Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "SpaceX successfully catches booster after Starship rocket launch",
+   "u": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+   "d": "bbc.com",
+   "time": "20261221T221331Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+   "u": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92af/live/f0b88850-fd37-11f1-bbf3-2f61110603a9.jpg",
+   "d": "bbc.com",
+   "time": "20261221T123125Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+   "u": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg",
+   "d": "bbc.com",
+   "time": "20261221T062440Z",
+   "cat": "duniya"
   }
  ]
 }
