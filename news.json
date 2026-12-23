@@ -1,196 +1,185 @@
 {
- "edition": "बुधवार, 23 दिसंबर 2026 — रात 9 बजे",
- "updated_at": "2026-12-23T21:00:00+05:30",
+ "edition": "गुरुवार, 24 दिसंबर 2026 — सुबह 5 बजे",
+ "updated_at": "2026-12-24T05:00:00+05:30",
  "stories": [
   {
-   "id": "2026-12-23-21-bharat-1",
+   "body_en": "Wipro founder Azim Premji has been named the recipient of the 2026 Indira Gandhi Prize for Peace, Disarmament and Development. The international jury, chaired by former national security adviser Shivshankar Menon, cited his contribution to business, philanthropy and nation-building.\n\nThe jury noted his work in strengthening public education, healthcare and institutions of social development alongside ethical enterprise. Premji set up the Azim Premji Foundation in 2001. The prize carries a cash award of Rs 1 crore and a citation.",
+   "body_hi": "विप्रो के संस्थापक अज़ीम प्रेमजी को शांति, निरस्त्रीकरण और विकास के लिए 2026 का इंदिरा गांधी पुरस्कार देने का ऐलान किया गया है। पूर्व राष्ट्रीय सुरक्षा सलाहकार शिवशंकर मेनन की अध्यक्षता वाली अंतरराष्ट्रीय जूरी ने उनके कारोबार, परोपकार और राष्ट्र-निर्माण में योगदान को इसकी वजह बताया।\n\nजूरी के मुताबिक प्रेमजी ने नैतिक उद्यम के साथ सार्वजनिक शिक्षा, स्वास्थ्य और सामाजिक विकास के संस्थानों को मजबूत करने में बड़ी भूमिका निभाई। उन्होंने 2001 में अज़ीम प्रेमजी फ़ाउंडेशन की स्थापना की थी। इस पुरस्कार में एक करोड़ रुपये और प्रशस्ति-पत्र दिया जाता है।",
    "cat": "bharat",
-   "title_hi": "राहुल गांधी को चिनाकुरी खदान जाने से रोका गया, आसनसोल में पीड़ित परिवारों से मिले",
-   "title_en": "Rahul Gandhi stopped from visiting Chinakuri mine, meets victims' families in Asansol",
-   "body_hi": "लोकसभा में नेता प्रतिपक्ष राहुल गांधी को बुधवार को पुलिस ने चिनाकुरी कोलियरी नंबर 3 जाने से रोक दिया। इसी खदान में 13 दिसंबर के हादसे में कम से कम 42 मजदूरों की मौत हुई थी और कई अब भी लापता बताए गए हैं। पुलिस ने कहा कि बचाव कार्य जारी होने के कारण खदान क्षेत्र में BNSS की धारा 163 के तहत निषेधाज्ञा लागू है।\n\nराहुल गांधी ने आसनसोल में मृत और लापता मजदूरों के परिवारों से मुलाकात की और सरकार से वादा किया गया मुआवजा समेत हर संभव मदद देने की मांग की। केंद्र और पश्चिम बंगाल सरकार की ओर से मृतकों के परिजनों को 99 लाख रुपये मुआवजे की घोषणा की गई थी। खदान से अब तक 36 शव निकाले जा चुके हैं, जबकि छह और शव अंदर मिलने की जानकारी दी गई है।",
-   "body_en": "Leader of the Opposition in the Lok Sabha Rahul Gandhi was stopped by police on Wednesday from visiting Chinakuri Colliery No. 3, where an accident on December 13 had left at least 42 workers dead and several others missing. Police said prohibitory orders under Section 163 of the BNSS were in force at the mine because rescue work was continuing.\n\nGandhi met the families of the deceased and missing workers in Asansol and urged the government to provide all possible help, including the compensation it had promised. The Union and West Bengal governments had announced compensation of Rs 99 lakh for the next of kin. Thirty-six bodies have been recovered from the mine so far, while six more bodies have been located inside.",
+   "id": "2026-12-24-05-bharat-1",
+   "img": "https://media.assettype.com/deccanherald%2F2026-12-22%2F5jn8842q%2Ffile82jrsl0iat1196gndnv816x9.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+   "source": "Deccan Herald",
+   "source_url": "https://www.deccanherald.com/india/azim-premji-to-get-indira-gandhi-prize-for-peace-disarmament-and-development-4263779",
+   "tags": [
+    "#AzimPremji",
+    "#IndiraGandhiPrize",
+    "#Wipro",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Azim Premji chosen for 2026 Indira Gandhi Peace Prize",
+   "title_hi": "अज़ीम प्रेमजी को 2026 का इंदिरा गांधी शांति पुरस्कार",
+   "page": "khabar/2026-12-24-05-bharat-1.html"
+  },
+  {
+   "body_en": "The Indian Air Force has formally inducted the indigenously developed HTT-40 basic trainer aircraft, named 'Ankur', at Air Force Station Tambaram in Chennai. Built by Hindustan Aeronautics Limited (HAL), the turboprop will be used for basic flying training of trainee pilots and is meant to reduce dependence on foreign platforms.\n\nChief of the Air Staff Air Chief Marshal Ashutosh Dixit said the aircraft's indigenous content is a little over 61 per cent. The IAF has contracted HAL for 70 HTT-40 aircraft, of which the first three were delivered in September. The trainer has a glass cockpit, modern avionics and zero-zero ejection seats, and a simulator was also inaugurated alongside it.",
+   "body_hi": "भारतीय वायुसेना ने चेन्नई के तांबरम वायुसेना स्टेशन पर स्वदेशी बुनियादी प्रशिक्षण विमान HTT-40 को औपचारिक रूप से शामिल किया है, जिसे 'अंकुर' नाम दिया गया है। हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL) द्वारा बनाया गया यह टर्बोप्रॉप विमान प्रशिक्षु पायलटों की शुरुआती उड़ान ट्रेनिंग के लिए इस्तेमाल होगा और विदेशी विमानों पर निर्भरता घटाएगा।\n\nवायुसेना प्रमुख एयर चीफ़ मार्शल आशुतोष दीक्षित ने बताया कि विमान में स्वदेशी सामग्री 61 प्रतिशत से अधिक है। वायुसेना ने HAL से 70 ऐसे विमानों का अनुबंध किया है, जिनमें से पहले तीन सितंबर में मिल चुके हैं। विमान में ग्लास कॉकपिट, आधुनिक एवियोनिक्स और ज़ीरो-ज़ीरो इजेक्शन सीटें हैं, और इसके साथ एक सिम्युलेटर भी शुरू किया गया है।",
+   "cat": "bharat",
+   "id": "2026-12-24-05-bharat-2",
+   "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-103954,resizemode-75,msid-136939684/news/defence/iaf-inducts-indigenous-htt-40-trainer-aircraft-named-ankur.jpg",
+   "source": "The Economic Times",
+   "source_url": "https://economictimes.indiatimes.com/news/defence/iaf-inducts-indigenous-htt-40-trainer-aircraft-named-ankur/articleshow/136939684.cms",
+   "tags": [
+    "#IAF",
+    "#HTT40",
+    "#Ankur",
+    "#TaazaKhabar"
+   ],
+   "title_en": "IAF inducts indigenous HTT-40 'Ankur' trainer aircraft",
+   "title_hi": "वायुसेना में शामिल हुआ स्वदेशी प्रशिक्षण विमान HTT-40 'अंकुर'",
+   "page": "khabar/2026-12-24-05-bharat-2.html"
+  },
+  {
+   "body_en": "The Indian Institute of Management (IIM) Indore declared the CAT 2026 results on December 23. Candidates can log in at the official website, iimcat.ac.in, to view and download their scorecards. Twelve candidates have secured the 100 percentile this year, comprising three women and nine men.\n\nAmong the 100 percentilers, eight are from engineering backgrounds and four from non-engineering disciplines. Another 24 candidates achieved the 99.99 percentile. The examination was held on November 29, 2026, across three slots, and the score will remain valid until December 31, 2027.",
+   "body_hi": "भारतीय प्रबंधन संस्थान (IIM) इंदौर ने 23 दिसंबर को CAT 2026 का परिणाम जारी कर दिया है। अभ्यर्थी आधिकारिक वेबसाइट iimcat.ac.in पर लॉगिन करके अपना स्कोरकार्ड देख और डाउनलोड कर सकते हैं। इस बार 12 अभ्यर्थियों ने 100 पर्सेंटाइल हासिल किया है, जिनमें 3 महिलाएँ और 9 पुरुष हैं।\n\n100 पर्सेंटाइल पाने वालों में 8 इंजीनियरिंग पृष्ठभूमि से हैं, जबकि 4 अन्य विषयों से हैं। इसके अलावा 24 अभ्यर्थियों को 99.99 पर्सेंटाइल मिला है। परीक्षा 29 नवंबर 2026 को तीन सत्रों में हुई थी और यह स्कोर 31 दिसंबर 2027 तक मान्य रहेगा।",
+   "cat": "bharat",
+   "id": "2026-12-24-05-bharat-3",
+   "img": "https://img.jagranjosh.com/images/2026/12/23/article/image/cat-2026-scorecard-1798021810561.png",
+   "source": "Jagran Josh",
+   "source_url": "https://www.jagranjosh.com/lite/news/cat-2026-scorecard-released-at-iimcat-ac-in-check-direct-link-and-percentile-here-189651",
+   "tags": [
+    "#CAT2026",
+    "#IIMIndore",
+    "#MBA",
+    "#TaazaKhabar"
+   ],
+   "title_en": "CAT 2026 results declared, 12 candidates score 100 percentile",
+   "title_hi": "CAT 2026 का परिणाम जारी, 12 अभ्यर्थियों को 100 पर्सेंटाइल",
+   "page": "khabar/2026-12-24-05-bharat-3.html"
+  },
+  {
+   "body_en": "Pakistani air strikes on three civilian homes in Afghanistan's Paktika province killed at least 12 people and injured 20, a deputy spokesperson for the Afghan Taliban government, Hamdullah Fitrat, said on Wednesday. Most of those killed and injured were women and children, he said. The strikes hit the Dangar Lagad area of Barmal district.\n\nPakistan's Information Minister Attaullah Tarar said the strikes killed 19 militants and targeted their hideouts. The strikes came a day after Pakistan's military said it had evidence of Afghanistan's involvement in the December 4 attack on the Reko Diq copper-gold mine that killed eight people.",
+   "body_hi": "अफ़ग़ानिस्तान के पक्तिका प्रांत में तीन नागरिक घरों पर हुए पाकिस्तानी हवाई हमलों में कम से कम 12 लोग मारे गए और 20 घायल हुए, अफ़ग़ान तालिबान सरकार के उप प्रवक्ता हमदुल्लाह फ़ितरत ने बुधवार को बताया। उनके मुताबिक मरने और घायल होने वालों में ज़्यादातर महिलाएँ और बच्चे हैं। हमले बरमल ज़िले के दंगर लगद इलाक़े में हुए।\n\nपाकिस्तान की ओर से सूचना मंत्री अताउल्लाह तारड़ ने कहा कि हमलों में 19 आतंकी मारे गए और निशाना उनके ठिकाने थे। यह कार्रवाई उस बयान के एक दिन बाद हुई जिसमें पाकिस्तानी सेना ने 4 दिसंबर को रेको डिक ताँबा-सोना खदान पर हुए हमले में अफ़ग़ानिस्तान की संलिप्तता के सबूत होने का दावा किया था, जिसमें आठ लोग मारे गए थे।",
+   "cat": "duniya",
+   "id": "2026-12-24-05-duniya-1",
+   "img": "https://th-i.thgim.com/public/incoming/k53llj/article71847770.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiGNGGJ4P52.3.jpg.jpg",
    "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/national/west-bengal/rahul-gandhi-west-bengal-visit-blast-hit-chinakuri-mine/article71848149.ece",
-   "img": "https://th-i.thgim.com/public/incoming/cna4l6/article71848357.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-23%20at%202.45.32%20PM.jpeg",
+   "source_url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
    "tags": [
-    "#ChinakuriMine",
-    "#RahulGandhi",
-    "#Asansol",
-    "#WestBengal",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-23-21-bharat-1.html"
-  },
-  {
-   "id": "2026-12-23-21-bharat-2",
-   "cat": "bharat",
-   "title_hi": "ओडिशा के कंधमाल में जनरेटर के धुएं से नौ मजदूरों की दम घुटने से मौत",
-   "title_en": "Nine labourers die of suffocation from generator fumes in Odisha's Kandhamal",
-   "body_hi": "ओडिशा के कंधमाल जिले में इलेक्ट्रिक जनरेटर से निकले जहरीले धुएं को सांस में लेने से नौ मजदूरों की दम घुटने से मौत हो गई। पुलिस के अनुसार ये मजदूर, जिनमें अधिकतर नयागढ़ जिले के निर्माण मजदूर थे, मंगलवार रात सारंगदा क्षेत्र में जनरेटर चालू रखकर सो रहे थे।\n\nमुख्यमंत्री मोहन चरण माझी ने घटना पर शोक जताते हुए राजस्व मंडल आयुक्त स्तर की जांच का आदेश दिया है। उन्होंने मृतकों के परिजनों को चार-चार लाख रुपये की आर्थिक सहायता की घोषणा भी की है। पुलिस सभी मजदूरों की पहचान की पुष्टि कर रही है।",
-   "body_en": "Nine labourers died of suffocation after inhaling toxic fumes from an electric generator in Odisha's Kandhamal district, police said on Wednesday. The workers, mostly construction labourers from Nayagarh district, had slept with the generator running in the Sarangada area on Tuesday night.\n\nChief Minister Mohan Charan Majhi ordered an inquiry at the Revenue Divisional Commissioner level and announced financial assistance of Rs 4 lakh each for the next of kin of the deceased. Police said the identities of all the labourers were being ascertained.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece",
-   "img": "https://th-i.thgim.com/public/incoming/r7lq3r/article71847906.ece/alternates/LANDSCAPE_1200/iStock-1481903146.jpg",
-   "tags": [
-    "#Odisha",
-    "#Kandhamal",
-    "#Labourers",
-    "#IndiaNews",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-23-21-bharat-2.html"
-  },
-  {
-   "id": "2026-12-23-21-bharat-3",
-   "cat": "bharat",
-   "title_hi": "गगनयान का पहला बिना मानव वाला मिशन 2027 की पहली तिमाही में, मानव मिशन 2028 तक",
-   "title_en": "Gaganyaan's first uncrewed mission targeted for early 2027, crewed flight by 2028",
-   "body_hi": "भारत के गगनयान कार्यक्रम का पहला बिना मानव वाला प्रयोगात्मक मिशन 2027 की पहली तिमाही में भेजने का लक्ष्य है, जबकि पहला मानव मिशन 2028 तक भेजा जाएगा। केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने बुधवार को लोकसभा में लिखित जवाब में यह जानकारी दी।\n\nमंत्री ने बताया कि पहले मिशन G1 की तैयारियां आगे बढ़ रही हैं और मानव-रेटेड लॉन्च व्हीकल मार्क-3 के सभी चरण तैयार हैं। G1 के बाद इसी विन्यास में दो और बिना मानव वाले मिशन G2 और G3 भेजे जाएंगे, उसके बाद पहला मानव मिशन H1 होगा।",
-   "body_en": "India's first uncrewed experimental mission under the Gaganyaan programme is targeted for the first quarter of 2027, while the country's first crewed space mission is planned by 2028, Union Minister Dr Jitendra Singh informed the Lok Sabha on Wednesday.\n\nIn a written reply, the minister said preparations for the first uncrewed mission, G1, were progressing, with all stages of the Human Rated Launch Vehicle Mark-3 ready. Two more uncrewed missions, G2 and G3, in an identical configuration will follow before the first crewed mission, H1.",
-   "source": "The Tribune",
-   "source_url": "https://www.tribuneindia.com/news/india/indias-gaganyaan-first-uncrewed-mission-targeted-for-q1-2027/",
-   "img": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTBiNzBjNjgwLWZlZDctMTFmMS05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
-   "tags": [
-    "#Gaganyaan",
-    "#ISRO",
-    "#Space",
-    "#IndiaNews",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-23-21-bharat-3.html"
-  },
-  {
-   "id": "2026-12-23-21-duniya-1",
-   "cat": "duniya",
-   "title_hi": "केन्या इबोला-मुक्त घोषित: 42 दिन तक कोई नया मामला नहीं, नौ मरीजों में दो की मौत हुई थी",
-   "title_en": "Kenya declared Ebola-free after 42 days with no new cases",
-   "body_hi": "केन्या को बुधवार को इबोला-मुक्त घोषित कर दिया गया, क्योंकि आखिरी मरीज के अस्पताल से छुट्टी मिलने के बाद 42 दिन तक कोई नया मामला सामने नहीं आया। स्वास्थ्य मंत्री एडन डुआले ने कहा कि यह अवधि वायरस की अधिकतम ऊष्मायन अवधि से दोगुनी है और विश्व स्वास्थ्य संगठन के दिशा-निर्देशों के अनुरूप है।\n\nकेन्या में कुल नौ मरीज मिले थे, जिनमें दो की मौत हो गई और सात ठीक हो गए। आखिरी मरीज को 11 नवंबर को छुट्टी मिली थी, जिसके बाद 12 नवंबर से 42 दिन की निगरानी अवधि शुरू हुई। अधिकारियों ने कहा कि क्षेत्र में इबोला अभी सक्रिय है, इसलिए सतर्कता जारी रहेगी।",
-   "body_en": "Kenya was declared Ebola-free on Wednesday after completing 42 days without a new confirmed case following the discharge of its last patient. Health Cabinet Secretary Aden Duale said the period, twice the virus's maximum incubation period, was in line with World Health Organisation guidelines.\n\nKenya recorded nine cases in total, including two deaths, while seven patients recovered. The last patient was discharged on November 11 and the 42-day observation period began on November 12. Officials said enhanced surveillance would continue because Ebola remains active in the region.",
-   "source": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1169060",
-   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg",
-   "tags": [
-    "#Kenya",
-    "#Ebola",
-    "#WHO",
-    "#Health",
+    "#Afghanistan",
+    "#Pakistan",
+    "#Airstrikes",
     "#WorldNews"
    ],
-   "page": "khabar/2026-12-23-21-duniya-1.html"
+   "title_en": "12 killed, 20 injured in Pakistani airstrikes in Afghanistan",
+   "title_hi": "अफ़ग़ानिस्तान में पाकिस्तानी हवाई हमलों में 12 की मौत, 20 घायल",
+   "page": "khabar/2026-12-24-05-duniya-1.html"
   },
   {
-   "id": "2026-12-23-21-duniya-2",
+   "body_en": "Oscar-winning actor and filmmaker Clint Eastwood has died at the age of 96. According to a statement by family spokesperson Susie Arons, he died on Tuesday at his ranch in Carmel, California, the seaside town where he once served as mayor.\n\nBest known for films such as Dirty Harry, Unforgiven and Million Dollar Baby, Eastwood remained one of Hollywood's most enduring stars for over six decades. After making his name as an actor, he went on to win Oscars as a director as well.",
+   "body_hi": "ऑस्कर विजेता अभिनेता और फ़िल्मकार क्लिंट ईस्टवुड का 96 वर्ष की आयु में निधन हो गया है। परिवार की प्रवक्ता सूज़ी एरॉन्स के बयान के मुताबिक उनका निधन मंगलवार को कैलिफ़ोर्निया के कार्मेल स्थित उनके रैंच पर हुआ, जहाँ वह कभी महापौर भी रहे थे।\n\n'डर्टी हैरी', 'अनफ़ॉरगिवन' और 'मिलियन डॉलर बेबी' जैसी फ़िल्मों के लिए मशहूर ईस्टवुड छह दशकों से अधिक समय तक हॉलीवुड के सबसे टिकाऊ सितारों में रहे। अभिनेता के रूप में पहचान बनाने के बाद उन्होंने निर्देशन में भी ऑस्कर जीतकर अलग मुक़ाम हासिल किया।",
    "cat": "duniya",
-   "title_hi": "हिज़्बुल्लाह समर्थकों ने बेरूत की सड़कें जाम कीं, निरस्त्रीकरण योजना के खिलाफ प्रदर्शन तेज",
-   "title_en": "Hezbollah supporters block Beirut roads as disarmament protests expand",
-   "body_hi": "हिज़्बुल्लाह समर्थकों ने बुधवार को बेरूत भर में सड़कें जाम कर दीं। ईरान समर्थित इस संगठन को निरस्त्र करने की सरकार की कोशिश के खिलाफ यह प्रदर्शन पिछले तीन हफ्तों में सबसे व्यापक रहा। हवाई अड्डे की मुख्य सड़क बंद होने से कुछ यात्रियों को सामान लेकर पैदल अंतिम हिस्सा तय करना पड़ा।\n\nप्रदर्शन 1 दिसंबर से शुरू हुए थे, जब सरकार ने आधा टन हिज़्बुल्लाह विस्फोटकों की जब्ती का मामला राष्ट्रीय सुरक्षा मामलों की शीर्ष अदालत को भेजा था। प्रधानमंत्री नवाफ सलाम ने सड़कें बंद करने और क्रिसमस ट्री जलाने की आलोचना करते हुए कहा कि इससे कब्जे वाली जमीन वापस नहीं मिलेगी और न ही टूटे घर बनेंगे।",
-   "body_en": "Hezbollah supporters blocked roads across Beirut on Wednesday in an expansion of protests against the government, which is seeking to disarm the Iran-backed movement. The blockages were among the most extensive since the protests began three weeks ago, with passengers forced to walk the final stretch to Beirut airport as major roads to the facility were closed.\n\nThe protests began on December 1 after a government decision to refer the seizure of half a tonne of Hezbollah explosives to Lebanon's top exceptional criminal court. Prime Minister Nawaf Salam said closing Beirut's roads and burning trees would not recover occupied land or rebuild destroyed homes.",
-   "source": "Bangkok Post",
-   "source_url": "https://www.bangkokpost.com/world/3377856/hezbollah-supporters-block-beirut-roads-as-protests-expand",
-   "img": "https://static.bangkokpost.com/media/content/20261223/c1_3377856_261223175444_700.jpg",
+   "id": "2026-12-24-05-duniya-2",
+   "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-78090,resizemode-75,msid-136966565/news/international/world-news/clint-eastwood-dies-at-96-hollywood-loses-one-of-its-most-enduring-stars.jpg",
+   "source": "The Economic Times",
+   "source_url": "https://economictimes.indiatimes.com/news/international/world-news/clint-eastwood-dies-at-96-hollywood-loses-one-of-its-most-enduring-stars/articleshow/136966565.cms",
    "tags": [
-    "#Lebanon",
-    "#Beirut",
-    "#Hezbollah",
-    "#MiddleEast",
+    "#ClintEastwood",
+    "#Hollywood",
     "#WorldNews"
    ],
-   "page": "khabar/2026-12-23-21-duniya-2.html"
+   "title_en": "Hollywood legend Clint Eastwood dies at 96",
+   "title_hi": "हॉलीवुड दिग्गज क्लिंट ईस्टवुड का 96 वर्ष की आयु में निधन",
+   "page": "khabar/2026-12-24-05-duniya-2.html"
   },
   {
-   "id": "2026-12-23-21-duniya-3",
+   "body_en": "US President Donald Trump said on December 22 that he and new Israeli Prime Minister Gadi Eisenkot have no immediate plan to take new military action against Iran. Trump made the remarks after more than an hour of talks with Eisenkot at Mar-a-Lago in Palm Beach, Florida.\n\nEisenkot earlier this month replaced long-time Prime Minister Benjamin Netanyahu. Trump asserted that Iran is on its heels militarily and economically and that new action was not needed at the moment.",
+   "body_hi": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा है कि इज़रायल के नए प्रधानमंत्री गाडी आइज़नकोट के साथ ईरान के ख़िलाफ़ नई सैन्य कार्रवाई की फ़िलहाल कोई योजना नहीं है। ट्रंप ने यह बात मंगलवार को फ़्लोरिडा के मार-ए-लागो में आइज़नकोट के साथ एक घंटे से अधिक चली बातचीत के बाद कही।\n\nआइज़नकोट ने इसी महीने लंबे समय तक प्रधानमंत्री रहे बेंजामिन नेतन्याहू की जगह ली है। ट्रंप का कहना था कि ईरान सैन्य और आर्थिक रूप से कमज़ोर स्थिति में है, इसलिए इस समय नई कार्रवाई की ज़रूरत नहीं है।",
    "cat": "duniya",
-   "title_hi": "संयुक्त राष्ट्र ने गाज़ा और वेस्ट बैंक के लिए 2027 में 4.6 अरब डॉलर की मदद मांगी",
-   "title_en": "UN seeks $4.6 billion for Gaza and the West Bank in 2027",
-   "body_hi": "संयुक्त राष्ट्र और उसके साझेदारों ने 2027 के लिए गाज़ा और वेस्ट बैंक में मानवीय मदद के वास्ते 4.6 अरब डॉलर की अपील जारी की है। योजना का लक्ष्य सबसे कमजोर करीब 30 लाख फिलिस्तीनियों तक जीवनरक्षक मदद, पीड़ा कम करने की सहायता और सुरक्षा सेवाएं पहुंचाना है।\n\nमांगी गई रकम का 88 प्रतिशत से अधिक हिस्सा गाज़ा के लिए है, बाकी वेस्ट बैंक के लिए रखा गया है। संयुक्त राष्ट्र का अनुमान है कि 2027 में 38 लाख लोगों को मानवीय सहायता की जरूरत होगी, जो 2026 के 36 लाख से अधिक है। इस साल की 4.06 अरब डॉलर की अपील अब तक केवल करीब 37 प्रतिशत ही पूरी हो पाई है।",
-   "body_en": "The United Nations and its partners have launched a $4.6 billion humanitarian plan for the occupied Palestinian territory in 2027, aiming to reach about three million of the most vulnerable people in the Gaza Strip and the West Bank, including East Jerusalem.\n\nMore than 88 per cent of the money is needed for Gaza, with the rest for the West Bank. An estimated 3.8 million people will need humanitarian assistance in 2027, up from 3.6 million in 2026, while the 2026 appeal of $4.06 billion is only about 37 per cent funded.",
-   "source": "The Manila Times",
-   "source_url": "https://www.manilatimes.net/2026/12/22/world/un-news/worsening-conditions-in-gaza-west-bank-require-46-billion-in-aid-un/2496542",
-   "img": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/23/1404806.jpg",
+   "id": "2026-12-24-05-duniya-3",
+   "img": "https://cassette.sphdigital.com.sg/image/straitstimes/166accb5fd4f135a4dcc93f7f019457f3b0abf6a14f8035e234bf922570f689f?t=og",
+   "source": "The Straits Times",
+   "source_url": "https://www.straitstimes.com/world/united-states/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran",
    "tags": [
-    "#UnitedNations",
-    "#Gaza",
-    "#WestBank",
-    "#HumanitarianAid",
+    "#Trump",
+    "#Israel",
+    "#Iran",
     "#WorldNews"
    ],
-   "page": "khabar/2026-12-23-21-duniya-3.html"
+   "title_en": "Trump after Eisenkot meeting: no immediate plan for new action against Iran",
+   "title_hi": "ट्रंप-आइज़नकोट मुलाक़ात: ईरान पर फ़िलहाल कोई नई सैन्य कार्रवाई नहीं",
+   "page": "khabar/2026-12-24-05-duniya-3.html"
   },
   {
-   "id": "2026-12-23-21-khel-1",
+   "body_en": "India will face Sri Lanka in the second match of the three-match T20I series at the Barabati Stadium in Cuttack on Thursday, December 24. The match begins at 7:00 PM IST, with the toss at 6:30 PM. India lead the series 1-0 after winning the opener in Rajkot by five wickets.\n\nIn the first match, Axar Patel claimed career-best T20I figures of 4/26 to restrict Sri Lanka to 168/8. Sri Lanka will aim to keep the series alive today, while India target another win. The match will be broadcast on Star Sports and streamed live on JioHotstar.",
+   "body_hi": "भारत और श्रीलंका के बीच तीन मैचों की T20 श्रृंखला का दूसरा मुक़ाबला आज, गुरुवार 24 दिसंबर को कटक के बाराबती स्टेडियम में खेला जाएगा। मैच शाम 7 बजे शुरू होगा और टॉस 6:30 बजे होगा। भारत राजकोट में पहला मैच पाँच विकेट से जीतकर श्रृंखला में 1-0 से आगे है।\n\nपहले मैच में अक्षर पटेल ने 4/26 के अपने सर्वश्रेष्ठ T20 अंतरराष्ट्रीय आँकड़े दर्ज किए, जिससे श्रीलंका 168/8 पर रुक गया। आज श्रीलंका श्रृंखला बचाने की कोशिश करेगा, जबकि भारत एक और जीत के साथ बढ़त मज़बूत करना चाहेगा। मैच का प्रसारण स्टार स्पोर्ट्स पर और लाइव स्ट्रीमिंग जियोहॉटस्टार पर होगी।",
    "cat": "khel",
-   "title_hi": "राष्ट्रीय कुश्ती: अमन सहरावत ने 61 किग्रा और सुजीत कलकल ने चौथा 65 किग्रा खिताब जीता",
-   "title_en": "Aman Sehrawat wins 61kg gold, Sujeet Kalkal claims fourth national title",
-   "body_hi": "ओलंपिक कांस्य पदक विजेता अमन सहरावत ने राष्ट्रीय कुश्ती चैंपियनशिप में पुरुषों का 61 किग्रा फ्रीस्टाइल खिताब जीता, जबकि सुजीत कलकल ने 65 किग्रा वर्ग में अपना चौथा राष्ट्रीय खिताब अपने नाम किया। अनुभवी पहलवान दीपक पूनिया को 97 किग्रा वर्ग में रेपेचेज के जरिए कांस्य पदक से संतोष करना पड़ा।\n\nअमन ने फाइनल में दिल्ली के नितेश के खिलाफ पहले दौर में 8-0 की बढ़त बनाकर फॉल से जीत दर्ज की। सुजीत ने फाइनल में विशाल कालीरमन को 8-0 से हराया। अमन अब अपने मुख्य 57 किग्रा ओलंपिक वर्ग में लौटकर फरवरी में जागरेब रैंकिंग सीरीज के लिए भारतीय टीम के ट्रायल में हिस्सा लेंगे।",
-   "body_en": "Olympic bronze medallist Aman Sehrawat clinched the men's 61kg freestyle title at the National Wrestling Championships, while Sujeet Kalkal secured his fourth national crown in the 65kg category. Experienced wrestler Deepak Punia settled for a bronze medal through repechage in the 97kg category.\n\nAman beat Delhi's Nitesh by fall in the final after taking an 8-0 lead in the opening period, and Sujeet defeated Vishal Kaliraman 8-0 in his final. Aman will now return to his main 57kg Olympic category and compete in trials for India's team for the Zagreb Ranking Series in February.",
-   "source": "MyKhel",
-   "source_url": "https://www.mykhel.com/wrestling/aman-sehrawat-sujeet-kalkal-gold-at-national-wrestling-championship-deepak-punia-settles-for-bronze-462815.html",
-   "img": "https://images.mykhel.com/img/2026/12/aman-sehrawat1-56321797993087.jpg",
+   "id": "2026-12-24-05-khel-1",
+   "img": "https://cf-images.assettype.com/outlookindia/2026-12-23/jq7c42bs/India-vs-Sri-Lanka-1st-T20-highlights-12.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "source": "Outlook India",
+   "source_url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-2nd-t20i-2026-live-streaming-preview-when-and-where-to-watch-on-tv-and-online",
    "tags": [
-    "#Wrestling",
-    "#AmanSehrawat",
-    "#SujeetKalkal",
-    "#IndianSports",
+    "#INDvsSL",
+    "#Cricket",
+    "#T20I",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-23-21-khel-1.html"
+   "title_en": "India face Sri Lanka in second T20I in Cuttack today, lead series 1-0",
+   "title_hi": "आज कटक में भारत-श्रीलंका दूसरा T20, टीम इंडिया 1-0 से आगे",
+   "page": "khabar/2026-12-24-05-khel-1.html"
   },
   {
-   "id": "2026-12-23-21-khel-2",
+   "body_en": "Chennai will host the first of four stops on the inaugural Total Chess World Championship Tour in March 2027, the Tamil Nadu government announced on Wednesday. The city will also stage the opening round in 2028 and 2029, under a three-year agreement signed by the Sports Development Authority of Tamil Nadu (SDAT) with Total Chess.\n\nThe announcement followed a meeting at the Secretariat between Chief Minister C. Joseph Vijay and five-time world champion Viswanathan Anand, the deputy president of FIDE. Conceived by Norway Chess and sanctioned by FIDE, the Tour combines Fast Classic, rapid and blitz formats at each stop, with the fourth stop deciding the FIDE Combined World Champion.",
+   "body_hi": "चेन्नई मार्च 2027 में पहली टोटल चेस वर्ल्ड चैंपियनशिप टूर के चार चरणों में से पहला चरण आयोजित करेगा। तमिलनाडु सरकार ने बुधवार को यह घोषणा की। शहर 2028 और 2029 में भी शुरुआती चरण की मेज़बानी करेगा, जिसके लिए तमिलनाडु खेल विकास प्राधिकरण (SDAT) ने टोटल चेस के साथ तीन साल का समझौता किया है।\n\nयह घोषणा मुख्यमंत्री सी. जोसेफ़ विजय और पाँच बार के विश्व चैंपियन तथा FIDE के उपाध्यक्ष विश्वनाथन आनंद के बीच सचिवालय में हुई बैठक के बाद की गई। नॉर्वे चेस द्वारा तैयार और FIDE द्वारा मान्यता प्राप्त यह टूर हर चरण में फ़ास्ट क्लासिक, रैपिड और ब्लिट्ज़ प्रारूपों को जोड़ता है, और चौथा चरण FIDE संयुक्त विश्व चैंपियन का फ़ैसला करेगा।",
    "cat": "khel",
-   "title_hi": "लाज़ियो ने इंटर मिलान को 2-1 से हराकर इटैलियन सुपर कप जीता, इसाकसेन के दो गोल",
-   "title_en": "Lazio beat Inter Milan 2-1 to win Italian Super Cup as Isaksen scores twice",
-   "body_hi": "लाज़ियो ने सैन सिरो में इंटर मिलान को 2-1 से हराकर इटैलियन सुपर कप का खिताब जीता। गुस्ताव इसाकसेन ने लाज़ियो के दोनों गोल किए, जबकि गोलकीपर क्रिस्टोस मांडास ने आखिरी क्षणों में कई अहम बचाव करके टीम की बढ़त बचाई।\n\nइसाकसेन ने 29वें मिनट में पहला गोल किया और 56वें मिनट में बढ़त दोगुनी कर दी। जेड स्पेंस ने 76वें मिनट में इंटर के लिए एक गोल लौटाया, लेकिन लाज़ियो ने बढ़त बनाए रखी। यह लाज़ियो का छठा सुपर कप खिताब है और 2019 के बाद पहला।",
-   "body_en": "Lazio beat Inter Milan 2-1 at San Siro to win the Italian Super Cup, with Gustav Isaksen scoring both goals and goalkeeper Christos Mandas making crucial late saves to protect the lead.\n\nIsaksen opened the scoring in the 29th minute and doubled the advantage in the 56th minute. Djed Spence pulled one back for Inter in the 76th minute, but Lazio held on for their sixth Super Cup title and their first since 2019.",
-   "source": "The Daily Star",
-   "source_url": "https://www.thedailystar.net/sports/football/news/lazio-down-inter-milan-win-italian-super-cup-4367551",
-   "img": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Lazio%20Supercopa%20.jpg",
+   "id": "2026-12-24-05-khel-2",
+   "img": "https://ss-i.thgim.com/public/incoming/a1dda3/article71848055.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-23%20at%2012.23.23%20PM.jpeg",
+   "source": "Sportstar",
+   "source_url": "https://sportstar.thehindu.com/chess/chennai-to-host-total-chess-world-championship-tour-first-four-stops-rounds-schedule-news/article71848056.ece",
    "tags": [
-    "#Lazio",
-    "#InterMilan",
-    "#SuperCup",
-    "#Football",
-    "#WorldNews"
-   ],
-   "page": "khabar/2026-12-23-21-khel-2.html"
-  },
-  {
-   "id": "2026-12-23-21-vyapar-1",
-   "cat": "vyapar",
-   "title_hi": "रुपया लगातार छठे सत्र में कमजोर, डॉलर के मुकाबले एक पैसा गिरकर 92.83 पर बंद",
-   "title_en": "Rupee ends one paisa lower at 92.83 against US dollar, sixth straight fall",
-   "body_hi": "रुपया बुधवार को लगातार छठे सत्र में कमजोर रहा और अमेरिकी डॉलर के मुकाबले एक पैसा गिरकर 92.83 पर बंद हुआ। मजबूत अमेरिकी मुद्रा और विदेशी पूंजी की निकासी से रुपये पर दबाव बना रहा।\n\nअंतरबैंक विदेशी मुद्रा बाजार में रुपया 92.97 पर खुला, दिन में 93.08 के निचले स्तर तक गया और 92.77 का ऊंचा स्तर छूने के बाद 92.83 पर बंद हुआ। मंगलवार को रुपया 42 पैसे गिरकर 92.82 पर बंद हुआ था।",
-   "body_en": "The rupee extended its weakening streak for the sixth straight session on Wednesday, ending one paisa lower at 92.83 against the US dollar amid a strong American currency and foreign fund outflows.\n\nAt the interbank foreign exchange market, the rupee opened at 92.97, touched a low of 93.08 and a high of 92.77 before ending at 92.83. On Tuesday, it had settled 42 paise weaker at 92.82.",
-   "source": "The Hindu BusinessLine",
-   "source_url": "https://www.thehindubusinessline.com/markets/forex/rupee-ends-1-paisa-lower-at-9283-against-us-dollar/article71848498.ece",
-   "img": "https://bl-i.thgim.com/public/incoming/l87n6u/article71848521.ece/alternates/LANDSCAPE_1200/bl27-Think2-MaiG0JGRPA5V.5.jpg.jpg",
-   "tags": [
-    "#Rupee",
-    "#Dollar",
-    "#Forex",
-    "#IndianEconomy",
+    "#Chess",
+    "#Chennai",
+    "#ViswanathanAnand",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-23-21-vyapar-1.html"
+   "title_en": "Chennai to host opening leg of Total Chess World Championship Tour in March 2027",
+   "title_hi": "चेन्नई मार्च 2027 में खेलेगा टोटल चेस वर्ल्ड चैंपियनशिप टूर का पहला चरण",
+   "page": "khabar/2026-12-24-05-khel-2.html"
   },
   {
-   "id": "2026-12-23-21-vyapar-2",
+   "body_en": "Equities reversed early losses on Wednesday to snap a two-session fall, as a retreat in crude oil prices and buying at lower levels lifted the market despite a selloff in IT stocks. The Nifty 50 closed 60.80 points, or 0.24 per cent, higher at 25,526.00 after touching a low of 25,312.40, while the Sensex gained 133.77 points, or 0.16 per cent, to settle at 82,965.33.\n\nVinod Nair, Head of Research at Geojit Investments, said the midweek pullback in crude, after President Trump played down the prospect of imminent military action against Iran, came as a respite for domestic investors. Realty, auto and PSU bank stocks led the gains, while the Nifty IT index fell 1.28 per cent. The Nifty Smallcap 100 rose 1.22 per cent and the Midcap 100 added 0.30 per cent.",
+   "body_hi": "बुधवार को शेयर बाज़ार शुरुआती गिरावट से उबरकर दो सत्रों की गिरावट का सिलसिला तोड़ने में कामयाब रहा। निफ़्टी 50 60.80 अंक यानी 0.24 प्रतिशत बढ़कर 25,526.00 पर बंद हुआ, जबकि सेंसेक्स 133.77 अंक यानी 0.16 प्रतिशत की बढ़त के साथ 82,965.33 पर रहा। दिन में निफ़्टी 25,312.40 के निचले स्तर तक गया था।\n\nजियोजित इन्वेस्टमेंट्स के शोध प्रमुख विनोद नायर के मुताबिक राष्ट्रपति ट्रंप द्वारा ईरान के ख़िलाफ़ तत्काल सैन्य कार्रवाई की संभावना कम बताने के बाद कच्चे तेल में आई नरमी से घरेलू निवेशकों को राहत मिली। रियल्टी, ऑटो और PSU बैंक शेयरों में बढ़त रही, जबकि निफ़्टी IT सूचकांक 1.28 प्रतिशत गिरा। स्मॉलकैप 100 में 1.22 प्रतिशत और मिडकैप 100 में 0.30 प्रतिशत की बढ़त दर्ज हुई।",
    "cat": "vyapar",
-   "title_hi": "श्रीराम फूड इंडस्ट्री का 150.5 करोड़ रुपये का IPO 28 दिसंबर को खुलेगा, भाव 52-57 रुपये",
-   "title_en": "Shriram Food Industry to launch Rs 150.5 crore IPO on December 28",
-   "body_hi": "चावल निर्यातक श्रीराम फूड इंडस्ट्री 28 दिसंबर को अपना 150.5 करोड़ रुपये का IPO लाएगी। प्रति शेयर 52 से 57 रुपये के भाव दायरे वाला यह निर्गम 30 दिसंबर को बंद होगा। कंपनी महाराष्ट्र और गुजरात में विनिर्माण सुविधाएं चलाती है।\n\nIPO में 2.12 करोड़ इक्विटी शेयरों का नया निर्गम और प्रवर्तकों ओरिएंट डीलट्रेड व ग्रेटा इंडस्ट्रीज की ओर से 52 लाख शेयरों की बिक्री पेशकश शामिल है। भाव दायरे के ऊपरी स्तर पर निर्गम का आकार 150.5 करोड़ रुपये बैठता है। यह केवल तथ्यात्मक जानकारी है, निवेश की सलाह नहीं।",
-   "body_en": "Rice exporter Shriram Food Industry will launch its Rs 150.5 crore initial public offering on December 28, with a price band of Rs 52 to Rs 57 per share. The issue will conclude on December 30. The company operates manufacturing facilities in Maharashtra and Gujarat.\n\nThe IPO comprises a fresh issue of 2.12 crore equity shares and an offer for sale of 52 lakh shares by promoters Orient Dealtrade and Greta Industries. At the upper end of the price band, the issue size is pegged at Rs 150.5 crore. This is factual information only, not investment advice.",
+   "id": "2026-12-24-05-vyapar-1",
+   "img": "https://bl-i.thgim.com/public/incoming/dmuwh9/article71844571.ece/alternates/LANDSCAPE_1200/iStock-2003934964.jpg",
    "source": "The Hindu BusinessLine",
-   "source_url": "https://www.thehindubusinessline.com/markets/shriram-food-industry-to-launch-1505-crore-ipo-on-december-28/article71848424.ece",
-   "img": "https://bl-i.thgim.com/public/incoming/d0a4x5/article71840620.ece/alternates/LANDSCAPE_1200/IMG_bl09_IPO_2_1_S392GQOA.jpg",
+   "source_url": "https://www.thehindubusinessline.com/markets/equities-rebound-on-easing-crude-prices-snapping-two-session-losing-streak/article71849309.ece",
    "tags": [
-    "#IPO",
-    "#ShriramFoodIndustry",
+    "#Sensex",
+    "#Nifty",
     "#StockMarket",
-    "#BusinessNews",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-23-21-vyapar-2.html"
+   "title_en": "Equities rebound as crude eases, Sensex closes at 82,965",
+   "title_hi": "कच्चे तेल में नरमी से शेयर बाज़ार संभला, सेंसेक्स 82,965 पर बंद",
+   "page": "khabar/2026-12-24-05-vyapar-1.html"
+  },
+  {
+   "body_en": "Nayara Energy, India's largest private fuel retailer, on Wednesday, December 23, cut petrol prices by Rs 5 a litre and diesel prices by Rs 3 per litre. The company implemented the cut across its about 7,200 outlets.\n\nThe move begins a rollback of fuel rate increases driven by the global surge following the US-Iran war, as international benchmark rates have softened in recent weeks. Nayara had raised petrol prices by Rs 5 per litre and diesel by Rs 3 on October 3.",
+   "body_hi": "देश की सबसे बड़ी निजी ईंधन खुदरा कंपनी नयारा एनर्जी ने बुधवार, 23 दिसंबर को पेट्रोल की कीमत 5 रुपये प्रति लीटर और डीज़ल की कीमत 3 रुपये प्रति लीटर घटा दी है। कंपनी ने अपने करीब 7,200 आउटलेट्स पर यह कटौती लागू की है।\n\nयह कटौती अमेरिका-ईरान युद्ध के बाद वैश्विक स्तर पर बढ़ी कीमतों के चलते की गई बढ़ोतरी को वापस लेने की शुरुआत मानी जा रही है, क्योंकि हाल के हफ़्तों में अंतरराष्ट्रीय मानक दरों में नरमी आई है। नयारा ने 3 अक्टूबर को पेट्रोल 5 रुपये और डीज़ल 3 रुपये प्रति लीटर महँगा किया था।",
+   "cat": "vyapar",
+   "id": "2026-12-24-05-vyapar-2",
+   "img": "https://th-i.thgim.com/public/incoming/rwlocg/article71847633.ece/alternates/LANDSCAPE_1200/IMG_Nayara_2_1_NFFCPQNR.jpg",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/business/Industry/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847625.ece",
+   "tags": [
+    "#NayaraEnergy",
+    "#PetrolPrice",
+    "#DieselPrice",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Nayara Energy cuts petrol by Rs 5, diesel by Rs 3 per litre",
+   "title_hi": "नयारा एनर्जी ने पेट्रोल 5 रुपये और डीज़ल 3 रुपये प्रति लीटर सस्ता किया",
+   "page": "khabar/2026-12-24-05-vyapar-2.html"
   }
  ]
 }
