@@ -1,186 +1,185 @@
 {
- "edition": "गुरुवार, 24 दिसंबर 2026 — सुबह 9 बजे",
- "updated_at": "2026-12-24T09:00:00+05:30",
+ "edition": "गुरुवार, 24 दिसंबर 2026 — दोपहर 1 बजे",
+ "updated_at": "2026-12-24T13:00:00+05:30",
  "stories": [
   {
-   "id": "2026-12-24-09-bharat-1",
+   "body_en": "Parliament has approved additional government expenditure of Rs 1,10,426.60 crore for the current financial year. The Rajya Sabha returned the Appropriation (No. 4) Bill, 2026 to the Lok Sabha, which had passed it on Tuesday. This is the first batch of supplementary demands for grants for 2026-27.\n\nFinance Minister Nirmala Sitharaman said the extra funds were needed as international fertiliser prices have surged and renewable energy programmes require increased funding. The amount includes over Rs 21,700 crore for fertiliser subsidy, Rs 30,614 crore for the Ministry of New and Renewable Energy, Rs 13,700 crore for defence services and about Rs 12,660 crore for food subsidies.",
+   "body_hi": "संसद ने चालू वित्त वर्ष के लिए केंद्र सरकार के 1,10,426.60 करोड़ रुपये के अतिरिक्त खर्च को मंज़ूरी दे दी है। राज्यसभा ने विनियोग (संख्या 4) विधेयक, 2026 को लोकसभा को लौटा दिया, जिसे लोकसभा मंगलवार को ही पारित कर चुकी थी। यह 2026-27 की अनुपूरक अनुदान मांगों का पहला बैच है।\n\nवित्त मंत्री निर्मला सीतारमण ने कहा कि अंतरराष्ट्रीय बाज़ार में उर्वरकों के दाम बढ़ने और नवीकरणीय ऊर्जा कार्यक्रमों के लिए अधिक धन की ज़रूरत के कारण यह अतिरिक्त राशि मांगी गई। इसमें उर्वरक सब्सिडी के लिए 21,700 करोड़ रुपये से अधिक, नवीन एवं नवीकरणीय ऊर्जा मंत्रालय के लिए 30,614 करोड़ रुपये, रक्षा सेवाओं के लिए 13,700 करोड़ रुपये और खाद्य सब्सिडी के लिए करीब 12,660 करोड़ रुपये शामिल हैं।",
    "cat": "bharat",
-   "title_hi": "राज्यसभा से पास हुआ एंटी-डोपिंग विधेयक, तस्करों को 10 साल तक जेल",
-   "title_en": "Rajya Sabha passes anti-doping bill, traffickers face up to 10 years in jail",
-   "body_hi": "राज्यसभा ने बुधवार को राष्ट्रीय एंटी-डोपिंग (संशोधन) विधेयक, 2026 ध्वनि मत से पारित कर दिया। खेल मंत्री मनसुख मंडाविया ने साफ किया कि खिलाड़ियों के खिलाफ कोई आपराधिक कार्रवाई नहीं होगी; कानून का निशाना प्रतिबंधित पदार्थों की तस्करी और आपूर्ति करने वाले लोग होंगे।\n\nविधेयक में ऐसे अपराधों पर पांच से 10 साल तक की जेल और 2 लाख से 5 लाख रुपये तक के जुर्माने का प्रावधान है, सबसे कड़ी सजा नाबालिग खिलाड़ियों को प्रतिबंधित पदार्थ देने वालों के लिए है। यह संशोधन भारत के कानून को 1 जनवरी 2027 से लागू होने वाले WADA कोड के अनुरूप बनाएगा, जबकि चिकित्सा छूट (TUE) वाले मामलों को इससे बाहर रखा गया है।",
-   "body_en": "The Rajya Sabha on Wednesday passed the National Anti-Doping (Amendment) Bill, 2026 by voice vote. Sports Minister Mansukh Mandaviya made it clear that athletes will not face criminal action; the law targets those who traffic and supply banned performance-enhancing substances.\n\nThe bill provides for jail terms of five to 10 years and fines of Rs 2 lakh to Rs 5 lakh, with the maximum punishment reserved for supplying prohibited substances to minors. The amendment aligns India's law with the revised WADA Code taking effect on January 1, 2027, while medicines covered by a Therapeutic Use Exemption remain exempt.",
-   "source": "Deccan Herald",
-   "source_url": "https://www.deccanherald.com/india/anti-doping-bill-passed-in-rajya-sabha-mandaviya-says-no-criminal-action-against-athletes-4265603",
-   "img": "https://media.assettype.com/deccanherald%2F2026-12-23%2Fob7ijczw%2FImages-4.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+   "id": "2026-12-24-13-bharat-1",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/12/20261210111239_sitharaman-new.png",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/news/india/parliament-clears-rs-1-10-lakh-cr-additional-expenditure-for-fy27-fm-says-govt-committed-to-fiscal-management-14110461.html",
    "tags": [
-    "#AntiDoping",
-    "#RajyaSabha",
-    "#Sports",
+    "#Parliament",
+    "#Budget",
+    "#NirmalaSitharaman",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-24-09-bharat-1.html"
+   "title_en": "Parliament clears Rs 1.10 lakh crore additional spending for FY27",
+   "title_hi": "संसद ने 1.10 लाख करोड़ रुपये के अतिरिक्त खर्च को मंज़ूरी दी",
+   "page": "khabar/2026-12-24-13-bharat-1.html"
   },
   {
-   "id": "2026-12-24-09-bharat-2",
+   "body_en": "Chandigarh has recorded its highest-ever turnout in a Municipal Corporation election. Provisional figures from the State Election Commission put polling at about 75.3 per cent across all 35 wards, including home voting and postal ballots. This is 15.5 percentage points higher than the 60.8 per cent recorded in 2021.\n\nVoting was held on Wednesday from 7:30 am to 5 pm, sealing the fate of 175 candidates. The contest was a three-cornered fight among the BJP-Shiromani Akali Dal combine, the Congress and the Aam Aadmi Party. Counting of votes will take place on December 26.",
+   "body_hi": "चंडीगढ़ नगर निगम चुनाव में इस बार रिकॉर्ड मतदान हुआ है। राज्य चुनाव आयोग के अस्थायी आंकड़ों के अनुसार 35 वार्डों में करीब 75.3% मतदान दर्ज किया गया, जिसमें घर से मतदान और डाक मतपत्र भी शामिल हैं। यह 2021 के 60.8% मतदान से 15.5 प्रतिशत अंक अधिक है और शहर के नगर निगम चुनावों के इतिहास में सबसे अधिक है।\n\nबुधवार को सुबह 7:30 बजे से शाम 5 बजे तक मतदान हुआ और 175 उम्मीदवारों की किस्मत ईवीएम में बंद हो गई। मुकाबला भाजपा-शिरोमणि अकाली दल गठबंधन, कांग्रेस और आम आदमी पार्टी के बीच त्रिकोणीय रहा। मतगणना 26 दिसंबर को होगी।",
    "cat": "bharat",
-   "title_hi": "पीएम सूर्य घर योजना 75 लाख घरों तक पहुँची, 22 GW सौर क्षमता जुड़ी",
-   "title_en": "PM Surya Ghar scheme crosses 75 lakh households, adds 22 GW rooftop solar",
-   "body_hi": "पीएम सूर्य घर: मुफ़्त बिजली योजना के तहत 22 दिसंबर तक 75.13 लाख परिवार लाभान्वित हो चुके हैं और करीब 22 गीगावॉट छत सौर क्षमता स्थापित हुई है, नवीन और नवीकरणीय ऊर्जा मंत्रालय ने बताया। योजना का लक्ष्य मार्च 2027 तक एक करोड़ घरों तक पहुँचना है।\n\nवित्त वर्ष 2026-27 के पहले नौ महीनों में ही 41 लाख से अधिक परिवार जुड़े, और 17 दिसंबर को एक दिन में 32,507 परिवारों का रिकॉर्ड बना। करीब 34 लाख परिवारों का कम से कम एक बिलिंग चक्र में बिजली बिल शून्य आया है। 75,021 करोड़ रुपये के परिव्यय वाली इस योजना में सरकार 39,522 करोड़ रुपये से अधिक केंद्रीय सहायता जारी कर चुकी है।",
-   "body_en": "More than 75.13 lakh households had benefited under the PM Surya Ghar: Muft Bijli Yojana as of December 22, with around 22 GW of rooftop solar capacity commissioned, the Ministry of New and Renewable Energy said. The scheme targets one crore households by March 2027.\n\nOver 41 lakh households joined in the first nine months of FY 2026-27 alone, and December 17 saw a single-day record of 32,507 beneficiary households. Nearly 34 lakh households have reported zero electricity bills in at least one billing cycle. The government has released over Rs 39,522 crore in central assistance under the Rs 75,021 crore scheme.",
-   "source": "Business Today",
-   "source_url": "https://www.businesstoday.in/amp/india/story/major-milestone-pm-surya-ghar-yojana-crosses-75-lakh-households-575405-2026-12-23",
-   "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b2bea90e0619-the-remarks-come-as-the-government-accelerates-the-rollout-of-the-pm-surya-ghar-yojana-03034735-16x9.jpg",
+   "id": "2026-12-24-13-bharat-2",
+   "img": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTU4NGJhM2UwLWZlZjktMTFmMS05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+   "source": "The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/chandigarh/chandigarh-records-highest-ever-75-polling-for-mc-seals-fate-of-175-candidates/",
    "tags": [
-    "#PMSuryaGhar",
-    "#SolarEnergy",
-    "#RooftopSolar",
+    "#Chandigarh",
+    "#Election",
+    "#Voting",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-24-09-bharat-2.html"
+   "title_en": "Chandigarh MC polls record highest-ever 75.3% turnout, counting on Dec 26",
+   "title_hi": "चंडीगढ़ नगर निगम चुनाव में रिकॉर्ड 75.3% मतदान, 26 दिसंबर को गिनती",
+   "page": "khabar/2026-12-24-13-bharat-2.html"
   },
   {
-   "id": "2026-12-24-09-bharat-3",
+   "body_en": "Dense fog enveloped several parts of the national capital on Thursday morning, reducing visibility and affecting vehicular movement as the India Meteorological Department (IMD) issued a 'red alert' for the city. Visibility at Safdarjung dropped to zero at 11:30 pm on Wednesday and remained around 50 metres between 2:30 am and 5:30 am on Thursday, improving to 100 metres by 8:30 am. At Palam, visibility ranged between 100 and 250 metres.\n\nMotorists slowed down and used fog lights while navigating roads, particularly during the early morning hours. The weather department has forecast dense fog over Delhi on Christmas as well. The city's air quality index deteriorated further to 370 (very poor) at 9 am on Thursday.",
+   "body_hi": "गुरुवार सुबह राजधानी दिल्ली घने कोहरे की चादर में लिपटी रही और भारतीय मौसम विज्ञान विभाग (IMD) ने शहर के लिए 'रेड अलर्ट' जारी किया। सफदरजंग मौसम केंद्र पर दृश्यता बुधवार रात 11:30 बजे शून्य तक गिर गई और गुरुवार तड़के 2:30 से 5:30 बजे तक करीब 50 मीटर बनी रही, जो सुबह 8:30 बजे सुधरकर 100 मीटर हुई। पालम में दृश्यता 100 से 250 मीटर के बीच रही।\n\nकोहरे के कारण सड़कों पर वाहन धीरे-धीरे चले और चालकों को फॉग लाइट का सहारा लेना पड़ा। मौसम विभाग ने क्रिसमस पर भी दिल्ली में घने कोहरे का अनुमान जताया है। शहर की वायु गुणवत्ता भी बिगड़ी और गुरुवार सुबह 9 बजे AQI 370 दर्ज किया गया, जो 'बहुत खराब' श्रेणी में आता है।",
    "cat": "bharat",
-   "title_hi": "चिनाकुरी कोयला खदान हादसे पर NHRC के नोटिस, एक हफ़्ते में रिपोर्ट तलब",
-   "title_en": "NHRC issues notices over Chinakuri coal mine tragedy, seeks report in a week",
-   "body_hi": "राष्ट्रीय मानवाधिकार आयोग (NHRC) ने आसनसोल के पास चिनाकुरी कोयला खदान हादसे में 42 मज़दूरों की मौत को लेकर कोयला मंत्रालय, पश्चिम बंगाल सरकार, ईस्टर्न कोलफ़ील्ड्स लिमिटेड और खान सुरक्षा महानिदेशालय को नोटिस जारी किए हैं। आयोग ने इसे मानवाधिकार उल्लंघन का गंभीर मामला बताते हुए एक हफ़्ते के भीतर विस्तृत रिपोर्ट मांगी है।\n\n13 दिसंबर को खदान की नंबर-3 पिट में मीथेन गैस विस्फोट हुआ था, जिसमें अंदर मौजूद 61 मज़दूरों में से 58 फंस गए थे; तीन को बचाकर अस्पताल से छुट्टी दे दी गई थी। शिकायत में आरोप है कि मुख्य वेंटिलेशन व्यवस्था करीब सात घंटे बंद रहने के बावजूद खनन जारी रहा, और 15 से 20 मज़दूर अब भी लापता या फंसे बताए जा रहे हैं। आयोग ने बचाव कार्य की स्थिति, मृतकों-घायलों की संख्या और पीड़ित परिवारों को राहत की जानकारी भी मांगी है।",
-   "body_en": "The National Human Rights Commission has issued notices to the Coal Ministry, the West Bengal government, Eastern Coalfields Limited and the Directorate General of Mines Safety over the Chinakuri coal mine tragedy near Asansol, in which 42 workers died. Calling it a serious human rights violation, the NHRC sought detailed reports within one week.\n\nA methane gas explosion at the mine's No. 3 pit on December 13 trapped 58 of the 61 workers inside; three were rescued and later discharged from hospital. The complaint alleges mining continued despite the main ventilation system failing for about seven hours, and 15 to 20 workers are still reported missing or trapped. The commission also sought details of the rescue operation and relief for the affected families.",
+   "id": "2026-12-24-13-bharat-3",
+   "img": "https://bl-i.thgim.com/public/incoming/uxgqt9/article71851573.ece/alternates/LANDSCAPE_1200/WEATHER%20FOG%20DELHI%2020.JPG",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/news/national/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/article71851464.ece",
+   "tags": [
+    "#DelhiFog",
+    "#IMD",
+    "#Weather",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Red alert as dense fog blankets Delhi, visibility drops to zero at Safdarjung",
+   "title_hi": "दिल्ली में घने कोहरे का रेड अलर्ट, सफदरजंग में दृश्यता शून्य तक गिरी",
+   "page": "khabar/2026-12-24-13-bharat-3.html"
+  },
+  {
+   "body_en": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 54 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenomenon. John Ccama, head of the Regional Emergency Operations Center in Puno, said there are now 54 confirmed deaths and 60 people missing.\n\nThe disaster, about 1,400 kilometres southeast of Lima, knocked out a two-kilometre stretch of highway and destroyed 19 homes. The vehicles hit included two buses carrying dozens of passengers. More than 50 military personnel have been deployed to reinforce the search operations, and President Keiko Fujimori said she was scrapping a scheduled trip to the United States on December 29 to address the crisis.",
+   "body_hi": "दक्षिण-पूर्वी पेरू में सड़क पर आए मिट्टी और चट्टानों के सैलाब में मरने वालों की संख्या बुधवार को बढ़कर 54 हो गई है। यह आपदा अल नीनो मौसम घटना से जुड़ी बारिश के कारण हुई। पुनो क्षेत्र के आपातकालीन संचालन केंद्र के प्रमुख जॉन क्कामा ने बताया कि अब तक 54 मौतों की पुष्टि हुई है और 60 लोग लापता हैं।\n\nलीमा से करीब 1,400 किलोमीटर दक्षिण-पूर्व में हुई इस घटना में दो किलोमीटर लंबा राजमार्ग हिस्सा बंद हो गया और 19 घर नष्ट हो गए। प्रभावित वाहनों में दर्जनों यात्रियों को ले जा रही दो बसें भी शामिल थीं। रक्षा मंत्रालय के अनुसार खोज अभियान को मजबूत करने के लिए 50 से अधिक सैन्यकर्मी तैनात किए गए हैं। राष्ट्रपति केइको फुजिमोरी ने संकट से निपटने के लिए 29 दिसंबर की अमेरिका यात्रा रद्द कर दी है।",
+   "cat": "duniya",
+   "id": "2026-12-24-13-duniya-1",
+   "img": "https://static.bangkokpost.com/media/content/20261224/c1_6355576_700.jpg",
+   "source": "Bangkok Post",
+   "source_url": "https://www.bangkokpost.com/world/3378157/death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino",
+   "tags": [
+    "#Peru",
+    "#Landslide",
+    "#ElNino",
+    "#WorldNews"
+   ],
+   "title_en": "Death toll rises to 54 in Peru mudslide linked to El Nino, 60 missing",
+   "title_hi": "पेरू में भूस्खलन से मरने वालों की संख्या 54 हुई, 60 लोग अब भी लापता",
+   "page": "khabar/2026-12-24-13-duniya-1.html"
+  },
+  {
+   "body_en": "Bangladesh's ousted Prime Minister Sheikh Hasina plans to return to her country by Saturday (December 26, 2026) night through a land border, ending more than two years of exile in India, an aide said on Wednesday. Abu Obaidha Arin said Ms. Hasina outlined plans for her homecoming 'by the 26th night' of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal.\n\nSyed Mozammel Ali, Hasina's spokesman, insisted early on Thursday that Ms. Hasina would return without facing a legal challenge despite having no passport or travel documents from the incumbent Bangladesh government. Ms. Hasina told overseas supporters earlier this week that she would return between December 25 and 27, after postponing a previous plan to return on December 16.",
+   "body_hi": "बांग्लादेश की अपदस्थ प्रधानमंत्री शेख हसीना शनिवार, 26 दिसंबर की रात तक ज़मीनी सीमा के रास्ते अपने देश लौटने की योजना बना रही हैं। इससे भारत में उनका दो साल से अधिक का निर्वासन समाप्त होगा। उनके सहयोगी अबू ओबैधा आरिन ने बुधवार को बताया कि हसीना ने '26 की रात तक' घर वापसी की योजना बनाई है और समर्थकों से बांग्लादेश के जशोर ज़िले और पश्चिम बंगाल की सीमा पर इकट्ठा होने को कहा है।\n\nहसीना के प्रवक्ता सैयद मोज़म्मेल अली ने गुरुवार तड़के कहा कि मौजूदा बांग्लादेश सरकार से पासपोर्ट या यात्रा दस्तावेज़ न होने के बावजूद हसीना बिना कानूनी चुनौती के लौट सकेंगी। हसीना ने इस सप्ताह विदेश में रह रहे समर्थकों को बताया था कि वह 25 से 27 दिसंबर के बीच लौटेंगी। इससे पहले उन्होंने 16 दिसंबर की वापसी योजना टाल दी थी।",
+   "cat": "duniya",
+   "id": "2026-12-24-13-duniya-2",
+   "img": "https://th-i.thgim.com/public/news/national/sbmgt2/article71851506.ece/alternates/LANDSCAPE_1200/SheikhHasina.jpg",
    "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece",
-   "img": "https://th-i.thgim.com/public/incoming/ypp756/article71850264.ece/alternates/LANDSCAPE_1200/09_lead_Chinakuri%20coal%20lead_2.jpg",
+   "source_url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
    "tags": [
-    "#NHRC",
-    "#CoalMine",
-    "#Asansol",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-24-09-bharat-3.html"
-  },
-  {
-   "id": "2026-12-24-09-duniya-1",
-   "cat": "duniya",
-   "title_hi": "कैथरीन पोलार्ड संयुक्त राष्ट्र की कार्यवाहक प्रमुख बनीं, पहली महिला नेता",
-   "title_en": "Catherine Pollard sworn in as UN caretaker chief, first woman to lead it",
-   "body_hi": "गयाना की राजनयिक कैथरीन पोलार्ड ने बुधवार को संयुक्त राष्ट्र की कार्यवाहक महासचिव के रूप में शपथ ली। सुरक्षा परिषद नए महासचिव पर सहमति नहीं बना सकी, इसलिए महासभा ने पोलार्ड को 1 जनवरी से 28 फरवरी 2027 तक के लिए मंज़ूरी दी। वह संयुक्त राष्ट्र के 81 साल के इतिहास में इसकी पहली महिला नेता होंगी।\n\nएंटोनियो गुटेरेस 31 दिसंबर को अपना 10 साल का कार्यकाल पूरा कर रहे हैं। समझौते की शर्तों के तहत पोलार्ड स्थायी महासचिव पद की दावेदार नहीं होंगी। 1989 से संयुक्त राष्ट्र में कार्यरत पोलार्ड फिलहाल प्रबंधन रणनीति, नीति और अनुपालन की अवर महासचिव हैं।",
-   "body_en": "Guyanese diplomat Catherine Pollard was sworn in on Wednesday as the United Nations' caretaker secretary-general. With the Security Council unable to agree on a new secretary-general, the General Assembly approved Pollard to serve from January 1 to February 28, 2027. She will be the first woman to lead the UN in its 81-year history.\n\nAntonio Guterres completes his 10-year tenure on December 31. Under the terms of the arrangement, Pollard will not be a candidate for the permanent post. She has worked at the UN since 1989 and currently serves as Under-Secretary-General for Management Strategy, Policy and Compliance.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c448e661a-1798063246.jpg?resize=1920%2C1440",
-   "tags": [
-    "#UnitedNations",
-    "#CatherinePollard",
-    "#UNChief",
+    "#SheikhHasina",
+    "#Bangladesh",
     "#WorldNews"
    ],
-   "page": "khabar/2026-12-24-09-duniya-1.html"
+   "title_en": "Sheikh Hasina plans to return to Bangladesh by Dec 26 night via land border, aide says",
+   "title_hi": "शेख हसीना 26 दिसंबर की रात ज़मीनी सीमा से बांग्लादेश लौटने की तैयारी में",
+   "page": "khabar/2026-12-24-13-duniya-2.html"
   },
   {
-   "id": "2026-12-24-09-duniya-2",
-   "cat": "duniya",
-   "title_hi": "अमेरिका-चीन व्यापार युद्धविराम छह महीने बढ़ा, अब 10 जुलाई 2027 तक",
-   "title_en": "US and China extend trade truce by six months to July 10, 2027",
-   "body_hi": "अमेरिका और चीन ने अपने व्यापार युद्धविराम को छह महीने बढ़ाने पर सहमति जताई है, ट्रंप प्रशासन ने बुधवार को घोषणा की। अमेरिकी वित्त मंत्री स्कॉट बेसेंट और व्यापार प्रतिनिधि जैमीसन ग्रीर के मुताबिक यह समझौता अब 10 जुलाई 2027 तक चलेगा, जबकि पहले इसकी मियाद 10 जनवरी को खत्म हो रही थी।\n\nअक्टूबर 2025 में दक्षिण कोरिया के बुसान में हुए इस समझौते के तहत दोनों देश टैरिफ़ कम रखते हैं और चीन दुर्लभ खनिजों के निर्यात पर प्रतिबंध में ढील देता है। घोषणा राष्ट्रपति डोनाल्ड ट्रंप और चीनी राष्ट्रपति शी जिनपिंग की पिछले हफ़्ते हुई मुलाकात के बाद आई है, हालांकि चीन ने अभी तक विस्तार की पुष्टि नहीं की है।",
-   "body_en": "The United States and China have agreed to extend their trade truce by six months, the Trump administration announced on Wednesday. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said the agreement will now run until July 10, 2027; it had been due to expire on January 10.\n\nUnder the pact reached in Busan, South Korea, in October 2025, both sides keep tariffs low and China eases restrictions on rare earth exports. The announcement followed last week's meeting between President Donald Trump and Chinese President Xi Jinping, though China has yet to confirm the extension.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-23T220223Z_133756511_RC29PNACKYK4_RTRMADP_3_USA-CHINA-1798070894.jpg?resize=1920%2C1440",
-   "tags": [
-    "#USChina",
-    "#TradeTruce",
-    "#Tariffs",
-    "#WorldNews"
-   ],
-   "page": "khabar/2026-12-24-09-duniya-2.html"
-  },
-  {
-   "id": "2026-12-24-09-duniya-3",
-   "cat": "duniya",
-   "title_hi": "रूस-यूक्रेन के बीच 48 घंटे का क्रिसमस युद्धविराम शुरू",
-   "title_en": "Russia-Ukraine 48-hour Christmas truce begins after deadly strikes",
-   "body_hi": "रूस और यूक्रेन के बीच 48 घंटे का क्रिसमस युद्धविराम बुधवार देर रात से लागू हो गया, जो अगले दो हफ़्तों में तय तीन युद्धविरामों में पहला है। यह कीव समय रात 11:01 बजे शुरू हुआ और शुक्रवार के अंत तक चलेगा। इससे पहले करीब 24 घंटे के रूसी मिसाइल और ड्रोन हमलों में यूक्रेन भर में कम से कम एक दर्जन लोग मारे गए।\n\nदोनों पक्षों ने चेतावनी दी है कि उल्लंघन होने पर तुरंत जवाब दिया जाएगा। अगले दो 48-घंटे के युद्धविराम नए साल और ऑर्थोडॉक्स क्रिसमस के आसपास तय हैं। स्थायी शांति समझौते के लिए अमेरिका के नेतृत्व वाली वार्ता में अब तक खास प्रगति नहीं हुई है।",
-   "body_en": "A 48-hour Christmas truce between Russia and Ukraine took effect late on Wednesday, the first of three ceasefires planned over the next two weeks. It began at 11:01 pm Kyiv time and will run until the end of Friday, following almost 24 hours of Russian missile and drone attacks that killed at least a dozen people across Ukraine.\n\nBoth sides have vowed to retaliate immediately if the other violates the agreement. Two more 48-hour truces are planned around New Year and Orthodox Christmas, while US-led negotiations for a lasting peace settlement have made little progress.",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/world/ukraine-truce-starts-after-day-massive-russian-attacks-6735201",
-   "img": "https://dam.mediacorp.sg/image/upload/s--mJUA0mbK--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T191333Z_1_LYNXMPEMBM1I4_RTROPTP_3_UKRAINE-CRISIS-ATTACK-KYIV-ICRC.JPG?itok=ldKqiTPf",
-   "tags": [
-    "#Ukraine",
-    "#Russia",
-    "#Ceasefire",
-    "#WorldNews"
-   ],
-   "page": "khabar/2026-12-24-09-duniya-3.html"
-  },
-  {
-   "id": "2026-12-24-09-khel-1",
+   "body_en": "Indian cricket continues to dominate the ICC Men's ODI batting rankings, with Shubman Gill retaining the No. 1 position, Virat Kohli holding second place and Rohit Sharma making a significant jump to fourth.\n\nGill strengthened his position at the top with an unbeaten 172 in the series-deciding third ODI against Sri Lanka, helping India secure a nine-wicket victory; he currently has 818 rating points. Kohli remained second with 781 points after producing two centuries during the series.",
+   "body_hi": "ICC पुरुष वनडे बल्लेबाज़ी रैंकिंग में भारतीय बल्लेबाज़ों का दबदबा कायम है। शुभमन गिल नंबर 1 स्थान पर बने हुए हैं, विराट कोहली दूसरे स्थान पर हैं और रोहित शर्मा बड़ी छलांग लगाकर चौथे स्थान पर पहुंच गए हैं।\n\nगिल ने श्रीलंका के खिलाफ श्रृंखला निर्णायक तीसरे वनडे में नाबाद 172 रन बनाकर भारत को नौ विकेट की जीत दिलाई और शीर्ष स्थान मजबूत किया; उनके 818 रेटिंग अंक हैं। कोहली श्रृंखला में दो शतक बनाने के बाद 781 अंकों के साथ दूसरे स्थान पर बने हुए हैं।",
    "cat": "khel",
-   "title_hi": "ज़िम्बाब्वे वनडे सीरीज़ में श्रेयस अय्यर करेंगे भारत की कप्तानी, ईशान उपकप्तान",
-   "title_en": "Shreyas Iyer to captain India in Zimbabwe ODIs, Ishan Kishan deputy",
-   "body_hi": "श्रेयस अय्यर ज़िम्बाब्वे के खिलाफ तीन मैचों की वनडे सीरीज़ में भारत की कप्तानी करेंगे और ईशान किशन उपकप्तान होंगे। नियमित कप्तान शुभमन गिल और उपकप्तान केएल राहुल ऑस्ट्रेलिया के खिलाफ आगामी टेस्ट सीरीज़ की तैयारी के कारण इस सीरीज़ में उपलब्ध नहीं हैं।\n\nतीन वनडे 3 जनवरी 2027 से कोलकाता, हैदराबाद और मुंबई में खेले जाएंगे। इस दौरे पर वीवीएस लक्ष्मण टीम के प्रभारी होंगे, क्योंकि मुख्य कोच गौतम गंभीर टेस्ट संभावित खिलाड़ियों के साथ रहेंगे। रिपोर्ट के मुताबिक चयन समिति में कप्तानी को लेकर मतभेद था और कुछ सदस्य ईशान किशन के पक्ष में थे।",
-   "body_en": "Shreyas Iyer will captain India in the three-match ODI series against Zimbabwe, with Ishan Kishan as his deputy. Regular captain Shubman Gill and vice-captain KL Rahul are unavailable as they prepare for the upcoming Test series against Australia.\n\nThe three ODIs begin on January 3, 2027, in Kolkata, Hyderabad and Mumbai. VVS Laxman will be in charge of the team for this assignment, with head coach Gautam Gambhir staying with the Test probables. Reports say the selection committee was divided over the captaincy, with some members favouring Ishan Kishan.",
-   "source": "ABP Live",
-   "source_url": "https://news.abplive.com/sports/cricket/bcci-selectors-divided-between-ishan-kishan-shreyas-iyer-over-india-captaincy-1881463/amp",
-   "img": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/c488ac897892afa5ec44cf10923257e317980813382861303_original.png",
+   "id": "2026-12-24-13-khel-1",
+   "img": "https://images.mykhel.com/img/2026/12/virat-shubman-57221798087605.jpg",
+   "source": "myKhel",
+   "source_url": "https://www.mykhel.com/more-sports/december-24-sports-bulletin-gill-kohli-dominate-odi-rankings-ronaldo-nears-1-000-goals-sunil-ku-462915.html",
    "tags": [
-    "#ShreyasIyer",
-    "#TeamIndia",
+    "#ShubmanGill",
+    "#ViratKohli",
     "#Cricket",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-24-09-khel-1.html"
+   "title_en": "Gill retains No. 1 in ICC ODI rankings, Kohli second, Rohit jumps to fourth",
+   "title_hi": "ICC वनडे रैंकिंग में गिल नंबर 1, कोहली दूसरे और रोहित चौथे स्थान पर",
+   "page": "khabar/2026-12-24-13-khel-1.html"
   },
   {
-   "id": "2026-12-24-09-khel-2",
+   "body_en": "Cristiano Ronaldo scored a second-half penalty to help Al Nassr beat Al Ahli 3-1 in Wednesday's Saudi Super Cup final, lifting his 38th career title. The penalty was Ronaldo's 992nd career strike, leaving him just eight goals shy of reaching the milestone of 1,000 career goals in official competitions.\n\nRakan Khalid Al-Ghamdi opened the scoring in the final in Kuwait City before Ivan Toney levelled the contest from the penalty spot. Ronaldo then scored a penalty of his own to put Al Nassr in front, with their trophy win cemented in the 88th minute as Sadio Mane found the target.",
+   "body_hi": "क्रिस्टियानो रोनाल्डो ने दूसरे हाफ में पेनल्टी पर गोल करके अल नास्र को बुधवार के सऊदी सुपर कप फाइनल में अल अहली पर 3-1 की जीत दिलाई। यह उनके करियर की 38वीं ट्रॉफी है। यह पेनल्टी रोनाल्डो का 992वां करियर गोल था, जिससे वह आधिकारिक प्रतियोगिताओं में 1,000 करियर गोल के मील के पत्थर से सिर्फ आठ गोल दूर रह गए हैं।\n\nकुवैत सिटी में खेले गए फाइनल में राकान खालिद अल-घामदी ने अल नास्र को बढ़त दिलाई, फिर इवान टोनी ने पेनल्टी से बराबरी की। इसके बाद रोनाल्डो ने अपनी पेनल्टी से टीम को फिर आगे किया और 88वें मिनट में सादियो माने ने गोल करके जीत पक्की कर दी।",
    "cat": "khel",
-   "title_hi": "विजय हज़ारे ट्रॉफ़ी: जयसवाल के नाबाद 166 से मुंबई की बड़ी जीत, आज भी सितारे मैदान में",
-   "title_en": "Vijay Hazare Trophy: Jaiswal's unbeaten 166 powers Mumbai, stars in action today",
-   "body_hi": "विजय हज़ारे ट्रॉफ़ी में मुंबई ने गत उपविजेता सौराष्ट्र को आठ विकेट से हराया। यशस्वी जयसवाल ने नाबाद 166 और मुशीर ख़ान ने नाबाद 139 रन बनाए; दोनों की अटूट 287 रन की साझेदारी से मुंबई ने 317 रन का लक्ष्य सिर्फ़ 37.1 ओवर में हासिल कर लिया।\n\nगुरुवार के मैचों में सूर्यकुमार यादव, मोहम्मद शमी और सरफ़राज़ ख़ान जैसे सितारे मैदान में हैं। मुंबई का सामना हैदराबाद से है, जबकि शमी बंगाल के लिए केरल के खिलाफ खेल रहे हैं। राहुल द्रविड़ के छोटे बेटे अन्वय ने कर्नाटक के लिए सीनियर घरेलू क्रिकेट में पदार्पण किया है और पुडुचेरी के खिलाफ मैच में उनके खेलने की उम्मीद है।",
-   "body_en": "Mumbai beat last season's runners-up Saurashtra by eight wickets in the Vijay Hazare Trophy. Yashasvi Jaiswal made 166 not out and Musheer Khan 139 not out, their unbroken 287-run stand taking Mumbai past a target of 317 in only 37.1 overs.\n\nStars including Suryakumar Yadav, Mohammed Shami and Sarfaraz Khan are in action in Thursday's matches. Mumbai take on Hyderabad, while Shami plays for Bengal against Kerala. Rahul Dravid's younger son Anvay has made his senior domestic debut for Karnataka and is expected to feature against Puducherry.",
-   "source": "NDTV Sports",
-   "source_url": "https://sports.ndtv.com/cricket/vijay-hazare-trophy-2026-27-live-score-updates-yashasvi-jaiswal-suryakumar-yadav-sarfaraz-khan-anvay-dravid-mohammed-shami-12506566",
-   "img": "https://cf-images.assettype.com/metrovaartha%2F2026-12-19%2Ffom228ud%2F1.jpg?w=1024&auto=format%2Ccompress&fit=max",
+   "id": "2026-12-24-13-khel-2",
+   "img": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1223%2Fr1763660_1296x729_16%2D9.jpg",
+   "source": "ESPN",
+   "source_url": "https://www.espn.ph/football/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup",
    "tags": [
-    "#VijayHazareTrophy",
-    "#YashasviJaiswal",
-    "#Cricket",
+    "#Ronaldo",
+    "#AlNassr",
+    "#Football",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-24-09-khel-2.html"
+   "title_en": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+   "title_hi": "रोनाल्डो का 992वां गोल, अल नास्र ने सऊदी सुपर कप जीता",
+   "page": "khabar/2026-12-24-13-khel-2.html"
   },
   {
-   "id": "2026-12-24-09-vyapar-1",
+   "body_en": "By 12:03 pm on Thursday, December 24, the Sensex traded 678.42 points or 0.82% lower at 82,286.91. The Nifty 50 fell 208.25 points or 0.82% to 25,317.75. Fifteen of the 16 major sectors declined, while small-caps and mid-caps fell 0.1% and 0.2% respectively.\n\nBrent crude futures hovered around $90.3 per barrel, after falling 3.5% in the previous session as US President Donald Trump said no immediate action on Iran was planned.",
+   "body_hi": "गुरुवार, 24 दिसंबर को दोपहर 12:03 बजे तक सेंसेक्स 678.42 अंक यानी 0.82% गिरकर 82,286.91 पर कारोबार कर रहा था। निफ्टी 50 भी 208.25 अंक यानी 0.82% गिरकर 25,317.75 पर आ गया। 16 प्रमुख क्षेत्रों में से 15 में गिरावट दर्ज की गई, जबकि स्मॉल-कैप 0.1% और मिड-कैप 0.2% नीचे रहे।\n\nब्रेंट कच्चा तेल करीब 90.3 डॉलर प्रति बैरल के आसपास बना रहा। पिछले सत्र में इसमें 3.5% की गिरावट आई थी, जब अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा था कि ईरान पर तत्काल कोई कार्रवाई योजनाबद्ध नहीं है।",
    "cat": "vyapar",
-   "title_hi": "BEL को 1,035 करोड़ रुपये के नए ऑर्डर, रक्षा प्रणालियों से EVM तक शामिल",
-   "title_en": "BEL secures Rs 1,035 crore fresh orders, from defence systems to EVMs",
-   "body_hi": "नवरत्न रक्षा सार्वजनिक उपक्रम भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL) को 10 दिसंबर की पिछली जानकारी के बाद से 1,035 करोड़ रुपये के अतिरिक्त ऑर्डर मिले हैं, कंपनी ने बुधवार को नियामकीय फ़ाइलिंग में बताया। इनमें इलेक्ट्रॉनिक युद्ध प्रणालियाँ, संचार उपकरण, टैंक उप-प्रणालियाँ और सक्रिय एंटीना ऐरे इकाइयाँ शामिल हैं।\n\nऑर्डरों में इलेक्ट्रॉनिक वोटिंग मशीनें (EVM), सॉफ़्टवेयर, अपग्रेड, स्पेयर पार्ट्स और सेवाएँ भी हैं। इससे एक दिन पहले रक्षा मंत्रालय ने BEL की हैदराबाद इकाई के साथ भारतीय नौसेना के लिए दो शक्ति इलेक्ट्रॉनिक युद्ध प्रणालियों का करीब 440 करोड़ रुपये का अनुबंध किया था। बुधवार को BEL के शेयर 423.95 रुपये पर बंद हुए।",
-   "body_en": "Navratna defence PSU Bharat Electronics Limited (BEL) has secured additional orders worth Rs 1,035 crore since its last disclosure on December 10, the company said in a regulatory filing on Wednesday. The orders include electronic warfare systems, communication equipment, tank subsystems and active antenna array units.\n\nThey also cover electronic voting machines, software, upgrades, spares and services. A day earlier, the Ministry of Defence signed a contract worth about Rs 440 crore with BEL's Hyderabad unit for two Shakti electronic warfare systems for the Indian Navy. BEL shares ended Wednesday at Rs 423.95.",
-   "source": "CNBC-TV18",
-   "source_url": "https://www.cnbctv18.com/business/companies/bel-logs-rs-1035-crore-in-fresh-orders-across-defence-systems-and-voting-machines-20059704.htm",
-   "img": "https://images.cnbctv18.com/uploads/2026/08/thaad-4-2026-08-73954d22d63884938f10b44555e37a9e.jpg?im=FitAndFill,width=1200,height=675",
+   "id": "2026-12-24-13-vyapar-1",
+   "img": "https://bl-i.thgim.com/public/incoming/greyn0/article71849522.ece/alternates/LANDSCAPE_1200/stock%20market%20graph.jpg",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
    "tags": [
-    "#BEL",
-    "#BharatElectronics",
-    "#Defence",
+    "#Sensex",
+    "#Nifty",
+    "#StockMarket",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-24-09-vyapar-1.html"
+   "title_en": "Sensex drops 678 points by noon, Nifty slips to 25,318",
+   "title_hi": "दोपहर तक सेंसेक्स 678 अंक टूटा, निफ्टी 25,318 के पास फिसला",
+   "page": "khabar/2026-12-24-13-vyapar-1.html"
   },
   {
-   "id": "2026-12-24-09-khaas-1",
-   "cat": "khaas",
-   "title_hi": "लद्दाख की नुब्रा घाटी को मिलेगा नागरिक हवाई अड्डा, थॉइस में टर्मिनल का समझौता",
-   "title_en": "Ladakh's Nubra Valley to get civil airport terminal at Thoise",
-   "body_hi": "लद्दाख में हवाई संपर्क मज़बूत करने के लिए बुधवार को वायुसेना स्टेशन थॉइस की 1.5 एकड़ रक्षा भूमि के हस्तांतरण के लिए चार पक्षों के बीच समझौता हुआ। यह समझौता भारतीय वायुसेना, भारतीय विमानपत्तन प्राधिकरण, लद्दाख प्रशासन और रक्षा संपदा अधिकारी, लेह सर्किल के बीच लेह के KBR हवाई अड्डे पर हुआ।\n\nइस भूमि पर थॉइस में नया नागरिक हवाई अड्डा टर्मिनल बनेगा और क्षेत्रीय संपर्क योजना (RCS-UDAN) के तहत घरेलू उड़ानें शुरू होंगी। इससे नुब्रा घाटी के लोगों को आवागमन में आसानी होगी और पर्यटन व आर्थिक गतिविधियों को बढ़ावा मिलेगा, जहाँ मौसम और भौगोलिक परिस्थितियाँ यात्रा को अक्सर कठिन बना देती हैं।",
-   "body_en": "A quadripartite memorandum of understanding was signed on Wednesday for the transfer of 1.5 acres of defence land at Air Force Station Thoise to strengthen air connectivity in Ladakh. The pact between the Indian Air Force, the Airports Authority of India, the UT Administration of Ladakh and the Defence Estates Officer, Leh Circle, was signed at KBR Airport, Leh.\n\nThe land will be used to develop a dedicated civil airport terminal at Thoise, with domestic flight operations under the Regional Connectivity Scheme (RCS-UDAN). The terminal is expected to ease travel for Nubra Valley residents and support tourism and economic activity in a region where geography and weather often make journeys difficult.",
-   "source": "The New Indian Express",
-   "source_url": "https://www.newindianexpress.com/india/2026/Dec/23/ladakh-boosts-air-connectivity-as-mou-signed-for-thoise-civil-airport-terminal",
-   "img": "https://cf-images.assettype.com/newindianexpress%2F2026-02-07%2F064xmibk%2FANI_20260207205215.jpg?rect=0%2C176%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "body_en": "NBCC (India) is set to realise Rs 1,892.07 crore from the e-auction of the remaining 71 residential units at Avenue Towers, located on Africa Avenue in New Delhi. With the latest auction, the cumulative value of bids received across two e-auctions at the residential development has reached Rs 7,083.24 crore, approximately 63.6% above the aggregate reserve price of Rs 4,330 crore.\n\nThe 71 flats, spread across a saleable area of approximately 3.09 lakh sq ft, received bids at an average price of about Rs 60,000 per sq ft against a reserve price of Rs 40,877 per sq ft. In October 2026, NBCC had secured bids worth Rs 5,191.17 crore through the first e-auction at Avenue Towers, which is part of the redevelopment of seven General Pool Residential Accommodation colonies in Delhi.",
+   "body_hi": "NBCC (इंडिया) को नई दिल्ली के अफ्रीका एवेन्यू स्थित एवेन्यू टावर्स के बचे हुए 71 आवासीय फ्लैटों की ई-नीलामी से 1,892.07 करोड़ रुपये मिलने तय हुए हैं। इस नीलामी के साथ इस आवासीय परियोजना की दो ई-नीलामियों में मिली कुल बोलियों का मूल्य 7,083.24 करोड़ रुपये पहुंच गया है, जो 4,330 करोड़ रुपये के कुल आरक्षित मूल्य से करीब 63.6% अधिक है।\n\nकरीब 3.09 लाख वर्ग फुट बिक्री योग्य क्षेत्र वाले इन 71 फ्लैटों पर औसतन करीब 60,000 रुपये प्रति वर्ग फुट की बोली लगी, जबकि आरक्षित मूल्य 40,877 रुपये प्रति वर्ग फुट था। अक्टूबर 2026 में पहली ई-नीलामी में कंपनी को 5,191.17 करोड़ रुपये की बोलियां मिली थीं। एवेन्यू टावर्स दिल्ली की सात सरकारी आवासीय कॉलोनियों के पुनर्विकास का हिस्सा है।",
+   "cat": "vyapar",
+   "id": "2026-12-24-13-vyapar-2",
+   "img": "https://etimg.etb2bimg.com/thumb/msid-137001271,imgsize-168350,width-1200,height=627,overlay-etrealty,resizemode-75/industry/nbcc-india-secures-bids-worth-1892-crore-for-71-flats-in-avenue-towers-in-delhi.jpg",
+   "source": "ETRealty",
+   "source_url": "https://realty.economictimes.indiatimes.com/news/industry/nbcc-india-secures-bids-worth-1892-crore-for-71-flats-in-avenue-towers-in-delhi/137001271",
    "tags": [
-    "#Ladakh",
-    "#NubraValley",
-    "#UDAN",
+    "#NBCC",
+    "#Delhi",
+    "#RealEstate",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-24-09-khaas-1.html"
+   "title_en": "NBCC gets Rs 1,892 crore bids for 71 Avenue Towers flats in Delhi",
+   "title_hi": "NBCC की ई-नीलामी: दिल्ली के 71 फ्लैटों से 1,892 करोड़ रुपये की बोली",
+   "page": "khabar/2026-12-24-13-vyapar-2.html"
+  },
+  {
+   "body_en": "For the first time ever, a rocket has gone to orbit and returned to Earth whole. On Tuesday afternoon, the upper stage of SpaceX's Starship plunged from the sky over South Texas, relit its engines and swivelled into the giant mechanical arms of the launch tower it had left a day earlier. Starship's other half, its Super Heavy booster, had already flown home on Monday, plucked from midair by the same tower just six and a half minutes after liftoff.\n\nSpaceX has pulled off each feat separately in earlier Starship flights, catching its first booster in October 2024 and its first upper stage just last month, but it had never accomplished both in one mission. The upper stage also released 24 of SpaceX's new Starlink V3 internet satellites in orbit.",
+   "body_hi": "पहली बार कोई रॉकेट कक्षा में जाकर पूरा का पूरा पृथ्वी पर वापस लौटा है। मंगलवार दोपहर SpaceX के Starship का ऊपरी हिस्सा दक्षिण टेक्सास के ऊपर आकाश से उतरा, अपने इंजन फिर चालू किए और उसी लॉन्च टावर की विशाल यांत्रिक भुजाओं में समा गया, जहां से वह एक दिन पहले रवाना हुआ था। Starship का दूसरा हिस्सा, सुपर हेवी बूस्टर, सोमवार को ही घर लौट चुका था — लॉन्च के सिर्फ साढ़े छह मिनट बाद उसी टावर ने उसे हवा में पकड़ लिया था।\n\nSpaceX पहले की उड़ानों में दोनों कारनामे अलग-अलग कर चुका था — अक्टूबर 2024 में पहला बूस्टर और पिछले महीने पहला ऊपरी हिस्सा पकड़ा था — लेकिन एक ही मिशन में दोनों कभी नहीं हुए थे। ऊपरी हिस्से ने कक्षा में 24 नए Starlink V3 इंटरनेट उपग्रह भी छोड़े।",
+   "cat": "khaas",
+   "id": "2026-12-24-13-khaas-1",
+   "img": "https://static.scientificamerican.com/dam/asset/379bdd88-e64e-41f6-9030-689523df502f/Screenshot-2026-12-22-at-11-33-30-AM.png?m=1797969804.273&w=1200",
+   "source": "Scientific American",
+   "source_url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+   "tags": [
+    "#SpaceX",
+    "#Starship",
+    "#Space",
+    "#TaazaKhabar"
+   ],
+   "title_en": "SpaceX catches entire Starship on Flight 16, both stages return",
+   "title_hi": "SpaceX ने पहली बार पूरा Starship रॉकेट पकड़ा, दोनों हिस्से वापस लौटे",
+   "page": "khabar/2026-12-24-13-khaas-1.html"
   }
  ]
 }
