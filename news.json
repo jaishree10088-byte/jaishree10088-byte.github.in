@@ -1,186 +1,186 @@
 {
- "edition": "शुक्रवार, 25 दिसंबर 2026 — सुबह 5 बजे",
- "updated_at": "2026-12-25T05:00:00+05:30",
+ "edition": "शुक्रवार, 25 दिसंबर 2026 — सुबह 9 बजे",
+ "updated_at": "2026-12-25T09:00:00+05:30",
  "stories": [
   {
-   "body_en": "The Lok Sabha on Thursday, 24 December passed three GST amendment bills by voice vote, covering the central, integrated and Union Territory GST laws. The changes will remove tax officers' power to make arrests and decriminalise certain offences.\n\nThe threshold for launching prosecution rises from Rs 1 crore to Rs 5 crore, and no notice will be issued for amounts below Rs 10,000. The general penalty is proposed to come down from Rs 25,000 to Rs 10,000. The central and UT GST changes take effect from 1 April 2027 and the integrated GST changes from 1 January 2027; the bills now go to the Rajya Sabha.",
-   "body_hi": "लोकसभा ने गुरुवार, 24 दिसंबर को तीन GST संशोधन विधेयक ध्वनि मत से पारित कर दिए। इनमें केंद्रीय GST, एकीकृत GST और केंद्र शासित प्रदेश GST से जुड़े बदलाव शामिल हैं। नए प्रावधानों से कर अधिकारियों का गिरफ़्तारी करने का अधिकार हटेगा और कुछ अपराधों को आपराधिक श्रेणी से बाहर किया जाएगा।\n\nअभियोजन शुरू करने की सीमा 1 करोड़ रुपये से बढ़ाकर 5 करोड़ रुपये की गई है, जबकि 10,000 रुपये से कम रकम पर नोटिस जारी नहीं होगा। सामान्य जुर्माना भी 25,000 रुपये से घटाकर 10,000 रुपये प्रस्तावित है। केंद्रीय और केंद्र शासित प्रदेश GST बदलाव 1 अप्रैल 2027 से और एकीकृत GST बदलाव 1 जनवरी 2027 से लागू होने हैं; विधेयक अब राज्यसभा भेजे जाएंगे।",
+   "id": "2026-12-25-09-bharat-1",
    "cat": "bharat",
-   "id": "2026-12-25-05-bharat-1",
-   "img": "https://th-i.thgim.com/public/incoming/v84v9v/article71852556.ece/alternates/LANDSCAPE_1200/20261224145L.jpg",
+   "title_hi": "ऑनलाइन सुरक्षा पर सरकार का बड़ा प्रस्ताव: VPN पंजीकरण और WhatsApp से दूसरे ऐप पर मैसेज की बात",
+   "title_en": "Government floats online safety plan with VPN registration and WhatsApp interoperability",
+   "body_hi": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) ने गुरुवार, 24 दिसंबर को ऑनलाइन सुरक्षा पर एक परामर्श पत्र जारी किया। इसमें बच्चों और महिलाओं की सुरक्षा, डीपफेक, साइबर बुलिंग, डॉक्सिंग, क्लिक-बेटिंग और बॉट्स के ग़लत इस्तेमाल जैसे मुद्दों पर व्यापक कदमों की बात है। 2,000 से अधिक पन्नों के इस दस्तावेज़ पर सुझाव 31 जनवरी तक मांगे गए हैं।\n\nप्रस्ताव में कहा गया है कि VPN सेवा देने वालों को व्यक्तिगत उपयोगकर्ताओं का पंजीकरण करना होगा और क़ानून प्रवर्तन एजेंसियों की मदद करनी होगी। मंत्री अश्विनी वैष्णव के अनुसार WhatsApp जैसे मैसेजिंग ऐप में तकनीकी रूप से संभव हद तक इंटरऑपरेबिलिटी होनी चाहिए, ताकि एक ऐप से दूसरे ऐप पर मैसेज भेजा जा सके। उपयोगकर्ता सत्यापन का सुझाव भी है, हालांकि असली छद्म नाम के इस्तेमाल की गुंजाइश रखी गई है।",
+   "body_en": "The Ministry of Electronics and Information Technology (MeitY) on Thursday, 24 December released a consultation paper on online safety. It signals wide-ranging steps on children's and women's safety, deepfakes, cyber bullying, doxxing, click-baiting and misuse of bots. Comments on the document of over 2,000 pages are due by 31 January.\n\nThe paper says VPN providers should register individual users and assist law enforcement agencies. Minister Ashwini Vaishnaw said messaging apps like WhatsApp should support interoperability as far as technologically possible, so a message can be sent from one platform to another. User verification is also suggested, while allowing genuine use of a pseudonym.",
    "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
+   "source_url": "https://www.thehindu.com/sci-tech/technology/it-ministry-publishes-online-safety-consultation-paper-mooting-vpn-registration-whatsapp-interoperability/article71853571.ece",
+   "img": "https://th-i.thgim.com/public/incoming/xq15hi/article71854022.ece/alternates/LANDSCAPE_1200/20261224406L.jpg",
    "tags": [
-    "#GST",
-    "#LokSabha",
-    "#TaxReform",
+    "#OnlineSafety",
+    "#MeitY",
+    "#WhatsApp",
     "#TaazaKhabar"
    ],
-   "title_en": "Lok Sabha passes three GST amendment bills, tax officers to lose arrest powers",
-   "title_hi": "लोकसभा ने तीन GST संशोधन विधेयक पारित किए, कर अधिकारियों की गिरफ़्तारी का अधिकार ख़त्म होगा",
-   "page": "khabar/2026-12-25-05-bharat-1.html"
+   "page": "khabar/2026-12-25-09-bharat-1.html"
   },
   {
-   "body_en": "The Cabinet Committee on Economic Affairs chaired by Prime Minister Narendra Modi on Thursday approved two new railway projects in Odisha with a combined estimated cost of about Rs 11,220 crore. They are the 113 km Budhapank–Luburi line through Angul, Deogarh and Sambalpur districts and the 50 km Balaram–Putagadia–Tentuloi line in Angul district.\n\nTogether the lines add 163 km of track and will strengthen rail connectivity to coal blocks in the Talcher Coalfields. They are the first Indian Railways projects to be built under the PPP Hybrid Annuity Model, with the Railways providing 40 per cent of the cost as construction support and the private partner arranging the remaining 60 per cent.",
-   "body_hi": "प्रधानमंत्री नरेंद्र मोदी की अध्यक्षता वाली आर्थिक मामलों की कैबिनेट समिति ने गुरुवार को ओडिशा में रेलवे की दो नई परियोजनाओं को मंज़ूरी दी, जिनकी कुल अनुमानित लागत करीब 11,220 करोड़ रुपये है। इनमें अंगुल, देवगढ़ और संबलपुर जिलों से गुज़रने वाली 113 किलोमीटर लंबी बुधपंक–लुबुरी लाइन और अंगुल जिले में 50 किलोमीटर लंबी बलराम–पुटागड़िया–टेंटुलोई लाइन शामिल है।\n\nदोनों लाइनें कुल 163 किलोमीटर की होंगी और तालचेर कोयला क्षेत्र के कोयला ब्लॉकों तक रेल संपर्क मज़बूत करेंगी। ये भारतीय रेलवे की पहली परियोजनाएं हैं जो PPP के हाइब्रिड एन्युटी मॉडल पर बनेंगी, जिसमें रेलवे 40 प्रतिशत लागत निर्माण सहायता के रूप में देगा और निजी साझेदार शेष 60 प्रतिशत का वित्त जुटाएगा।",
+   "id": "2026-12-25-09-bharat-2",
    "cat": "bharat",
-   "id": "2026-12-25-05-bharat-2",
-   "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-107548,resizemode-75,msid-137010032/industry/transportation/railways/cabinet-approves-two-new-railway-lines-spanning-163-km-in-odisha-at-rs-11220-crore.jpg",
+   "title_hi": "सूखा प्रभावित इलाकों में रोज़गार गारंटी 175 दिन हुई, पांच राज्यों के परिवारों को लाभ",
+   "title_en": "Job guarantee raised to 175 days in drought-hit areas of five states",
+   "body_hi": "केंद्रीय ग्रामीण विकास मंत्रालय ने गुरुवार, 24 दिसंबर को विक्सित भारत–G RAM G अधिनियम के तहत सूखा प्रभावित इलाकों के ग्रामीण परिवारों को 50 दिन अतिरिक्त गारंटीशुदा रोज़गार देने की घोषणा की। इससे चालू वित्त वर्ष में सालाना गारंटी 125 दिन से बढ़कर 175 दिन हो गई है।\n\nयह लाभ कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगाना और महाराष्ट्र के अधिसूचित सूखा प्रभावित इलाकों के परिवारों को मिलेगा। हालांकि वित्त वर्ष के बचे तीन महीनों में यह बढ़ी गारंटी असली रोज़गार में कितनी बदल पाएगी, इस पर सवाल बने हुए हैं, क्योंकि अधिनियम के तहत राज्यों को 60 दिन का अनिवार्य रोज़गार अवकाश भी रखना होता है।",
+   "body_en": "The Union Rural Development Ministry on Thursday, 24 December announced an additional 50 days of guaranteed employment under the Viksit Bharat–G RAM G Act for rural households in drought-affected areas. The annual guarantee for the current financial year rises from 125 to 175 days.\n\nThe benefit covers notified drought-affected areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. Questions remain over how much of the enhanced guarantee can become actual employment in the remaining three months of the financial year, as states must also observe a mandatory 60-day employment holiday under the Act.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece",
+   "img": "https://th-i.thgim.com/public/incoming/rwtl18/article71854300.ece/alternates/LANDSCAPE_1200/9911_19_12_2026_10_15_9_4_KONDAHALLICATTLES18.JPG",
+   "tags": [
+    "#RuralEmployment",
+    "#Drought",
+    "#ViksitBharat",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-25-09-bharat-2.html"
+  },
+  {
+   "id": "2026-12-25-09-bharat-3",
+   "cat": "bharat",
+   "title_hi": "मोदी और नेपाल के प्रधानमंत्री बलेंद्र शाह की फ़ोन पर बात, रिश्तों को नई ऊंचाई देने की प्रतिबद्धता",
+   "title_en": "Modi speaks to Nepal PM Balendra Shah, both commit to taking ties to new heights",
+   "body_hi": "प्रधानमंत्री नरेंद्र मोदी ने गुरुवार को नेपाल के प्रधानमंत्री बलेंद्र शाह से फ़ोन पर बात की और पिछले महीने शाह की नई दिल्ली यात्रा में लिए गए फ़ैसलों पर हुई प्रगति की समीक्षा की। मोदी ने कहा कि दोनों देश दोस्ती के विशेष बंधन को और मज़बूत करने और सहयोग को नई ऊंचाइयों तक ले जाने के लिए प्रतिबद्ध हैं।\n\nमोदी ने नेपाल को ICC क्रिकेट क्वालिफ़ायर में क्वालिफ़ाई करने पर बधाई दी और शाह को जनवरी में वाइब्रेंट गुजरात कार्यक्रम में आने का न्योता दिया। शाह ने भारत के समर्थन के लिए धन्यवाद दिया और मोदी को काठमांडू की द्विपक्षीय यात्रा का न्योता दिया। शाह की नवंबर यात्रा में अंतरिक्ष, शिक्षा, स्वास्थ्य समेत आठ समझौते हुए थे।",
+   "body_en": "Prime Minister Narendra Modi on Thursday held a phone conversation with Nepal's Prime Minister Balendra Shah and reviewed progress on decisions taken during Shah's visit to New Delhi last month. Modi said both countries remain committed to strengthening their special bonds of friendship and taking cooperation to new heights.\n\nModi congratulated Nepal on qualifying for the ICC Cricket Qualifiers and invited Shah to the Vibrant Gujarat event in January. Shah thanked India for its support and invited Modi to Kathmandu for a bilateral visit. Eight agreements covering areas including space, education and health were signed during Shah's November visit.",
+   "source": "Deccan Chronicle",
+   "source_url": "https://www.deccanchronicle.com/nation/modi-talks-to-balen-shah-review-progress-on-decisions-bond-over-cricket-2017140",
+   "img": "https://www.deccanchronicle.com/h-upload/2026/12/24/2131113-hx0bbpbkaalpnq.jpg",
+   "tags": [
+    "#IndiaNepal",
+    "#Modi",
+    "#BalendraShah",
+    "#TaazaKhabar"
+   ],
+   "page": "khabar/2026-12-25-09-bharat-3.html"
+  },
+  {
+   "id": "2026-12-25-09-duniya-1",
+   "cat": "duniya",
+   "title_hi": "क्रिसमस की पूर्व संध्या पर पोप लियो की एकता की अपील, दुनिया को बताया उलझा हुआ",
+   "title_en": "Pope Leo appeals for unity on Christmas Eve in a tangled, complicated world",
+   "body_hi": "पोप लियो ने गुरुवार, 24 दिसंबर को क्रिसमस की पूर्व संध्या के उपदेश में दुनिया के मामलों की उलझी हुई डोरियों पर चिंता जताई और मौजूदा भू-राजनीतिक तनाव की तुलना 1960 के दशक के शीत युद्ध के चरम से की। सेंट पीटर्स बेसिलिका में हज़ारों लोगों के साथ मास में उन्होंने दूसरों की मदद करके ईश्वर की सेवा करने का आह्वान किया।\n\nपोप ने कहा कि जीने का नियम दूसरों के साथ बांटना है और जीवन का रास्ता दान, विनम्रता और आत्म-समर्पण में है। उन्होंने अपने उपदेश में किसी विश्व संघर्ष का नाम नहीं लिया, लेकिन 1964 के पोप पॉल VI के क्रिसमस संदेश का हवाला दिया। शुक्रवार को वह क्रिसमस डे मास और Urbi et Orbi संदेश देंगे।",
+   "body_en": "Pope Leo on Thursday, 24 December lamented the tangled threads of world affairs in his Christmas Eve sermon and compared current geopolitical tensions with those at the height of the Cold War in the 1960s. At a Mass with thousands in St Peter's Basilica, he urged people to serve God by helping others.\n\nThe Pope said the norm for living is sharing with others, and the way of life is found in charity, humility and self-giving. He named no world conflict in the sermon but cited a 1964 Christmas message by Pope Paul VI. On Friday he will celebrate Christmas Day Mass and deliver the Urbi et Orbi message.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+   "img": "https://th-i.thgim.com/public/incoming/law7bi/article71854611.ece/alternates/LANDSCAPE_1200/2026-12-24T222238Z_294816196_RC2LEPA447BQ_RTRMADP_3_CHRISTMAS-SEASON-POPE-EVE.JPG",
+   "tags": [
+    "#PopeLeo",
+    "#Christmas",
+    "#Vatican",
+    "#WorldNews"
+   ],
+   "page": "khabar/2026-12-25-09-duniya-1.html"
+  },
+  {
+   "id": "2026-12-25-09-duniya-2",
+   "cat": "duniya",
+   "title_hi": "ट्रंप चीन के लिए AI चिप पाबंदी वाला बिल साइन करेंगे, बीजिंग ने जवाबी कार्रवाई की चेतावनी दी",
+   "title_en": "Trump to sign bill restricting China's access to AI chips as Beijing warns of countermeasures",
+   "body_hi": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने गुरुवार, 24 दिसंबर को कहा कि वह चीन की उन्नत अमेरिकी AI चिप तक पहुंच पर पाबंदी कड़ी करने वाले कानून पर हस्ताक्षर करेंगे। इस पर बीजिंग ने जवाबी कार्रवाई की चेतावनी दी है और दुनिया की दो सबसे बड़ी अर्थव्यवस्थाओं के बीच व्यापार तनाव फिर बढ़ने की संभावना जताई जा रही है।\n\nयह कानून उन्नत चिप और चिप बनाने के उपकरणों पर अमेरिकी निर्यात नियंत्रण मज़बूत करता है। यह कांग्रेस के दोनों सदनों में सर्वसम्मति से पारित हुआ है, कांग्रेस को उन्नत चिप निर्यात पर अधिक अधिकार देता है, कंपनियों को तस्करी रोकने के लिए चिप ट्रैक करने को कहता है और सहयोगी देशों से चीन को उपकरण निर्यात पर कड़ी पाबंदी की मांग करता है।",
+   "body_en": "US President Donald Trump said on Thursday, 24 December he would sign legislation tightening restrictions on China's access to advanced American AI chips. Beijing warned of countermeasures, raising the prospect of renewed trade tensions between the world's two biggest economies.\n\nThe legislation strengthens US export controls on advanced chips and chipmaking equipment. It passed unanimously in both chambers of Congress, gives Congress more power over advanced chip exports, requires companies to track chips to prevent smuggling and mandates tighter restrictions on equipment exports to China by US allies.",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
+   "img": "https://dam.mediacorp.sg/image/upload/s--mM5dT_HU--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T202905Z_5_LYNXMPEMBN0YM_RTROPTP_3_NVIDIA-CEO-LUTNICK-CHINA.JPG?itok=ZU_NyDJr",
+   "tags": [
+    "#Trump",
+    "#AIChips",
+    "#China",
+    "#WorldNews"
+   ],
+   "page": "khabar/2026-12-25-09-duniya-2.html"
+  },
+  {
+   "id": "2026-12-25-09-duniya-3",
+   "cat": "duniya",
+   "title_hi": "ओमान के पास टैंकर पर प्रोजेक्टाइल हमला, दो भारतीय नाविक लापता और तीन घायल",
+   "title_en": "Two Indian seafarers missing, three injured after tanker hit by projectile off Oman",
+   "body_hi": "निकारागुआ के झंडे वाले तेल टैंकर MT AL TARF पर गुरुवार को ओमान की खाड़ी में शिनास के पास लंगर डाले होने के दौरान प्रोजेक्टाइल से हमला हुआ। जहाज़ पर 13 भारतीय नाविक थे। केंद्रीय मंत्री सर्बानंद सोनोवाल के अनुसार दो भारतीय नाविक लापता हैं और तीन घायल हैं।\n\nआठ भारतीय नाविकों और एक बांग्लादेशी चालक दल सदस्य को सुरक्षित निकाल लिया गया, जबकि घायलों का सोहार और शिनास के अस्पतालों में इलाज चल रहा है। ओमानी तटरक्षक खोज और बचाव अभियान चला रहा है। विदेश मंत्रालय ने हमले की निंदा की और कहा कि ओमान में भारतीय दूतावास सहायता दे रहा है।",
+   "body_en": "The Nicaragua-flagged oil tanker MT AL TARF was struck by a projectile on Thursday while at anchorage off Shinas in the Gulf of Oman. It was carrying 13 Indian seafarers. Union Minister Sarbananda Sonowal said two Indian seafarers remain missing and three others are injured.\n\nEight Indian seafarers and one Bangladeshi crew member were evacuated safely, while the injured are receiving treatment at hospitals in Sohar and Shinas. The Omani Coast Guard is carrying out search and rescue operations. The Ministry of External Affairs condemned the attack and said the Indian Embassy in Oman is providing assistance.",
    "source": "Economic Times",
-   "source_url": "https://economictimes.indiatimes.com/industry/transportation/railways/cabinet-approves-two-new-railway-lines-spanning-163-km-in-odisha-at-rs-11220-crore/articleshow/137010032.cms",
+   "source_url": "https://economictimes.indiatimes.com/nri/latest-updates/two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-3-injured/articleshow/137016740.cms",
+   "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-159866,resizemode-75,msid-137016740/nri/latest-updates/two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-3-injured.jpg",
    "tags": [
-    "#Odisha",
-    "#IndianRailways",
-    "#Cabinet",
-    "#TaazaKhabar"
-   ],
-   "title_en": "Cabinet approves two new Odisha railway lines worth Rs 11,220 crore spanning 163 km",
-   "title_hi": "ओडिशा में 11,220 करोड़ की दो नई रेल लाइनों को कैबिनेट की मंज़ूरी, कुल 163 किलोमीटर ट्रैक बनेगा",
-   "page": "khabar/2026-12-25-05-bharat-2.html"
-  },
-  {
-   "body_en": "Delhi woke up to dense fog on Thursday morning, disrupting flight operations at the Indira Gandhi International Airport for the second straight day. According to the Civil Aviation Ministry, 70 domestic flights were cancelled during the day — 35 arrivals and 35 departures — while scores of others were delayed.\n\nVisibility at the airport fell to around 300 metres, though CAT III-enabled runways remained operational. Between midnight and 8 am, 83 domestic flights departed, 16 of them delayed. The weather department's warning of dense fog in Delhi extends to Friday as well.",
-   "body_hi": "दिल्ली गुरुवार सुबह घने कोहरे की चादर में लिपटी रही, जिससे इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डे पर उड़ानों का संचालन लगातार दूसरे दिन प्रभावित हुआ। नागरिक उड्डयन मंत्रालय के अनुसार दिन भर में 70 घरेलू उड़ानें रद्द हुईं, जिनमें 35 आने वाली और 35 जाने वाली उड़ानें शामिल थीं, जबकि कई उड़ानें देर से चलीं।\n\nहवाई अड्डे पर दृश्यता करीब 300 मीटर तक गिर गई, हालांकि CAT III सक्षम रनवे चालू रहे। आधी रात से सुबह 8 बजे के बीच 83 घरेलू उड़ानें रवाना हुईं, जिनमें 16 में देरी दर्ज हुई। मौसम विभाग ने शुक्रवार को भी दिल्ली में घने कोहरे की चेतावनी जारी रखी है।",
-   "cat": "bharat",
-   "id": "2026-12-25-05-bharat-3",
-   "img": "https://th-i.thgim.com/public/news/national/9sxwvn/article71851416.ece/alternates/LANDSCAPE_1200/densefog.jpg",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/cities/Delhi/dense-fog-in-new-delhi-imd-orange-alert-flight-operation-disrupted/article71851352.ece",
-   "tags": [
-    "#DelhiFog",
-    "#DelhiAirport",
-    "#Weather",
-    "#TaazaKhabar"
-   ],
-   "title_en": "Dense fog disrupts Delhi airport operations, 70 domestic flights cancelled",
-   "title_hi": "दिल्ली में घने कोहरे से हवाई यातायात बाधित, 70 घरेलू उड़ानें रद्द",
-   "page": "khabar/2026-12-25-05-bharat-3.html"
-  },
-  {
-   "body_en": "The United States and China have agreed to extend their trade truce by six months. US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday that the agreement will now run until 10 July 2027, instead of expiring on 10 January. China's Ministry of Commerce confirmed the extension on Thursday.\n\nThe truce had paused a cycle of tit-for-tat tariffs in which US duties on Chinese imports had risen as high as 145 per cent. Both sides said further announcements on implementation would follow and constructive communication would continue.",
-   "body_hi": "अमेरिका और चीन ने अपने व्यापार युद्धविराम को छह महीने और बढ़ाने पर सहमति जताई है। अमेरिकी वित्त मंत्री स्कॉट बेसेंट और व्यापार प्रतिनिधि जैमीसन ग्रीर ने बुधवार को घोषणा की कि समझौता अब 10 जुलाई 2027 तक लागू रहेगा, जबकि इसकी अवधि 10 जनवरी को समाप्त होने वाली थी। चीन के वाणिज्य मंत्रालय ने गुरुवार को इस विस्तार की पुष्टि की।\n\nयह वही समझौता है जिसने दोनों देशों के बीच टैरिफ की होड़ पर रोक लगाई थी; एक समय अमेरिका ने चीनी आयात पर 145 प्रतिशत तक शुल्क लगा दिया था। दोनों पक्षों ने कहा है कि क्रियान्वयन को लेकर आगे घोषणाएं की जाएंगी और रचनात्मक बातचीत जारी रहेगी।",
-   "cat": "duniya",
-   "id": "2026-12-25-05-duniya-1",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-23T220223Z_133756511_RC29PNACKYK4_RTRMADP_3_USA-CHINA-1798070894.jpg?resize=1920%2C1440",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-   "tags": [
-    "#USChina",
-    "#TradeTruce",
-    "#Tariffs",
+    "#Oman",
+    "#IndianSeafarers",
+    "#Tanker",
     "#WorldNews"
    ],
-   "title_en": "US and China extend trade truce by six months to 10 July 2027",
-   "title_hi": "अमेरिका और चीन ने व्यापार युद्धविराम छह महीने बढ़ाया, अब 10 जुलाई 2027 तक रहेगा",
-   "page": "khabar/2026-12-25-05-duniya-1.html"
+   "page": "khabar/2026-12-25-09-duniya-3.html"
   },
   {
-   "body_en": "The US-brokered Christmas ceasefire between Russia and Ukraine took effect on Wednesday night and runs until the end of Friday, 25 December. The first day saw no major assaults or long-range missile strikes, but both sides accused the other of violations. Ukrainian President Volodymyr Zelenskyy said most sectors of the front line stayed calm, though artillery and smaller drone attacks in front-line communities killed and wounded people.\n\nRussian President Vladimir Putin said the ceasefire was largely holding and called the violations minor, while Russia's Defence Ministry accused Ukraine of hundreds of breaches. Ukraine's military said it had documented more than 100 Russian violations; the competing claims could not be independently verified. This is the first of three holiday truces planned over the festive season.",
-   "body_hi": "अमेरिका की मध्यस्थता से बना रूस–यूक्रेन क्रिसमस युद्धविराम बुधवार रात से लागू है और शुक्रवार, 25 दिसंबर के अंत तक चलेगा। पहले दिन कोई बड़ा हमला या लंबी दूरी की मिसाइल कार्रवाई नहीं हुई, लेकिन दोनों पक्षों ने एक-दूसरे पर उल्लंघन के आरोप लगाए हैं। यूक्रेन के राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने कहा कि अधिकतर मोर्चों पर स्थिति शांत रही, पर अग्रिम पंक्ति के इलाकों में तोपखाने और छोटे ड्रोन हमलों में लोग मारे और घायल हुए।\n\nरूस के राष्ट्रपति व्लादिमीर पुतिन ने कहा कि युद्धविराम मोटे तौर पर कायम है और उल्लंघन मामूली हैं, जबकि रूसी रक्षा मंत्रालय ने यूक्रेन पर सैकड़ों उल्लंघनों का आरोप लगाया। यूक्रेन की सेना ने भी 100 से ज़्यादा रूसी उल्लंघन दर्ज करने का दावा किया; इन दावों की स्वतंत्र पुष्टि नहीं हो सकी है। यह छुट्टियों के मौसम के तीन नियोजित युद्धविरामों में पहला है।",
-   "cat": "duniya",
-   "id": "2026-12-25-05-duniya-2",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T143737Z_1791635741_RC2MDPAXSRQD_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1798090145_b6431b-1798090175.jpg?resize=1200%2C630&quality=80",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-   "tags": [
-    "#Ukraine",
-    "#Russia",
-    "#Ceasefire",
-    "#WorldNews"
-   ],
-   "title_en": "Russia and Ukraine accuse each other of violating Christmas ceasefire, no major strikes",
-   "title_hi": "क्रिसमस युद्धविराम पर रूस और यूक्रेन के एक-दूसरे पर उल्लंघन के आरोप, बड़े हमले नहीं हुए",
-   "page": "khabar/2026-12-25-05-duniya-2.html"
-  },
-  {
-   "body_en": "Flooding caused by torrential rains has killed 115 people in Kinshasa, the capital of the Democratic Republic of Congo, this week. According to a health ministry report, 81 of the deaths occurred on Wednesday and Thursday alone, and 12 people remain missing. More than 5,600 households have been affected and at least 10 health facilities damaged.\n\nSince the rains began on Monday, some victims drowned, others were electrocuted, and some were killed when building walls collapsed. The report says more than 7,000 people were directly affected and calls for urgent rehabilitation of health facilities, restoration of roads and emergency shelter for displaced families.",
-   "body_hi": "कांगो लोकतांत्रिक गणराज्य की राजधानी किंशासा में मूसलाधार बारिश से आई बाढ़ में इस हफ़्ते 115 लोगों की मौत हो गई है। स्वास्थ्य मंत्रालय की रिपोर्ट के अनुसार इनमें से 81 मौतें केवल बुधवार और गुरुवार को हुईं, जबकि 12 लोग अभी भी लापता हैं। बाढ़ से 5,600 से ज़्यादा परिवार प्रभावित हुए हैं और कम से कम 10 स्वास्थ्य केंद्रों को नुकसान पहुंचा है।\n\nसोमवार से शुरू हुई बारिश के बाद कई लोग डूबे, कुछ की मौत बिजली के झटके से हुई और कुछ इमारतों की दीवारें गिरने से दब गए। रिपोर्ट में 7,000 से ज़्यादा लोगों के सीधे प्रभावित होने की बात कही गई है और स्वास्थ्य सुविधाओं की मरम्मत, सड़कें बहाल करने तथा विस्थापित परिवारों के लिए आपात आश्रय की मांग की गई है।",
-   "cat": "duniya",
-   "id": "2026-12-25-05-duniya-3",
-   "img": "https://d341l694dl30ad.cloudfront.net/images/ap/2026/12/24/6b2d07dd4930c73e85a10037/original/4707cc3e-2003-4eb5-8a05-0fac1c36505b-1798113245356.jpg?width=1080&format=jpg&quality=80",
-   "source": "TRT World",
-   "source_url": "https://www.trtworld.com/article/5c17f3f1c234",
-   "tags": [
-    "#Kinshasa",
-    "#CongoFloods",
-    "#Floods",
-    "#WorldNews"
-   ],
-   "title_en": "Floods kill 115 in Congo's capital Kinshasa this week, 12 missing",
-   "title_hi": "कांगो की राजधानी किंशासा में बाढ़ से इस हफ़्ते 115 लोगों की मौत, 12 लापता",
-   "page": "khabar/2026-12-25-05-duniya-3.html"
-  },
-  {
-   "body_en": "India beat Sri Lanka by 30 runs in the second T20 international at Cuttack's Barabati Stadium on Thursday to seal the three-match series 2-0. Batting first, India posted 191/8, powered by Ishan Kishan's 82 off 54 balls.\n\nIn reply, Sri Lanka finished on 161/7, with Tharindu Ratnayake unbeaten on 50 and Kamindu Mendis scoring 36. Arshdeep Singh and Shivam Dube took two wickets each. The third and final match of the series will be played in Pune on Sunday, 27 December.",
-   "body_hi": "भारत ने गुरुवार को कटक के बाराबती स्टेडियम में खेले गए दूसरे T20 अंतरराष्ट्रीय मैच में श्रीलंका को 30 रन से हराकर तीन मैचों की सीरीज़ 2-0 से अपने नाम कर ली। पहले बल्लेबाज़ी करते हुए भारत ने ईशान किशन के 54 गेंदों पर 82 रन की बदौलत 191/8 का स्कोर बनाया।\n\nजवाब में श्रीलंका की टीम 161/7 तक ही पहुंच सकी, जिसमें थरिंदु रतनायके 50 रन बनाकर नाबाद रहे और कामिंदु मेंडिस ने 36 रन बनाए। अर्शदीप सिंह और शिवम दुबे ने दो-दो विकेट लिए। सीरीज़ का तीसरा और अंतिम मैच रविवार, 27 दिसंबर को पुणे में खेला जाएगा।",
+   "id": "2026-12-25-09-khel-1",
    "cat": "khel",
-   "id": "2026-12-25-05-khel-1",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261224__E3DE6CU__v1__HighRes__CricketIndSriT20-1-1798136186.jpg?resize=1920%2C1440",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
+   "title_hi": "ईशान किशन ने तोड़ा रिज़वान का रिकॉर्ड, एक साल में सबसे ज़्यादा T20I रन बनाए",
+   "title_en": "Ishan Kishan breaks Rizwan's record for most T20I runs in a calendar year",
+   "body_hi": "भारत के विकेटकीपर-बल्लेबाज़ ईशान किशन ने गुरुवार को कटक में श्रीलंका के खिलाफ़ दूसरे T20I में 54 गेंदों पर 82 रन बनाकर इतिहास रचा। इससे 2026 में उनके रन 1,343 हो गए, जो पूर्ण सदस्य देशों के खिलाड़ियों में एक कैलेंडर वर्ष में सबसे ज़्यादा T20I रन हैं।\n\nउन्होंने पाकिस्तान के मोहम्मद रिज़वान का 2021 में बनाया 1,326 रनों का रिकॉर्ड तोड़ा। इस सूची में भारत के अभिषेक शर्मा 1,203 रनों के साथ तीसरे स्थान पर हैं। किशन की पारी से भारत 191/8 तक पहुंचा; मैच के दौरान उन्हें पीठ में खिंचाव भी हुआ।",
+   "body_en": "India wicketkeeper-batter Ishan Kishan made history on Thursday with 82 off 54 balls against Sri Lanka in the second T20I in Cuttack. The innings took his 2026 tally to 1,343 runs, the most T20I runs in a calendar year by a player from a Full Member nation.\n\nHe overtook Pakistan's Mohammad Rizwan, who scored 1,326 runs in 2021. India's Abhishek Sharma is third on the list with 1,203 runs. Kishan's knock carried India to 191/8, and he also suffered a back spasm during the match.",
+   "source": "Sportstar",
+   "source_url": "https://sportstar.thehindu.com/cricket/ishan-kishan-record-most-runs-in-a-calendar-year-2026-breaks-rizwan-record-ind-vs-sl-2nd-t20i/article71853968.ece",
+   "img": "https://ss-i.thgim.com/public/incoming/1r1r7n/article71853995.ece/alternates/LANDSCAPE_1200/029.jpg",
    "tags": [
-    "#INDvsSL",
-    "#TeamIndia",
+    "#IshanKishan",
+    "#T20I",
     "#Cricket",
     "#TaazaKhabar"
    ],
-   "title_en": "India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-   "title_hi": "भारत ने श्रीलंका को 30 रन से हराकर T20 सीरीज़ 2-0 से अपने नाम की",
-   "page": "khabar/2026-12-25-05-khel-1.html"
+   "page": "khabar/2026-12-25-09-khel-1.html"
   },
   {
-   "body_en": "Fast bowler Arshdeep Singh set a new world record with his two wickets in the second T20 against Sri Lanka. He now has 67 powerplay wickets in T20 internationals, the most by a bowler from a Test-playing nation.\n\nArshdeep moved past New Zealand's Tim Southee, who had 65 powerplay wickets. In Cuttack he struck twice in his second over, which also produced a run out, wrecking Sri Lanka's start as India won by 30 runs to seal the series.",
-   "body_hi": "तेज़ गेंदबाज़ अर्शदीप सिंह ने श्रीलंका के खिलाफ दूसरे T20 मैच में दो विकेट लेकर एक नया विश्व रिकॉर्ड अपने नाम किया। अब उनके नाम T20 अंतरराष्ट्रीय क्रिकेट में पावरप्ले के दौरान 67 विकेट हो गए हैं, जो किसी टेस्ट खेलने वाले देश के गेंदबाज़ के लिए सबसे ज़्यादा हैं।\n\nअर्शदीप ने न्यूज़ीलैंड के टिम साउदी को पीछे छोड़ा, जिनके नाम पावरप्ले में 65 विकेट थे। कटक में उन्होंने अपने दूसरे ओवर में दो विकेट झटके, और उसी ओवर में एक रन आउट भी हुआ, जिससे श्रीलंका की शुरुआत बिगड़ गई और भारत ने मैच 30 रन से जीतकर सीरीज़ सील कर ली।",
+   "id": "2026-12-25-09-khel-2",
    "cat": "khel",
-   "id": "2026-12-25-05-khel-2",
-   "img": "https://www.aryanage.com/media/1200/2026-12/image---2026-12-11t145514.691.jpg",
-   "source": "NDTV Sports",
-   "source_url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/arshdeep-singh-achieves-massive-t20i-world-record-as-india-seal-series-win-over-sri-lanka-12510339",
+   "title_hi": "पुणे ITF टेनिस में श्रिवल्ली और सहजा के बीच ऑल-इंडियन क्वार्टर फ़ाइनल तय",
+   "title_en": "Shrivalli and Sahaja set up all-Indian quarterfinal at Pune ITF tennis",
+   "body_hi": "भारत की श्रिवल्ली भामिदिपति और सहजा यमलापल्ली ने गुरुवार को पुणे के डेक्कन जिमखाना टेनिस कोर्ट में 30,000 डॉलर के महिला ITF टूर्नामेंट में ऑल-इंडियन क्वार्टर फ़ाइनल तय किया। श्रिवल्ली ने चौथी वरीयता प्राप्त स्लोवेनिया की दालिला जाकुपोविच को 6-1, 6-4 से हराया।\n\nसहजा ने बेलारूस की कामिला बार्टोन को भी 6-1, 6-4 के ही स्कोर से हराकर अंतिम आठ में जगह बनाई। बाली में 15,000 डॉलर के पुरुष ITF टूर्नामेंट में एस. मुकुंद क्वार्टर फ़ाइनल में पहुंचे, जबकि मानस धामने और कृश त्यागी बाहर हो गए।",
+   "body_en": "India's Shrivalli Bhamidipaty and Sahaja Yamalapalli set up an all-Indian quarterfinal in the USD 30,000 women's ITF event at the Deccan Gymkhana Tennis Courts in Pune on Thursday. Shrivalli defeated fourth-seeded Slovenian Dalila Jakupovic 6-1, 6-4.\n\nSahaja beat Belarus' Kamilla Bartone by the same 6-1, 6-4 scoreline to reach the last eight. In the USD 15,000 men's ITF tournament in Bali, S. Mukund reached the quarterfinals while Manas Dhamne and Kriish Tyagi were knocked out.",
+   "source": "Sportstar",
+   "source_url": "https://sportstar.thehindu.com/other-sports/indian-sports-wrap-today-december-24-more-sports-major-news-highlights-latest/article71851790.ece",
+   "img": "https://ss-i.thgim.com/public/incoming/iychgz/article71852551.ece/alternates/LANDSCAPE_1200/DSC_5503.JPG",
    "tags": [
-    "#ArshdeepSingh",
-    "#INDvsSL",
-    "#CricketRecord",
+    "#Tennis",
+    "#ITF",
+    "#Pune",
     "#TaazaKhabar"
    ],
-   "title_en": "Arshdeep Singh sets T20I powerplay wickets world record with 67 scalps",
-   "title_hi": "अर्शदीप सिंह ने बनाया T20I पावरप्ले विकेटों का विश्व रिकॉर्ड, 67 विकेट के साथ सबसे आगे",
-   "page": "khabar/2026-12-25-05-khel-2.html"
+   "page": "khabar/2026-12-25-09-khel-2.html"
   },
   {
-   "body_en": "Indian equity benchmarks ended sharply lower on Thursday. The Sensex fell 786.13 points, or 0.95 per cent, to close at 82,179.20, while the Nifty dropped 245.60 points, or 0.96 per cent, to settle at 25,280.40. Both indices also ended the holiday-shortened week in the red.\n\nIT, FMCG, realty and auto stocks led the decline. Reports said concerns over US inflation and interest rates weighed on investor sentiment. Markets will remain closed on Friday for Christmas, with trading resuming on Monday.",
-   "body_hi": "भारतीय शेयर बाज़ार गुरुवार को भारी गिरावट के साथ बंद हुए। सेंसेक्स 786.13 अंक यानी 0.95 प्रतिशत गिरकर 82,179.20 पर और निफ्टी 245.60 अंक यानी 0.96 प्रतिशत गिरकर 25,280.40 पर बंद हुआ। यह छुट्टियों के कारण छोटा रहा हफ़्ता था और साप्ताहिक आधार पर भी दोनों सूचकांक नीचे रहे।\n\nIT, FMCG, रियल्टी और ऑटो शेयरों में सबसे ज़्यादा दबाव रहा। रिपोर्टों के अनुसार अमेरिका में महंगाई और ब्याज दरों को लेकर चिंता ने निवेशकों की धारणा कमज़ोर की। शुक्रवार को क्रिसमस के कारण बाज़ार बंद रहेगा और कारोबार सोमवार को फिर शुरू होगा।",
+   "id": "2026-12-25-09-vyapar-1",
    "cat": "vyapar",
-   "id": "2026-12-25-05-vyapar-1",
-   "img": "https://bl-i.thgim.com/public/incoming/qfst8q/article71852550.ece/alternates/LANDSCAPE_1200/PO10_Chart.jpg",
-   "source": "The Hindu BusinessLine",
-   "source_url": "https://www.thehindubusinessline.com/markets/nifty-sensex-fall-1-as-selling-hits-it-fmcg-before-christmas/article71852498.ece",
+   "title_hi": "क्रिसमस पर आज NSE और BSE बंद, तीन दिन के विराम के बाद सोमवार को खुलेगा बाज़ार",
+   "title_en": "NSE and BSE closed today for Christmas, markets reopen Monday after three-day break",
+   "body_hi": "क्रिसमस के कारण शुक्रवार, 25 दिसंबर को NSE और BSE में कारोबार बंद रहेगा। 26 और 27 दिसंबर को शनिवार और रविवार पड़ने से घरेलू शेयर बाज़ार तीन दिन के विराम के बाद सोमवार, 28 दिसंबर को फिर खुलेगा। क्रिसमस 2026 में भारतीय शेयर बाज़ार की आख़िरी निर्धारित कारोबारी छुट्टी है।\n\nयह छुट्टी न्यूयॉर्क स्टॉक एक्सचेंज और नैस्डैक समेत प्रमुख अमेरिकी बाज़ारों में भी रहेगी। गुरुवार को घरेलू सूचकांक तेज़ी से गिरकर बंद हुए थे: सेंसेक्स 786.13 अंक गिरकर 82,179.20 पर और निफ़्टी 245.60 अंक गिरकर 25,280.40 पर रहा, जिसमें IT, FMCG और रियल्टी शेयर सबसे ज़्यादा दबाव में थे।",
+   "body_en": "Trading on the NSE and BSE will remain closed on Friday, 25 December for Christmas. With 26 and 27 December falling on Saturday and Sunday, domestic equity markets will resume on Monday, 28 December after a three-day break. Christmas is the final scheduled trading holiday for Indian equity markets in 2026.\n\nMajor US exchanges including the New York Stock Exchange and Nasdaq will also observe the holiday. On Thursday, domestic benchmarks ended sharply lower: the Sensex declined 786.13 points to 82,179.20 and the Nifty fell 245.60 points to 25,280.40, with IT, FMCG and realty stocks among the key laggards.",
+   "source": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/stock-market-holiday-nse-bse-to-remain-closed-on-december-25-for-christmas-575580-2026-12-24",
+   "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b2d07eb64b8e-domestic-benchmarks-ended-sharply-lower-on-thursday-245417810-16x9.jpg",
    "tags": [
-    "#Sensex",
-    "#Nifty",
     "#StockMarket",
+    "#NSE",
+    "#BSE",
     "#TaazaKhabar"
    ],
-   "title_en": "Sensex plunges 786 points, Nifty closes below 25,300 before Christmas",
-   "title_hi": "क्रिसमस से पहले शेयर बाज़ार में गिरावट: सेंसेक्स 786 अंक टूटा, निफ्टी 25,300 के नीचे बंद",
-   "page": "khabar/2026-12-25-05-vyapar-1.html"
+   "page": "khabar/2026-12-25-09-vyapar-1.html"
   },
   {
-   "body_en": "The government has clarified that the proposed Merchant Discount Rate (MDR) framework for select UPI transactions remains deferred, with no fresh implementation date announced. Minister of State for Finance Pankaj Chaudhary gave this information in a written reply in the Rajya Sabha. Under the proposal, an MDR of 0.4 per cent was to apply to eligible merchant transactions above Rs 2,000, capped at Rs 300; it was originally scheduled to begin on 15 October.\n\nShares of payment companies fell on Thursday after the announcement. MobiKwik closed 6.03 per cent lower at Rs 208.57, Paytm parent One 97 Communications fell 3.91 per cent to Rs 1,611, and Pine Labs settled 3.42 per cent down at Rs 157.84. Until a fresh notification is issued, the zero-MDR policy will continue to apply to all UPI transactions.",
-   "body_hi": "सरकार ने स्पष्ट किया है कि चुनिंदा UPI लेनदेन पर मर्चेंट डिस्काउंट रेट यानी MDR लागू करने का प्रस्तावित ढांचा अभी टला हुआ है और इसके लिए कोई नई तारीख़ घोषित नहीं की गई है। वित्त राज्य मंत्री पंकज चौधरी ने राज्यसभा में लिखित जवाब में यह जानकारी दी। प्रस्ताव के तहत 2,000 रुपये से ऊपर के पात्र मर्चेंट लेनदेन पर 0.4 प्रतिशत MDR लगना था, जिसकी अधिकतम सीमा 300 रुपये तय थी; यह व्यवस्था पहले 15 अक्टूबर से शुरू होनी थी।\n\nइस घोषणा के बाद गुरुवार को पेमेंट कंपनियों के शेयरों में गिरावट दर्ज हुई। मोबिक्विक का शेयर 6.03 प्रतिशत गिरकर 208.57 रुपये, पेटीएम की मूल कंपनी वन97 कम्युनिकेशंस 3.91 प्रतिशत गिरकर 1,611 रुपये और पाइन लैब्स 3.42 प्रतिशत गिरकर 157.84 रुपये पर बंद हुआ। जब तक नया नोटिफिकेशन नहीं आता, सभी UPI लेनदेन पर शून्य MDR की व्यवस्था जारी रहेगी।",
+   "id": "2026-12-25-09-vyapar-2",
    "cat": "vyapar",
-   "id": "2026-12-25-05-vyapar-2",
-   "img": "https://bl-i.thgim.com/public/incoming/gi79k/article71843642.ece/alternates/LANDSCAPE_1200/bl18-think-dc-nGEDGQFPK9.3.jpg.jpg",
-   "source": "The Hindu BusinessLine",
-   "source_url": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece",
+   "title_hi": "डॉ. रेड्डीज़ के CEO एरेज़ इज़राइली 31 मार्च 2027 को पद छोड़ेंगे, नए CEO की तलाश शुरू",
+   "title_en": "Dr Reddy's CEO Erez Israeli to step down on 31 March 2027, search for successor begins",
+   "body_hi": "डॉ. रेड्डीज़ लैबोरेट्रीज़ के मुख्य कार्यकारी अधिकारी एरेज़ इज़राइली 31 मार्च 2027 को पद छोड़ देंगे और हैदराबाद स्थित दवा कंपनी में उनका नौ साल का कार्यकाल समाप्त होगा। कंपनी ने गुरुवार को स्टॉक एक्सचेंजों को बताया कि इज़राइली संगठन के बाहर के अवसर तलाशना चाहते हैं और मार्च के अंत तक भूमिका में बने रहेंगे।\n\nसह-अध्यक्ष और प्रबंध निदेशक जी.वी. प्रसाद उत्तराधिकारी के कार्यभार संभालने तक कंपनी की देखरेख करेंगे। बोर्ड की नामांकन, शासन और मुआवज़ा समिति ने CEO पद के लिए उम्मीदवारों की तलाश शुरू कर दी है। इज़राइली अप्रैल 2018 में कंपनी से जुड़े थे।",
+   "body_en": "Dr Reddy's Laboratories chief executive officer Erez Israeli will step down on 31 March 2027, ending a nine-year stint at the Hyderabad-based pharmaceutical company. The company told stock exchanges on Thursday that Israeli wants to pursue opportunities outside the organisation and will continue in the role through the end of March.\n\nCo-Chairman and Managing Director G.V. Prasad will oversee the company until a successor takes charge. The board's Nomination, Governance and Compensation Committee has begun searching for CEO candidates. Israeli joined the company in April 2018.",
+   "source": "NDTV Profit",
+   "source_url": "https://www.ndtvprofit.com/business/dr-reddy-s-begins-hunt-for-new-ceo-as-erez-israeli-decides-to-move-on-12510231/amp/1",
+   "img": "https://th-i.thgim.com/public/business/hndwo2/article71781089.ece/alternates/LANDSCAPE_1200/05.12.2026%20Dr.%20Reddys%20office%20in%20Hyderabad.jpg",
    "tags": [
-    "#UPI",
-    "#MDR",
-    "#Fintech",
+    "#DrReddys",
+    "#Pharma",
+    "#CEO",
     "#TaazaKhabar"
    ],
-   "title_en": "UPI MDR rollout deferred again with no new date; payment stocks fall",
-   "title_hi": "UPI पर MDR लागू करना फिर टला, नई तारीख़ नहीं; पेमेंट कंपनियों के शेयर गिरे",
-   "page": "khabar/2026-12-25-05-vyapar-2.html"
+   "page": "khabar/2026-12-25-09-vyapar-2.html"
   }
  ]
 }
