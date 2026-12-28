@@ -1,7 +1,319 @@
 {
- "updated_at": "2026-12-28T05:09:29+05:30",
+ "updated_at": "2026-12-28T09:06:20+05:30",
  "count": 100,
  "items": [
+  {
+   "t": "Hornets flip big deficit into comeback win over Heat",
+   "u": "http://www.batonrougepost.com/news/279528678/hornets-flip-big-deficit-into-comeback-win-over-heat",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/489d525/6ddd4c9e-d7d4-4b84-8f4c-6f5bd38f5261/0/MzliNzVhZDUtNDQ-600x315.jpg",
+   "d": "batonrougepost.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Central Coast set for a week of rain",
+   "u": "https://www.ksby.com/weather/todays-forecast/central-coast-set-for-a-week-of-rain",
+   "img": "http://ewscripps-brightspot.s3.amazonaws.com/ec/e6/218023584de1b907fda369410a08/capture.PNG",
+   "d": "ksby.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Family seeks justice after woman killed in Groveport warehouse shooting",
+   "u": "https://abc6onyourside.com/news/local/family-seeks-justice-after-woman-killed-in-groveport-warehouse-shooting-active-main-production-marie-france-djeff-dormeus-roben-jeune-cousin-suspect-relationship-funeral-answers-justice-investigation-francky-polone",
+   "img": "https://abc6onyourside.com/resources/media2/16x9/1811/1320/10x0/90/aeb7d6fc-3169-4780-8139-d515fdb5c36d-Screenshot20261227174528.png",
+   "d": "abc6onyourside.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Peter Jackson ( Very ) Scary Monster Movie Leaves Netflix Ahead of Lord of the Rings Spin - Off",
+   "u": "https://collider.com/peter-jackson-king-kong-leaving-netflix-january-2027/",
+   "img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/jack-black-looking-concerned-in-king-kong.jpeg?&fit=crop",
+   "d": "collider.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "5 Takeaways : Why the Chargers Were Fired Up After Thrilling Road Win Over Dolphins",
+   "u": "https://www.chargers.com/news/dolphins-draft-odds-takeaways-week-16",
+   "img": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/chargers/y7itwj3opo1rqpazrlqe",
+   "d": "chargers.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Woman once accused of flashing others to show  what the Good Lord gave her  arrested again",
+   "u": "https://nbcmontana.com/news/nation-world/jomarie-l-hall-what-the-good-lord-gave-her-arrested-stephens-county-cincinnati-suspended-sentence-revocation-indecent-exposure-methamphetamine-positive-tests-missed-sex-offender-treatment-crime",
+   "img": "https://nbcmontana.com/resources/media2/16x9/1920/1320/center/90/bc81a273-8275-47d1-be6b-4f208549a948-WKRC_Breaking_Video_Template412.png",
+   "d": "nbcmontana.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+   "u": "https://abc6onyourside.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+   "img": "https://abc6onyourside.com/resources/media2/16x9/6000/1320/0x168/90/f9e05bc7-14d7-48f7-b25a-123514d97875-GettyImages2311579762.jpg",
+   "d": "abc6onyourside.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Yearender : Iran through 2026 -- weathering war and sanctions",
+   "u": "http://www.batonrougepost.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/f81f491/e3c2df1a-da3b-4917-a5ca-9c3996562e93/0/CcrbeeE000010-20261228-CBMFN0A001-600x315.jpg",
+   "d": "batonrougepost.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Mike McCarthy : Steelers will start rookie QB Drew Allar vs . Titans",
+   "u": "http://www.ohiostandard.com/news/279528565/mike-mccarthy-steelers-will-start-rookie-qb-drew-allar-vs-titans",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/7c69963/ad2c62ad-976b-4ea7-af0b-7564377ae2e3/0/MWU1NGVjYzQtMzl-600x315.jpg",
+   "d": "ohiostandard.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "First responders turn to peer support after Colonie fires | Spotlightnews",
+   "u": "https://www.dailygazette.com/spotlightnews/spotlightnews/colonie-first-responders-peers-trauma-support-mental-health/article_efc70f4b-7eff-47c9-a0d8-8c17b284a6d6.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/editorial/9/9b/99bdb043-c828-57a4-963f-d9521029027a/6947707850bca.image.jpg?crop=1609%2C845%2C0%2C221",
+   "d": "dailygazette.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Rising US - Cuba tensions : What to know",
+   "u": "https://www.wvtm13.com/article/us-cuba-tensions-explained/74799282",
+   "img": "https://kubrick.htvapps.com/htv-prod/images/9515093b-c7b9-4caf-a877-0e52db615d79.jpg?crop=1.00xw%3A0.847xh%3B0%2C0",
+   "d": "wvtm13.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Guthrie Family Faces Harassment Amid Search For Nancy",
+   "u": "https://600wrec.iheart.com/content/2026-12-28-guthrie-family-faces-harassment-amid-search-for-nancy/",
+   "img": "https://i.iheart.com/v3/re/assets.getty/6b31b644ec63c9fb3e8b27cd?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+   "d": "600wrec.iheart.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Quentin Tarantino  Once Upon a Time in Hollywood  Sequel Is a No . 1 Streaming Hit",
+   "u": "https://collider.com/quentin-tarantino-further-mis-adventures-of-cliff-booth-netflix-streaming-success-december-2026/",
+   "img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-further-mis-adventures-of-cliff-booth-2026.jpg?&fit=crop",
+   "d": "collider.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Euro set for worst year since 2015 ; yen on intervention watch",
+   "u": "https://www.aol.com/articles/euro-set-worst-since-2015-015141000.html",
+   "img": "https://hermes.media.transform.aol.com/6b4391d87e63564afd37751383082c240bacaa87/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/28/c645f874-1d86-32bc-8117-9700ef70451b/9e2c7959-27b7-4b60-a6d4-dde625b34758.jpg",
+   "d": "aol.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "GE Vernova Has Gas Turbine Reservations Through 2032 . Is That a Moat or a Risk Heading Into 2027 ?",
+   "u": "https://www.aol.com/articles/ge-vernova-gas-turbine-reservations-013501000.html",
+   "img": "https://hermes.media.transform.aol.com/afe9b0e885a9ece1efffef58d1fc809b90707174/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/28/d499ce79-5b8a-3b4b-87c9-3b95a940005d/c0052cfd-f8f4-4d9d-86a0-239095ee15fd.jpg",
+   "d": "aol.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Sharks vs . Jets Prediction & Picks - Dec . 28 | FOX Sports AM 1280",
+   "u": "https://foxsportsam1280.iheart.com/content/2026-12-27-sharks-vs-jets-prediction-picks-dec-28/",
+   "img": "https://i.iheart.com/v3/re/assets.getty/6b319f8c4b053bf06e7fbfed?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+   "d": "foxsportsam1280.iheart.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Clemson , Honor Huff seek new start vs . No . 7 Virginia",
+   "u": "http://www.ohiostandard.com/news/279528624/clemson-honor-huff-seek-new-start-vs-no-7-virginia",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/7b427f0/5fdf0714-52c4-4236-b398-141962919254/0/ZTY5OTY2ZWUtZjQ-600x315.jpg",
+   "d": "ohiostandard.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Navigating Speed - to - Power in 2027 : Cross Currents Challenge Grids , Utilities and Large Load Customers",
+   "u": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+   "img": "https://www.powermag.com/wp-content/uploads/2024/10/hitachi-hvdc-stock-1.jpg",
+   "d": "powermag.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Newark Adds Three Landlords to  Bad Landlord List Over Repeated Violations",
+   "u": "https://wmtram.com/2026/12/27/newark-adds-three-landlords-to-bad-landlords-list-over-repeated-violations/",
+   "img": "https://wmtram.com/uploads/2026/12/GettyImages-1505877047.jpg?auto=webp",
+   "d": "wmtram.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Who does Alex Murdaugh want on his jury ?",
+   "u": "https://foxrochester.com/criminally-obsessed/alex-murdaugh-retrial-jury-selection-susan-constantine-anne-emerson",
+   "img": "https://foxrochester.com/resources/media2/16x9/1920/1320/center/90/b61b7612-98b3-4182-aa13-43bdba8defa9-261203_Thumb_NoText_v4.jpg",
+   "d": "foxrochester.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "How Iran Deadliest Protests In Decades Unfolded",
+   "u": "http://www.laosnews.net/news/279528606/how-iran-deadliest-protests-in-decades-unfolded",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/2748011/181607c9-d0e4-4ac6-b17c-664566be9266/0/NGM1NWY3NDktMGQ-600x315.jpg",
+   "d": "laosnews.net",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Fresno State vs . Bowling Green TV & Stream – Dec . 28",
+   "u": "https://foxsportsam1280.iheart.com/content/2026-12-28-fresno-state-vs-bowling-green-tv-stream-dec-28/",
+   "img": "https://i.iheart.com/v3/re/assets.getty/6b31bba89f27454411651ad3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+   "d": "foxsportsam1280.iheart.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Baldur Gate 3 Prequel Officially Announced for June 2027 Release",
+   "u": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/",
+   "img": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25125512/shadowheart_new_outfit.jpeg?&fit=crop",
+   "d": "polygon.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Batko Quick 6 : Steelers vs . Panthers",
+   "u": "https://www.steelers.com/news/batko-s-quick-6-steelers-vs-panthers",
+   "img": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/steelers/dsppcstvurcowt4ui499",
+   "d": "steelers.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "$1 , 000 for retirement : New government match program starts Jan . 1",
+   "u": "https://www.fox5dc.com/news/1000-retirement-new-government-match-program-starts-jan-1",
+   "img": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1280/720/gettyimages-2286563923-irs-retirement-match.jpg?ve=1&tl=1",
+   "d": "fox5dc.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Rangers build 2 - goal lead , snap Blue 4 - game win streak",
+   "u": "https://www.thescore1260.com/2026/12/27/rangers-build-2-goal-lead-snap-blues-4-game-win-streak/",
+   "img": "https://v4.dailysportspage.com/cumulus/image/889971/600/400/",
+   "d": "thescore1260.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Reckless Pataskala driver leaves trail of damage while in stolen vehicle , police say",
+   "u": "https://abc6onyourside.com/news/local/reckless-pataskala-driver-leaves-trail-of-damage-while-in-stolen-vehicle-police-say-yard-wagon-avenue-saturday-morning-damaged-trash-cans-suspicious-activity-investigation-sgt-wiles-residents",
+   "img": "https://abc6onyourside.com/resources/media2/16x9/1280/1320/center/90/0e9db1e9-8f85-4b05-8035-cd362b8005ad-LuAnnpataskalapolicecruiser.jpg",
+   "d": "abc6onyourside.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Daniel Jones expected to start again for Falcons vs . Saints",
+   "u": "http://www.batonrougepost.com/news/279528585/daniel-jones-expected-to-start-again-for-falcons-vs-saints",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/14373eb/cc531dc4-c5e4-4cea-bd1c-5ca85adca0af/0/NDllNTUzYTgtNGE-600x315.jpg",
+   "d": "batonrougepost.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Tyler Loop hits game - winning FG , Ravens defeat Browns in OT",
+   "u": "https://www.thescore1260.com/2026/12/27/tyler-loop-hits-game-winning-fg-ravens-defeat-browns-in-ot/",
+   "img": "https://v4.dailysportspage.com/cumulus/image/889946/600/400/",
+   "d": "thescore1260.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "How to Build Muscle While Walking , According to Fitness Experts",
+   "u": "https://www.prevention.com/fitness/fitness-tips/a74786003/walking-for-muscle-building/",
+   "img": "https://hips.hearstapps.com/hmg-prod/images/16c83dd1-8271-4c34-a387-6f581e814ee0.jpeg?crop=1xw:0.75xh;center,top",
+   "d": "prevention.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Broncos LB Murdock to be  ultra prepared  for more action",
+   "u": "https://gazette.com/2026/12/27/nfl-insider-broncos-lb-murdock-to-be-ultra-prepared-for-more-action/",
+   "img": "https://gazette.com/wp-content/uploads/2026/12/122526-cg-sports-Broncos-Bills-022.jpg",
+   "d": "gazette.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Former Nvidia customer Megaspeed International charged over alleged criminal proceeds",
+   "u": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+   "img": "https://dam.mediacorp.sg/image/upload/s--OrnYfObd--/c_crop,h_1125,w_2000,x_0,y_29/c_fill,g_auto,h_338,w_600/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/17/000_d7976wf.jpg?itok=LmLnYDgr",
+   "d": "channelnewsasia.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Holiday Bowl : 6 NFL Draft prospects to watch",
+   "u": "https://www.sandiegouniontribune.com/2026/12/27/nfl-prospect-watch-duke-star-nate-sheppard-headlines-holiday-bowl-talent/",
+   "img": "https://www.sandiegouniontribune.com/wp-content/uploads/2026/12/SCG-Z-NateSheppard-1226.jpg",
+   "d": "sandiegouniontribune.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Would Dolphins draft an edge rusher instead of QB ?",
+   "u": "https://www.sun-sentinel.com/2026/12/27/perkins-dolphins-might-have-better-chance-of-success-drafting-edge-rusher-over-qb-but/",
+   "img": "https://www.sun-sentinel.com/wp-content/uploads/2026/12/TFL-L-DOLPHiNS-CHARGERS-026.jpg",
+   "d": "sun-sentinel.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "NFL roundup : Chiefs stymie high - powered 49ers , bolster division hopes",
+   "u": "http://www.ohiostandard.com/news/279528644/nfl-roundup-chiefs-stymie-high-powered-49ers-bolster-division-hopes",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/6eb10da/6f8b6d1f-576f-4de2-ada2-d188e8162576/0/NGU5NzA2OTctNTc-600x315.jpg",
+   "d": "ohiostandard.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Spurs star C Victor Wembanyama ( ankle ) out vs . Hawks",
+   "u": "http://www.newyorkstatesman.com/news/279528531/spurs-star-c-victor-wembanyama-ankle-out-vs-hawks",
+   "img": "https://chitra-api.kreatio.com/api/v1/wps/00df15d/ec11aa8f-488d-4180-80bd-3f38819f44dc/0/YzA1OGVlMTItY2U-600x315.jpg",
+   "d": "newyorkstatesman.com",
+   "time": "20261228T023000Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "शेख़ हसीना की वापसी से पहले बांग्लादेश में तनाव, भारत से लगी सीमा पर सुरक्षा सख़्त",
+   "u": "https://www.bbc.com/hindi/articles/c3qjjvg41xqro?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8479/live/c40f0a70-0261-11f2-b462-6bbda1ac84cb.jpg",
+   "d": "bbc.com",
+   "time": "20261228T012854Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "बांग्लादेश: शेख़ हसीना के स्वागत के लिए निकला जुलूस, रास्ते में गोलीबारी, कई घायल",
+   "u": "https://www.bbc.co.uk/hindi/live/c38xxqdv5pg7t?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c7/live/1389f3a0-026f-11f2-a70b-6d17543dc6e0.png",
+   "d": "bbc.com",
+   "time": "",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "तस्वीरों में 2026: दुनिया के वो 15 नज़ारे, जो याद रह जाएंगे",
+   "u": "https://www.bbc.com/hindi/articles/cr0jjnzd5pl8o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/efdd/live/85612a20-020b-11f2-8513-c3d68b3d46ba.jpg",
+   "d": "bbc.com",
+   "time": "20261228T023312Z",
+   "cat": "bharat-hi"
+  },
   {
    "t": "क्लैट 2027 विवाद: लॉ यूनिवर्सिटी में दाख़िले की इस परीक्षा पर हर साल क्यों उठते हैं सवाल, अदालतों तक पहुंचता है मामला",
    "u": "https://www.bbc.com/hindi/articles/cq5yydz52ll6o?at_medium=RSS&at_campaign=rss",
@@ -16,14 +328,6 @@
    "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eff5/live/e9a9e0f0-01f0-11f2-9f59-8dcd9aae90d1.jpg",
    "d": "bbc.com",
    "time": "20261227T140230Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "शेख़ हसीना की बांग्लादेश वापसी पर तस्लीमा नसरीन ने क्या कहा?",
-   "u": "https://www.bbc.co.uk/hindi/live/cqwyyx44x3xdt?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005a/live/dff048c0-0212-11f2-8da9-0d258fad57f6.jpg",
-   "d": "bbc.com",
-   "time": "",
    "cat": "bharat-hi"
   },
   {
@@ -56,22 +360,6 @@
    "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
    "d": "bbc.com",
    "time": "20261227T104211Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "एक और बैंक ने रोकी ऑनलाइन सर्विस,बैंकों पर साइबर हमलों के बढ़ते ख़तरों के बीच कैसे बचाव करें ग्राहक",
-   "u": "https://www.bbc.com/hindi/articles/crjwwl63wx9yo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7150/live/120fa990-01c8-11f2-b462-6bbda1ac84cb.jpg",
-   "d": "bbc.com",
-   "time": "20261227T074247Z",
-   "cat": "bharat-hi"
-  },
-  {
-   "t": "पश्चिम बंगालः ट्रक ड्राइवर के कथित एनकाउंटर का मामला पहुंचा हाई कोर्ट, पत्नी ने लगाए गंभीर आरोप",
-   "u": "https://www.bbc.com/hindi/articles/crkggngvy0p4o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f83b/live/eac74a90-01be-11f2-bfa7-499275a74c6b.png",
-   "d": "bbc.com",
-   "time": "20261227T045625Z",
    "cat": "bharat-hi"
   },
   {
@@ -120,6 +408,22 @@
    "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d03/live/fde0b140-fa1e-11f1-a380-ff5aea4ad335.jpg",
    "d": "bbc.com",
    "time": "20261217T140756Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "एक और बैंक ने रोकी ऑनलाइन सर्विस,बैंकों पर साइबर हमलों के बढ़ते ख़तरों के बीच कैसे बचाव करें ग्राहक",
+   "u": "https://www.bbc.com/hindi/articles/crjwwl63wx9yo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7150/live/120fa990-01c8-11f2-b462-6bbda1ac84cb.jpg",
+   "d": "bbc.com",
+   "time": "20261227T074247Z",
+   "cat": "bharat-hi"
+  },
+  {
+   "t": "पश्चिम बंगालः ट्रक ड्राइवर के कथित एनकाउंटर का मामला पहुंचा हाई कोर्ट, पत्नी ने लगाए गंभीर आरोप",
+   "u": "https://www.bbc.com/hindi/articles/crkggngvy0p4o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f83b/live/eac74a90-01be-11f2-bfa7-499275a74c6b.png",
+   "d": "bbc.com",
+   "time": "20261227T045625Z",
    "cat": "bharat-hi"
   },
   {
@@ -227,20 +531,84 @@
    "cat": "bharat-hi"
   },
   {
-   "t": "जम्मू-कश्मीर में सूफी संगीत की पुरानी परंपरा को ज़िंदा कर रहे नौजवान",
-   "u": "https://www.bbc.com/hindi/watch/c6lyyden7938o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/74c4/live/0be6b060-ffb4-11f1-8339-b1ccc0a8b0b9.png",
-   "d": "bbc.com",
-   "time": "20261224T161338Z",
-   "cat": "bharat-hi"
+   "t": "Six young cricketers killed in a road accident in Kurnool district",
+   "u": "https://www.thehindu.com/news/national/andhra-pradesh/many-killed-scores-injured-in-road-accident-in-kurnool-district/article71863843.ece",
+   "img": "https://th-i.thgim.com/public/news/international/j8r6x4/article71863888.ece/alternates/LANDSCAPE_1200/SUVaccident.jpg",
+   "d": "thehindu.com",
+   "time": "20261228T032605Z",
+   "cat": "bharat-en"
   },
   {
-   "t": "पीएम मोदी और सीएम योगी के साथ तालमेल पर क्या बोले संजय निषाद?",
-   "u": "https://www.bbc.com/hindi/watch/c8g44q94dqwno?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9ba/live/304c2350-fec3-11f1-b629-6b90790b66f4.png",
-   "d": "bbc.com",
-   "time": "20261223T114258Z",
-   "cat": "bharat-hi"
+   "t": "Hockey’s home turf in Haryana turns into a drug battleground",
+   "u": "https://www.thehindu.com/news/national/haryana/hockeys-home-turf-in-haryana-turns-into-a-drug-battleground/article71861891.ece",
+   "img": "https://th-i.thgim.com/public/incoming/7iort1/article71861897.ece/alternates/LANDSCAPE_1200/SPOTLIGHT%20SIRSA%20DRUG%20WITH%20ASHOK%2033.JPG",
+   "d": "thehindu.com",
+   "time": "20261228T032529Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Two dead, seven injured as fire engulfs Delhi guest house; nine rescued",
+   "u": "https://www.thehindu.com/news/cities/Delhi/fire-in-oyo-guest-house-in-kabir-nagar-delhi/article71863862.ece",
+   "img": "https://th-i.thgim.com/public/incoming/o1t8aj/article71863871.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-28%20at%2008.26.07.jpeg",
+   "d": "thehindu.com",
+   "time": "20261228T030931Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
+   "u": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece",
+   "img": "https://th-i.thgim.com/public/incoming/misfaw/article71863874.ece/alternates/LANDSCAPE_1200/PTI12_26_2026_000427B.jpg",
+   "d": "thehindu.com",
+   "time": "20261228T030439Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
+   "u": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
+   "img": "https://th-i.thgim.com/public/incoming/pj35p0/article71862994.ece/alternates/LANDSCAPE_1200/20261122090L.jpg",
+   "d": "thehindu.com",
+   "time": "20261228T023602Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Manoj Jarange ends hunger strike on ninth day after government assurances, warns of Mumbai agitation",
+   "u": "https://www.thehindu.com/news/national/maharashtra/manoj-jarange-ends-hunger-strike-on-ninth-day-after-government-assurances-warns-of-mumbai-agitation/article71862911.ece",
+   "img": "https://th-i.thgim.com/public/incoming/tk2fhd/article71863777.ece/alternates/LANDSCAPE_1200/TH26-PTI-JarangGK2H0292F.5.jpg.jpg",
+   "d": "thehindu.com",
+   "time": "20261228T022233Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
+   "u": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+   "img": "https://th-i.thgim.com/public/incoming/bix4kb/article71862995.ece/alternates/LANDSCAPE_1200/NH25CivilService26.JPG",
+   "d": "thehindu.com",
+   "time": "20261228T021418Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+   "u": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+   "img": "https://th-i.thgim.com/public/incoming/399wkb/article71862758.ece/alternates/LANDSCAPE_1200/K.-Jayakumar-taG5IF632VV.3.jpg.jpg",
+   "d": "thehindu.com",
+   "time": "20261228T014743Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Tipra Motha dissolved all committees in a sudden move",
+   "u": "https://www.thehindu.com/news/national/tripura/tipra-motha-dissolved-all-committees-in-a-sudden-move/article71863782.ece",
+   "img": "https://th-i.thgim.com/public/incoming/zbwir9/article71863780.ece/alternates/LANDSCAPE_1200/PTI07_08_2023_000364B.jpg",
+   "d": "thehindu.com",
+   "time": "20261228T005444Z",
+   "cat": "bharat-en"
+  },
+  {
+   "t": "Nature enthusiasts explore biodiversity at Narsingi",
+   "u": "https://www.thehindu.com/news/national/telangana/nature-enthusiasts-explore-biodiversity-at-narsingi/article71862046.ece",
+   "img": "https://th-i.thgim.com/public/incoming/wjcm0w/article71862013.ece/alternates/LANDSCAPE_1200/Green%20bee-eaters.jpg",
+   "d": "thehindu.com",
+   "time": "20261228T002750Z",
+   "cat": "bharat-en"
   },
   {
    "t": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
@@ -267,35 +635,35 @@
    "cat": "bharat-en"
   },
   {
-   "t": "K. Jayakumar, a devotee until the last breath and a lyricist of soul-stirring melodies",
-   "u": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
-   "img": "https://th-i.thgim.com/public/incoming/bix4kb/article71862995.ece/alternates/LANDSCAPE_1200/NH25CivilService26.JPG",
+   "t": "Fresh dog attacks spur local bodies in Ernakulam to step up population control efforts",
+   "u": "https://www.thehindu.com/news/national/kerala/local-bodies-in-ernakulam-step-up-efforts-to-curb-street-dog-population-amid-fresh-attacks/article71861552.ece",
+   "img": "https://th-i.thgim.com/public/incoming/2bk85t/article71862861.ece/alternates/LANDSCAPE_1200/_DSC6736A.JPG",
    "d": "thehindu.com",
-   "time": "20261227T200211Z",
+   "time": "20261227T194547Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Punjab and Haryana HC sets aside Amritsar court order allowing Amritpal to attend Winter Session of Parliament",
-   "u": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
-   "img": "https://th-i.thgim.com/public/incoming/pj35p0/article71862994.ece/alternates/LANDSCAPE_1200/20261122090L.jpg",
+   "t": "Poonoor river in Kozhikode set for new lease of life",
+   "u": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+   "img": "https://th-i.thgim.com/public/incoming/njjkxj/article71862310.ece/alternates/LANDSCAPE_1200/80692_27_12_2026_18_13_19_1_28TVKZPOONOORPUZHA1.JPG",
    "d": "thehindu.com",
-   "time": "20261227T194509Z",
+   "time": "20261227T185155Z",
    "cat": "bharat-en"
   },
   {
-   "t": "TDB president K. Jayakumar dies following collapse at Sabarimala",
-   "u": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
-   "img": "https://th-i.thgim.com/public/incoming/399wkb/article71862758.ece/alternates/LANDSCAPE_1200/K.-Jayakumar-taG5IF632VV.3.jpg.jpg",
+   "t": "Wisdom Islamic Organisation accuses Satheesan of taking soft stand on communalism",
+   "u": "https://www.thehindu.com/news/national/kerala/wisdom-islamic-organisation-accuses-satheesan-of-taking-soft-stand-on-communalism/article71861982.ece",
+   "img": "https://th-i.thgim.com/public/news/national/kerala/6j3bnc/article71861967.ece/alternates/LANDSCAPE_1200/Wisdom.jpeg",
    "d": "thehindu.com",
-   "time": "20261227T193046Z",
+   "time": "20261227T184848Z",
    "cat": "bharat-en"
   },
   {
-   "t": "Hockey’s home turf in Haryana turns into a drug battleground",
-   "u": "https://www.thehindu.com/news/national/haryana/hockeys-home-turf-in-haryana-turns-into-a-drug-battleground/article71861891.ece",
-   "img": "https://th-i.thgim.com/public/incoming/7iort1/article71861897.ece/alternates/LANDSCAPE_1200/SPOTLIGHT%20SIRSA%20DRUG%20WITH%20ASHOK%2033.JPG",
+   "t": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
+   "u": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
+   "img": "https://th-i.thgim.com/public/news/national/kerala/67nbun/article71862388.ece/alternates/LANDSCAPE_1200/Talk.jpeg",
    "d": "thehindu.com",
-   "time": "20261227T184754Z",
+   "time": "20261227T184705Z",
    "cat": "bharat-en"
   },
   {
@@ -363,91 +731,27 @@
    "cat": "bharat-en"
   },
   {
-   "t": "CPI(M) wants T.N. govt. to cancel Vettri Thiruvizha, says holding festival amid drought is inappropriate",
-   "u": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
-   "img": "https://th-i.thgim.com/public/news/national/9ubq1u/article71862124.ece/alternates/LANDSCAPE_1200/shanmugam.jpg",
-   "d": "thehindu.com",
-   "time": "20261227T173334Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Delimitation exercise is against the Constitution, will phase out regional parties: VCK president",
-   "u": "https://www.thehindu.com/news/cities/Coimbatore/delimitation-exercise-is-against-the-constitution-will-phase-out-regional-parties-vck-president/article71861879.ece",
-   "img": "https://th-i.thgim.com/public/incoming/xjw80w/article71862540.ece/alternates/LANDSCAPE_1200/9868_27_12_2026_15_47_53_4_VCK_SPEECH_4.JPG",
-   "d": "thehindu.com",
-   "time": "20261227T173040Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Calcutta HC rules out second autopsy of truck driver killed in Bengal police encounter",
-   "u": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-rules-out-second-autopsy-of-truck-driver-killed-in-bengal-police-encounter/article71862669.ece",
-   "img": "https://th-i.thgim.com/public/incoming/aosokq/article71862849.ece/alternates/LANDSCAPE_1200/PTI12_26_2026_000310A.jpg",
-   "d": "thehindu.com",
-   "time": "20261227T172838Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Tiger, elephant found dead in Nilgiris due to natural causes",
-   "u": "https://www.thehindu.com/news/cities/Coimbatore/tiger-elephant-found-dead-in-nilgiris-due-to-natural-causes/article71861868.ece",
-   "img": "https://th-i.thgim.com/public/incoming/96jym3/article71862858.ece/alternates/LANDSCAPE_1200/10214_30-7-2020_15-59-32_2_DSC_0997.JPG",
-   "d": "thehindu.com",
-   "time": "20261227T172826Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "RTI activist shot dead in broad daylight in Delhi’s Dwarka",
-   "u": "https://www.thehindu.com/news/cities/Delhi/rti-activist-shot-dead-by-three-motorcycle-borne-men-in-delhis-dwarka/article71861789.ece",
-   "img": "https://th-i.thgim.com/public/incoming/ibh4zz/article71862844.ece/alternates/LANDSCAPE_1200/Copy%20of%20Untitled%20Design%207.jpg",
-   "d": "thehindu.com",
-   "time": "20261227T172605Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Record snowfall hits Kashmir’s power supply, roads",
-   "u": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece",
-   "img": "https://th-i.thgim.com/public/incoming/9v7eyb/article71862839.ece/alternates/LANDSCAPE_1200/80-HEAVEY-SNOWFALL-SGR-27-12-2026.JPG",
-   "d": "thehindu.com",
-   "time": "20261227T172103Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Congress seeks withdrawal of L-G nominated members for Ladakh hill councils",
-   "u": "https://www.thehindu.com/news/national/ladakh/congress-seeks-withdrawal-of-l-g-nominated-members-for-ladakh-hill-councils/article71862681.ece",
-   "img": "https://th-i.thgim.com/public/incoming/nyrmnu/article71862833.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-27%20224258.png",
-   "d": "thehindu.com",
-   "time": "20261227T171652Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Identify those responsible for coal mine blast: Meghalaya CM",
-   "u": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece",
-   "img": "https://th-i.thgim.com/public/incoming/tsf6mn/article71862830.ece/alternates/LANDSCAPE_1200/PTI12_27_2026_000419A.jpg",
-   "d": "thehindu.com",
-   "time": "20261227T171204Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh",
-   "u": "https://www.thehindu.com/news/national/west-bengal/west-bengal-government-to-provide-security-to-sheikh-hasina-till-border-says-cm-adhikari/article71861582.ece",
-   "img": "https://th-i.thgim.com/public/incoming/4kf0ir/article71862790.ece/alternates/LANDSCAPE_1200/AFP__20261227__E3G66ZY__v2__HighRes__TopshotIndiaBangladeshPoliticsUnrestHasina.jpg",
-   "d": "thehindu.com",
-   "time": "20261227T170053Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
-   "u": "https://www.thehindu.com/news/national/congress-says-govt-forcing-tribals-to-give-up-rights-in-nicobar-and-chhattisgarh/article71862495.ece",
-   "img": "https://th-i.thgim.com/public/incoming/i5y7ql/article71862803.ece/alternates/LANDSCAPE_1200/20261223078L.jpg",
-   "d": "thehindu.com",
-   "time": "20261227T165645Z",
-   "cat": "bharat-en"
-  },
-  {
-   "t": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+   "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "d": "bbc.com",
-   "time": "20261227T175110Z",
+   "time": "20261227T225746Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg",
+   "d": "bbc.com",
+   "time": "20261228T024731Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+   "d": "bbc.com",
+   "time": "20261227T230552Z",
    "cat": "duniya"
   },
   {
@@ -455,15 +759,23 @@
    "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
    "d": "bbc.com",
-   "time": "20261227T210848Z",
+   "time": "20261228T031033Z",
    "cat": "duniya"
   },
   {
-   "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+   "t": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "u": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
    "d": "bbc.com",
-   "time": "20261227T083311Z",
+   "time": "20261228T011342Z",
+   "cat": "duniya"
+  },
+  {
+   "t": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+   "d": "bbc.com",
+   "time": "20261227T175110Z",
    "cat": "duniya"
   },
   {
@@ -483,324 +795,12 @@
    "cat": "duniya"
   },
   {
-   "t": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
    "d": "bbc.com",
-   "time": "20261227T215531Z",
+   "time": "20261227T083311Z",
    "cat": "duniya"
-  },
-  {
-   "t": "Historic Paris BHV department store closes after 170 years",
-   "u": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
-   "d": "bbc.com",
-   "time": "20261227T160939Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-   "d": "bbc.com",
-   "time": "20261227T091358Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "u": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-   "d": "bbc.com",
-   "time": "20261227T120112Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Beirut flights to resume after street protests stopped air travel",
-   "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261227T091803Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-   "d": "bbc.com",
-   "time": "20261226T204516Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "u": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-   "d": "bbc.com",
-   "time": "20261226T190359Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-   "d": "bbc.com",
-   "time": "20261226T164808Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-   "u": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg",
-   "d": "bbc.com",
-   "time": "20261226T161423Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-   "d": "bbc.com",
-   "time": "20261226T151958Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "u": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261227T190714Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-   "u": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
-   "d": "bbc.com",
-   "time": "20261227T164024Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Police use stun grenades and water cannon on Tel Aviv protesters",
-   "u": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261227T075857Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-   "u": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
-   "d": "bbc.com",
-   "time": "20261226T230643Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-   "u": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
-   "d": "bbc.com",
-   "time": "20261227T000303Z",
-   "cat": "duniya"
-  },
-  {
-   "t": "Disasi header earns Palace deserved draw against Arsenal",
-   "u": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
-   "d": "bbc.com",
-   "time": "20261227T213228Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Rashford scores stunner as Man Utd beat Forest",
-   "u": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261227T213223Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-   "u": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261227T213214Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Should Arsenal's goal have been ruled out for handball?",
-   "u": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg",
-   "d": "bbc.com",
-   "time": "20261227T230118Z",
-   "cat": "khel"
-  },
-  {
-   "t": "How Rashford gave Man Utd something different in number nine role",
-   "u": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg",
-   "d": "bbc.com",
-   "time": "20261227T232105Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-   "u": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261227T232156Z",
-   "cat": "khel"
-  },
-  {
-   "t": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg",
-   "d": "bbc.com",
-   "time": "20261227T230146Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Greaves makes history with win to reach last 16",
-   "u": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261227T231824Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg",
-   "d": "bbc.com",
-   "time": "20261227T211137Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Woods wants to play majors in 2027 after 'long journey'",
-   "u": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89b5/live/03fad780-0240-11f2-b015-edc7f7af773f.jpg",
-   "d": "bbc.com",
-   "time": "20261227T221159Z",
-   "cat": "khel"
-  },
-  {
-   "t": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg",
-   "d": "bbc.com",
-   "time": "20261227T213206Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Captain's dream Atkinson a true all-rounder - Agnew",
-   "u": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf22/live/db1363c0-0210-11f2-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261227T164012Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16b6/live/d746e710-023f-11f2-83aa-1be806eb3ef7.jpg",
-   "d": "bbc.com",
-   "time": "20261227T210917Z",
-   "cat": "khel"
-  },
-  {
-   "t": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261227T213023Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Tigers ransack Bath to storm back to top of Prem",
-   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc58/live/fd3fff00-0222-11f2-95a2-991ff9b98ab0.jpg",
-   "d": "bbc.com",
-   "time": "20261227T202708Z",
-   "cat": "khel"
-  },
-  {
-   "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-   "d": "bbc.com",
-   "time": "20261227T225746Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-   "d": "bbc.com",
-   "time": "20261227T191626Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Boxing Day sales footfall down 11% year on year",
-   "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-   "d": "bbc.com",
-   "time": "20261226T180804Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
-   "d": "bbc.com",
-   "time": "20261226T095053Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Record rush to court before no-fault evictions ended",
-   "u": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
-   "d": "bbc.com",
-   "time": "20261227T080338Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
-   "d": "bbc.com",
-   "time": "20261224T152806Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Demand for cash jumps in Canada after cyber-attack warning",
-   "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-   "d": "bbc.com",
-   "time": "20261224T191627Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "Sale of Meta smart glasses banned in Netherlands",
-   "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-   "d": "bbc.com",
-   "time": "20261224T164054Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
-   "d": "bbc.com",
-   "time": "20261224T032017Z",
-   "cat": "vyapar"
-  },
-  {
-   "t": "US and China agree to extend trade truce by six months",
-   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-   "d": "bbc.com",
-   "time": "20261224T142511Z",
-   "cat": "vyapar"
   }
  ]
 }
