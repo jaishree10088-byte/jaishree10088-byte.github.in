@@ -1,196 +1,186 @@
 {
- "edition": "गुरुवार, 31 दिसंबर 2026 — शाम 5 बजे",
- "updated_at": "2026-12-31T17:00:00+05:30",
+ "edition": "गुरुवार, 31 दिसंबर 2026 — रात 9 बजे",
+ "updated_at": "2026-12-31T21:00:00+05:30",
  "stories": [
   {
-   "id": "2026-12-31-17-bharat-1",
+   "body_en": "Unrest broke out for a second straight day at Madurai Central Prison in Tamil Nadu on Thursday, and two prisoners, identified as Sivakumar and Ajithkumar, were injured in police firing. Four policemen were also hurt when prisoners attacked them with stones and bricks, and all the injured were taken to Government Rajaji Hospital.\n\nPolice sources said the trouble began in the afternoon after Naveen, a murder-case accused from Tirunelveli lodged in the prison, went to the jail hospital seeking treatment. During a lathi charge, some prisoners who had climbed trees hurled bricks at policemen, after which police opened fire and tension remained on the premises.",
+   "body_hi": "तमिलनाडु की मदुरै केंद्रीय जेल में गुरुवार को लगातार दूसरे दिन अशांति फैली, जिसमें पुलिस की गोलीबारी में शिवकुमार और अजीतकुमार नाम के दो कैदी घायल हो गए। पत्थर और ईंटों से हमले में चार पुलिसकर्मी भी ज़ख़्मी हुए और सभी घायलों को सरकारी राजाजी अस्पताल ले जाया गया।\n\nपुलिस सूत्रों के अनुसार दोपहर में तिरुनेलवेली के हत्या-आरोपी नवीन के जेल अस्पताल जाने के बाद हंगामा शुरू हुआ। लाठीचार्ज के दौरान पेड़ों पर चढ़े कुछ कैदियों ने पुलिस पर ईंटें बरसाईं, जिसके बाद पुलिस ने गोली चलाई और जेल परिसर में तनाव बना रहा।",
    "cat": "bharat",
-   "title_hi": "गुरेज में हिमस्खलन: 28 की मौत, 60 लापता; मोदी ने मुआवज़े का ऐलान किया",
-   "title_en": "Gurez avalanche kills 28, 60 missing; Modi announces ex-gratia",
-   "body_hi": "जम्मू-कश्मीर के बांदीपोरा ज़िले के गुरेज इलाके के जीजी शेख गाँव में गुरुवार को आए भारी हिमस्खलन में कम से कम 28 लोगों की मौत हो गई और 60 लोग लापता बताए गए। उपमुख्यमंत्री सुरिंदर चौधरी ने यह जानकारी दी। बर्फ़ के नीचे कई घर दब गए और राहत-बचाव का काम जारी रहा।\n\nप्रधानमंत्री नरेंद्र मोदी ने मृतकों के परिजनों को प्रधानमंत्री राष्ट्रीय राहत कोष से दो-दो लाख रुपये और घायलों को 50-50 हज़ार रुपये देने का ऐलान किया। भारतीय वायुसेना ने दोपहर दो बजे तक गुरेज से 36 लोगों को सोनारवीन पहुँचाया था, जबकि सेना और एनडीआरएफ की टीमें भी बचाव में लगी रहीं।",
-   "body_en": "At least 28 people were killed and 60 others went missing after a massive avalanche struck GG Sheikh village in the Gurez area of Jammu and Kashmir's Bandipora district on Thursday, Deputy Chief Minister Surinder Choudhary said. Several houses were buried under the snow and rescue work continued through the day.\n\nPrime Minister Narendra Modi announced an ex-gratia payment of Rs 2 lakh from the Prime Minister's National Relief Fund for the next of kin of each deceased, and Rs 50,000 for those injured. The Indian Air Force had evacuated 36 people from Gurez to Sonarwein by 2 pm, with Army and NDRF teams also engaged in the rescue effort.",
-   "source": "DD News",
-   "source_url": "https://ddnews.gov.in/en/at-least-28-people-dead-60-missing-after-gurez-avalanche-pm-modi-announces-ex-gratia/",
-   "img": "https://ddnews.gov.in/wp-content/uploads/2026/12/Gurez-avalanche-Bandipora.jpg",
+   "id": "2026-12-31-21-bharat-1",
+   "img": "https://th-i.thgim.com/public/incoming/z38si6/article71876474.ece/alternates/LANDSCAPE_1200/9864_31_12_2026_17_14_14_1_IMG_20261231_165221.JPG",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/national/tamil-nadu/fresh-rioting-inside-madurai-central-prison-two-prisoners-injured-as-police-open-fire/article71876362.ece",
    "tags": [
-    "#Gurez",
-    "#Avalanche",
-    "#JammuKashmir",
-    "#IndiaNews",
+    "#Madurai",
+    "#TamilNadu",
+    "#Prison",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-31-17-bharat-1.html"
+   "title_en": "Fresh rioting at Madurai Central Prison, two prisoners injured in police firing",
+   "title_hi": "मदुरै केंद्रीय जेल में दूसरे दिन भी बवाल, पुलिस की गोली से दो कैदी घायल",
+   "page": "khabar/2026-12-31-21-bharat-1.html"
   },
   {
-   "id": "2026-12-31-17-bharat-2",
+   "body_en": "Delhi Police have arrested the roommate of a third-year B.Tech student found murdered in Jawaharlal Nehru University's Barak Hostel. Police said the accused confessed to striking him with dumbbells after frequent arguments and physical altercations over the past month.\n\nThe accused, Narender, is a 20-year-old engineering student from Nalgonda district in Telangana, while the deceased, Ravi Teja, was an Electronics and Communication Engineering student from Andhra Pradesh found dead in room 101 on Wednesday. Police said the accused is being produced before a court for judicial custody and further investigation is under way.",
+   "body_hi": "जवाहरलाल नेहरू विश्वविद्यालय के बराक हॉस्टल में मिले तीसरे साल के बी.टेक छात्र के शव के मामले में दिल्ली पुलिस ने उसके रूममेट को गिरफ़्तार किया है। पुलिस के अनुसार आरोपी ने कबूला कि पिछले एक महीने से चल रहे झगड़ों और मारपीट के बाद उसने डंबल से हमला किया।\n\nआरोपी नरेंद्र तेलंगाना के नलगोंडा ज़िले का 20 साल का इंजीनियरिंग छात्र है, जबकि मृतक रवि तेजा आंध्र प्रदेश का इलेक्ट्रॉनिक्स एंड कम्युनिकेशन इंजीनियरिंग छात्र था, जिसका शव बुधवार को कमरा नंबर 101 में मिला था। पुलिस ने कहा कि आरोपी को न्यायिक हिरासत के लिए अदालत में पेश किया जा रहा है और जाँच जारी है।",
    "cat": "bharat",
-   "title_hi": "परिसीमन आयोग के अध्यक्ष बने न्यायमूर्ति सतीश चंद्र शर्मा, निर्वाचन सदन में संभाला कार्यभार",
-   "title_en": "Justice Satish Chandra Sharma takes charge as Delimitation Commission chairman",
-   "body_hi": "पूर्व सुप्रीम कोर्ट न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा ने गुरुवार को दो साल के लिए परिसीमन आयोग के अध्यक्ष का कार्यभार संभाल लिया। उन्होंने नई दिल्ली के निर्वाचन सदन में औपचारिक समारोह में पद संभाला, जहाँ मुख्य चुनाव आयुक्त ज्ञानेश कुमार भी मौजूद थे।\n\nपरिसीमन अधिनियम, 2026 के तहत गठित यह आयोग लोकसभा और राज्य विधानसभाओं के निर्वाचन क्षेत्रों का नया परिसीमन करेगा, ताकि संसद और विधानसभाओं में महिलाओं को एक-तिहाई आरक्षण मिल सके। आयोग में मुख्य चुनाव आयुक्त और संबंधित राज्यों के राज्य चुनाव आयुक्त पदेन सदस्य होंगे।",
-   "body_en": "Former Supreme Court judge Justice Satish Chandra Sharma on Thursday took over as chairman of the Delimitation Commission for two years, formally setting in motion a redrawing of India's electoral map. He assumed office at a ceremony at Nirvachan Sadan in New Delhi, with Chief Election Commissioner Gyanesh Kumar present.\n\nThe Commission, constituted under the Delimitation Act, 2026, will redraw Lok Sabha and State Assembly constituencies to give one-third reservation to women in Parliament and State Assemblies. The Chief Election Commissioner and State Election Commissioners of the states concerned will sit on the Commission as ex officio members.",
-   "source": "The Hindu BusinessLine",
-   "source_url": "https://www.thehindubusinessline.com/news/justice-satish-chandra-sharma-takes-charge-as-delimitation-commission-chairman/article71876048.ece",
-   "img": "https://bl-i.thgim.com/public/incoming/pm22h8/article71876122.ece/alternates/LANDSCAPE_1200/20261231090L.jpg",
+   "id": "2026-12-31-21-bharat-2",
+   "img": "https://th-i.thgim.com/public/incoming/k6qbil/article71875194.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000331B.jpg",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece",
    "tags": [
-    "#Delimitation",
-    "#WomenReservation",
+    "#JNU",
+    "#Delhi",
+    "#CrimeNews",
+    "#TaazaKhabar"
+   ],
+   "title_en": "JNU hostel murder: roommate arrested, confesses to killing student with dumbbells",
+   "title_hi": "JNU हॉस्टल हत्या: रूममेट गिरफ़्तार, डंबल से मारने की बात कबूली",
+   "page": "khabar/2026-12-31-21-bharat-2.html"
+  },
+  {
+   "body_en": "The ruling BJP received around Rs 2,414 crore in donations, in contributions exceeding Rs 20,000 each, in 2025-26, according to reports made public by the Election Commission. That is over 18 times the Rs 130.69 crore declared by the principal opposition Congress.\n\nBJP donations nevertheless fell by over 60 per cent from Rs 6,074 crore in 2024-25, the year of the Lok Sabha polls. Prudent Electoral Trust gave the BJP Rs 727.30 crore this time and Rs 25 crore to the Congress, whose donations also dropped by nearly 75 per cent.",
+   "body_hi": "चुनाव आयोग द्वारा सार्वजनिक किए गए ब्योरे के अनुसार सत्तारूढ़ भाजपा को 2025-26 में 20,000 रुपये से अधिक के योगदानों में करीब 2,414 करोड़ रुपये का चंदा मिला। यह कांग्रेस के घोषित 130.69 करोड़ रुपये से 18 गुना से भी ज़्यादा है।\n\nहालाँकि भाजपा का चंदा लोकसभा चुनाव वाले साल 2024-25 के 6,074 करोड़ रुपये से 60 प्रतिशत से अधिक घटा है। प्रूडेंट इलेक्टोरल ट्रस्ट ने इस बार भाजपा को 727.30 करोड़ रुपये दिए, जबकि कांग्रेस को उसी ट्रस्ट से 25 करोड़ रुपये मिले; कांग्रेस के चंदे में भी करीब 75 प्रतिशत की गिरावट दर्ज हुई।",
+   "cat": "bharat",
+   "id": "2026-12-31-21-bharat-3",
+   "img": "https://th-i.thgim.com/public/news/national/i1ex8u/article71772417.ece/alternates/LANDSCAPE_1200/NKV-BJPheadquarters.jpg",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/national/bjp-donations-at-2414-crore-in-2025-26-over-18-times-those-of-congress/article71876086.ece",
+   "tags": [
+    "#BJP",
+    "#Congress",
     "#ElectionCommission",
-    "#IndiaNews",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-31-17-bharat-2.html"
+   "title_en": "BJP donations at Rs 2,414 crore in 2025-26, over 18 times those of Congress",
+   "title_hi": "भाजपा को 2025-26 में 2,414 करोड़ रुपये का चंदा, कांग्रेस से 18 गुना से ज़्यादा",
+   "page": "khabar/2026-12-31-21-bharat-3.html"
   },
   {
-   "id": "2026-12-31-17-bharat-3",
-   "cat": "bharat",
-   "title_hi": "मातृ वंदना योजना के 10 साल पूरे: 4.76 करोड़ लाभार्थियों को 22,148 करोड़ रुपये मिले",
-   "title_en": "PMMVY completes 10 years, Rs 22,148 crore paid to 4.76 crore beneficiaries",
-   "body_hi": "गर्भवती महिलाओं और स्तनपान कराने वाली माताओं के लिए केंद्र की प्रधानमंत्री मातृ वंदना योजना ने 31 दिसंबर 2026 को दस साल पूरे कर लिए। 15 दिसंबर 2026 तक इस योजना में 4.76 करोड़ लाभार्थियों को कुल 22,148 करोड़ रुपये दिए जा चुके थे।\n\nयोजना के तहत सहायता सीधे महिला के अपने बैंक या डाकघर खाते में भेजी जाती है। 15 दिसंबर तक 84.51 लाख लाभार्थियों का नामांकन फेस स्कैन से हुआ था, जबकि 43.63 लाख लाभार्थी ड्यू लिस्ट के ज़रिये जोड़ी गई थीं।",
-   "body_en": "The Pradhan Mantri Matru Vandana Yojana, the Centre's maternity benefit scheme for pregnant women and lactating mothers, completes 10 years on December 31, 2026. A total of Rs 22,148 crore had been disbursed to 4.76 crore beneficiaries as of December 15, 2026.\n\nPayments under the scheme are made directly into the woman's own bank or post office account. As of December 15, 84.51 lakh beneficiaries had been enrolled through face scan, while 43.63 lakh beneficiaries had been onboarded using the Due List.",
-   "source": "DD News",
-   "source_url": "https://ddnews.gov.in/en/pmmvy-completes-10-years-disburses-rs-22148-crore-to-4-76-crore-beneficiaries/",
-   "img": "https://ddnews.gov.in/wp-content/uploads/2026/12/Gemini_Generated_Image-32.png",
-   "tags": [
-    "#PMMVY",
-    "#MatruVandana",
-    "#WomenWelfare",
-    "#IndiaNews",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-31-17-bharat-3.html"
-  },
-  {
-   "id": "2026-12-31-17-duniya-1",
+   "body_en": "Auckland in New Zealand welcomed 2027 at midnight with a spectacular fireworks display from the Sky Tower, becoming the first major city in the world to enter the new year. Crowds packed streets around the tower in the city of about 1.7 million people.\n\nThe display used about 500 kilograms of fireworks in 3,500 individual shots over just over five minutes, alongside a light show on the Auckland Harbour Bridge. Pacific islands, led by Kiribati, had reached the new year earlier, with Sydney next in line.",
+   "body_hi": "न्यूज़ीलैंड के ऑकलैंड में आधी रात को स्काई टॉवर से शानदार आतिशबाज़ी के साथ 2027 का स्वागत हुआ और शहर नया साल मनाने वाला पहला बड़ा शहर बना। करीब 17 लाख आबादी वाले इस शहर में टॉवर के आसपास की सड़कों पर भीड़ जमा हुई।\n\nप्रदर्शन में करीब 500 किलोग्राम आतिशबाज़ी के 3,500 शॉट पाँच मिनट से अधिक समय तक चले, साथ में ऑकलैंड हार्बर ब्रिज पर लाइट शो भी हुआ। इससे पहले दक्षिण प्रशांत के द्वीपों, ख़ासकर किरिबाती, में नया साल सबसे पहले पहुँचा था, और इसके बाद सिडनी की बारी आई।",
    "cat": "duniya",
-   "title_hi": "रूस-यूक्रेन नए साल के युद्धविराम के बीच 1,400 कैदियों की अदला-बदली पूरी, मास्को ने उल्लंघन का आरोप लगाया",
-   "title_en": "Russia, Ukraine complete 1,400 POW swap amid New Year truce as Moscow alleges violations",
-   "body_hi": "रूस और यूक्रेन ने गुरुवार को 350-350 सैनिकों की अदला-बदली के साथ इस हफ़्ते कुल 1,400 युद्धबंदियों का आदान-प्रदान पूरा किया। यह अदला-बदली अमेरिका और संयुक्त अरब अमीरात की मध्यस्थता से हुई। दोनों पक्षों के बीच नए साल के लिए 31 दिसंबर से 2 जनवरी तक युद्धविराम लागू है।\n\nइसके बाद 6 से 8 जनवरी तक ऑर्थोडॉक्स क्रिसमस के लिए एक और युद्धविराम तय है। इस बीच रूस के रक्षा मंत्रालय ने यूक्रेन पर युद्धविराम लागू होने के बाद से 420 बार उल्लंघन का आरोप लगाया, जिसमें ड्रोन हमले और तोपखाने की गोलाबारी शामिल बताई गई।",
-   "body_en": "Russia and Ukraine swapped 350 servicemen each on Thursday in an exchange mediated by the United States and the United Arab Emirates, bringing the total number of prisoners of war exchanged this week to 1,400. A ceasefire agreed by both sides is in effect from December 31 to January 2 to mark the New Year.\n\nAnother ceasefire is due from January 6 to January 8 for Orthodox Christmas. Russia's Defence Ministry, however, accused Ukraine of violating the truce 420 times since it went into effect, including drone strikes and artillery and mortar bombardments on Russian positions.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/",
-   "img": "https://news-one-nine.vercel.app/images/russia-ukraine-holiday-ceasefire-3404-prisoner-exchange-december-2026.webp",
+   "id": "2026-12-31-21-duniya-1",
+   "img": "https://sundayguardianlive.com/wp-content/uploads/2026/12/auckland-new-year-fireworks-celebration.png",
+   "source": "Sunday Guardian Live",
+   "source_url": "https://sundayguardianlive.com/world/watch-viral-video-auckland-lights-up-the-sky-new-zealand-welcomes-2027-with-spectacular-fireworks-dazzling-light-show-and-massive-celebrations-world-news-343546/amp/",
    "tags": [
-    "#RussiaUkraine",
-    "#PrisonerSwap",
-    "#Ceasefire",
-    "#WorldNews",
-    "#TaazaKhabar"
+    "#NewYear2027",
+    "#Auckland",
+    "#NewZealand",
+    "#WorldNews"
    ],
-   "page": "khabar/2026-12-31-17-duniya-1.html"
+   "title_en": "Auckland welcomes 2027 with Sky Tower fireworks as New Year begins",
+   "title_hi": "ऑकलैंड में आतिशबाज़ी के साथ 2027 का स्वागत, नया साल शुरू",
+   "page": "khabar/2026-12-31-21-duniya-1.html"
   },
   {
-   "id": "2026-12-31-17-duniya-2",
+   "body_en": "Ethiopia has accused Sudan's army of killing scores of civilians in shelling on the border town of Metema, in the latest escalation of tensions along the frontier. Sudan rejected the accusations amid fears that conflicts in both countries could spill further across borders.\n\nEthiopia's foreign ministry said shelling and drone strikes on Sunday also damaged civilian infrastructure in Metema district, including a water-drilling project in Das Mikael village. A Sudanese adviser called the allegations baseless, and Sudan has already recalled its ambassador to Addis Ababa.",
+   "body_hi": "इथियोपिया ने सूडान की सेना पर सीमा-नगर मेटेमा में गोलाबारी कर दर्जनों नागरिकों को मारने का आरोप लगाया है, जिससे दोनों देशों के बीच तनाव और बढ़ गया है। सूडान ने इन आरोपों को खारिज कर दिया है।\n\nइथियोपिया के विदेश मंत्रालय के अनुसार रविवार को हुई गोलाबारी और ड्रोन हमलों में मेटेमा ज़िले में नागरिक ढाँचे को भी नुक़सान पहुँचा, जिसमें दास मिकाएल गाँव की जल-परियोजना शामिल है। सूडान के एक सलाहकार ने आरोपों को निराधार बताया, जबकि सूडान पहले ही अदीस अबाबा से अपना राजदूत वापस बुला चुका है।",
    "cat": "duniya",
-   "title_hi": "हवाना पर अमेरिकी हमले के बाद दूतावास की सलाह: अमेरिकी नागरिक क्यूबा छोड़ने पर विचार करें",
-   "title_en": "US embassy tells Americans to consider leaving Cuba after Havana strike",
-   "body_hi": "क्यूबा में अमेरिकी दूतावास ने बुधवार को अपने नागरिकों को द्वीप छोड़ने पर विचार करने की सलाह दी। यह सलाह हवाना के नौसैनिक शिपयार्ड पर सोमवार को हुए अमेरिकी हवाई हमले के बाद आई। दूतावास ने कहा कि सुरक्षा माहौल जटिल है और तेज़ी से बदल सकता है, इसलिए अमेरिकी सार्वजनिक जगहों पर कम दिखें और ज़रूरत पड़ने पर ठहरने की जगह पर ही रहें।\n\nदूतावास ने उड़ान विकल्पों पर भी ध्यान देने को कहा, क्योंकि हवाना अंतरराष्ट्रीय हवाई अड्डे से वाणिज्यिक सेवा धीरे-धीरे बहाल हो रही है। कुछ अमेरिकी एयरलाइनों ने नए साल तक क्यूबा सेवा अस्थायी रूप से रोक रखी है। क्यूबा के राष्ट्रपति दियाज़-कानेल ने कहा कि उनका देश अमेरिका के सामने नहीं झुकेगा, जबकि उप विदेश मंत्री ने कहा कि फिलहाल दोनों देशों के बीच कोई बातचीत नहीं चल रही।",
-   "body_en": "The US embassy in Cuba on Wednesday advised its citizens to consider leaving the island nation, in the wake of a US airstrike on a naval shipyard in Havana. The embassy said the security environment in Cuba is complex and can change quickly, urging Americans to limit their visibility in public spaces and consider sheltering in place.\n\nIt also urged Americans to consider their flight options, as commercial service slowly resumes at Havana's international airport, while some US carriers have temporarily suspended service to Cuba until the New Year. Cuba's President Diaz-Canel vowed his country would not kneel before the United States, and a deputy foreign minister said there is currently no negotiation or structured dialogue between the two countries.",
-   "source": "Channels Television",
-   "source_url": "https://www.channelstv.com/2026/12/31/us-calls-on-americans-to-consider-leaving-cuba/",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26362732164145-1798496391.jpg?w=770&resize=770%2C513&quality=80",
+   "id": "2026-12-31-21-duniya-2",
+   "img": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261005/854077ef4928-Ethiopia_45_66--75754.jpg",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/middle-east/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town-3018393",
    "tags": [
-    "#Cuba",
-    "#Havana",
-    "#USEmbassy",
-    "#WorldNews",
-    "#TaazaKhabar"
+    "#Ethiopia",
+    "#Sudan",
+    "#Africa",
+    "#WorldNews"
    ],
-   "page": "khabar/2026-12-31-17-duniya-2.html"
+   "title_en": "Ethiopia accuses Sudan of shelling that killed scores of civilians; Khartoum rejects claim",
+   "title_hi": "इथियोपिया का आरोप: सूडान की गोलाबारी में दर्जनों नागरिक मारे गए; खारतूम ने खारिज किया",
+   "page": "khabar/2026-12-31-21-duniya-2.html"
   },
   {
-   "id": "2026-12-31-17-duniya-3",
+   "body_en": "Revellers worldwide bid farewell on Thursday to 2026, a year in which war in the Middle East sent energy prices soaring, artificial intelligence became part of everyday life and climate-linked disasters affected millions.\n\nMore than a million spectators were expected across Sydney as nine tonnes of fireworks were set to explode at midnight, with a display also planned from Dubai's Burj Khalifa. A 48-hour pause in fighting between Ukraine and Russia was in effect, though there was no sign of progress toward a long-term ceasefire.",
+   "body_hi": "दुनिया भर में लोगों ने गुरुवार को 2026 को विदा किया — ऐसा साल जिसमें मध्य-पूर्व के युद्ध से ऊर्जा की कीमतें बढ़ीं, कृत्रिम बुद्धिमत्ता रोज़मर्रा की ज़िंदगी का हिस्सा बनी और जलवायु से जुड़ी आपदाओं ने लाखों लोगों को प्रभावित किया।\n\nसिडनी में दस लाख से अधिक दर्शकों के सामने नौ टन आतिशबाज़ी की तैयारी रही, जबकि दुबई में बुर्ज खलीफ़ा से आतिशबाज़ी का कार्यक्रम रखा गया। रूस-यूक्रेन के बीच 48 घंटे का युद्धविराम भी इसी दौरान लागू रहा, हालाँकि स्थायी शांति की दिशा में कोई प्रगति नहीं दिखी।",
    "cat": "duniya",
-   "title_hi": "48 साल बाद लेबनान में UNIFIL का मिशन समाप्त, गुटेरेस का 10 साल का कार्यकाल भी पूरा",
-   "title_en": "UNIFIL mandate ends in Lebanon after 48 years as Guterres completes 10-year tenure",
-   "body_hi": "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने लेबनान में संयुक्त राष्ट्र अंतरिम बल (UNIFIL) के काम की सराहना करते हुए कहा कि इस शांतिरक्षा मिशन ने अनगिनत जानें बचाईं। गुरुवार को मिशन का कार्यकाल समाप्त हो गया। गुटेरेस का संयुक्त राष्ट्र प्रमुख के रूप में दस साल का कार्यकाल भी गुरुवार को पूरा हो रहा है।\n\nUNIFIL की स्थापना मार्च 1978 में हुई थी और तब से 72 देशों के दसियों हज़ार शांतिरक्षक इसमें सेवा दे चुके हैं। करीब 7,500 कर्मियों वाला यह बल अब एक साल की वापसी प्रक्रिया के दौरान सीमित काम जारी रखेगा, ताकि सुरक्षा में खालीपन न आए। सुरक्षा परिषद ने कहा है कि लेबनान के लिए आगे के अंतरराष्ट्रीय समर्थन पर 31 मार्च 2027 तक फैसला किया जाएगा।",
-   "body_en": "United Nations Secretary-General Antonio Guterres praised the work of the United Nations Interim Force in Lebanon (UNIFIL), saying the peacekeeping mission had saved countless lives as its mandate expired on Thursday. Guterres is also concluding his 10-year tenure as UN chief on Thursday.\n\nUNIFIL was established in March 1978, and tens of thousands of peacekeepers from 72 countries have served with it since then. The force, which currently has about 7,500 personnel, will continue limited operations during a yearlong withdrawal to avoid creating a security vacuum. The UN Security Council has said it intends to decide on future international support for Lebanon by March 31, 2027.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3410f1-1798574321.jpg?resize=1920%2C1440",
+   "id": "2026-12-31-21-duniya-3",
+   "img": "https://dam.mediacorp.sg/image/upload/s--Pq5ZjvT4--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/31/afp-20261230-e3mc79e-v4-highres-topshotvietnamlifestylenewyear.jpg?itok=8hIK1ekp",
+   "source": "Channel NewsAsia",
+   "source_url": "https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196",
    "tags": [
-    "#UNIFIL",
-    "#Lebanon",
-    "#Guterres",
-    "#WorldNews",
-    "#TaazaKhabar"
+    "#NewYear",
+    "#World2026",
+    "#Climate",
+    "#WorldNews"
    ],
-   "page": "khabar/2026-12-31-17-duniya-3.html"
+   "title_en": "World bids farewell to 2026, a year of war, AI fears and climate devastation",
+   "title_hi": "युद्ध, AI की चिंता और जलवायु आपदाओं वाले 2026 को दुनिया ने विदा किया",
+   "page": "khabar/2026-12-31-21-duniya-3.html"
   },
   {
-   "id": "2026-12-31-17-khel-1",
+   "body_en": "India's men's and women's cricket teams have secured automatic qualification for the Los Angeles 2028 Olympic Games, marking the sport's return to the Olympics after a gap of 128 years. The ICC and IOC confirmed the qualification on Thursday.\n\nAustralia, Great Britain, South Africa and hosts USA are the other teams with direct entry into the six-team men's competition, with the final spot to be decided through a qualifier in Bangladesh. Four women's teams including India are also confirmed, and 28 matches will be played across both competitions at LA28.",
+   "body_hi": "भारत की पुरुष और महिला क्रिकेट टीमों ने लॉस एंजेलिस 2028 ओलंपिक के लिए सीधी क्वालिफ़िकेशन हासिल कर ली है, जहाँ क्रिकेट 128 साल के अंतराल के बाद ओलंपिक में लौटेगा। ICC और IOC ने गुरुवार को इसकी पुष्टि की।\n\nपुरुषों की छह टीमों की प्रतियोगिता में भारत के अलावा ऑस्ट्रेलिया, ग्रेट ब्रिटेन, दक्षिण अफ्रीका और मेज़बान अमेरिका सीधे पहुँचे हैं, जबकि छठी जगह बांग्लादेश में होने वाले क्वालिफ़ायर से तय होगी। महिलाओं में भी भारत समेत चार टीमों की जगह पक्की हो चुकी है और दोनों वर्गों में कुल 28 मैच खेले जाएँगे।",
    "cat": "khel",
-   "title_hi": "दक्षिण अफ्रीका ने भारत को 7 विकेट से हराकर महिला टी20 श्रृंखला 2-1 से जीती",
-   "title_en": "South Africa beat India by 7 wickets to take women's T20I series 2-1",
-   "body_hi": "दक्षिण अफ्रीका ने तीसरे और निर्णायक महिला टी20 अंतरराष्ट्रीय मैच में भारत को सात विकेट से हराकर श्रृंखला 2-1 से अपने नाम कर ली। पहले मैच में हार के बाद दक्षिण अफ्रीका ने अगले दो मैच जीतकर वापसी की। भारत ने पहले बल्लेबाज़ी करते हुए 20 ओवर में 134 रन पर सात विकेट बनाए।\n\nकप्तान स्मृति मंधाना भारत की ओर से सबसे सफल बल्लेबाज़ रहीं, उन्होंने 28 गेंदों में छह चौकों के साथ 37 रन बनाए। तूमी सेखुखुने ने 20 रन देकर चार विकेट लिए। जवाब में दक्षिण अफ्रीका ने 17.2 ओवर में तीन विकेट पर 136 रन बनाकर 16 गेंद शेष रहते जीत दर्ज की; सूने लूस 66 रन बनाकर नाबाद रहीं और लौरा वोलवार्ट ने 54 रन बनाए।",
-   "body_en": "South Africa clinched the women's T20I series 2-1 with a seven-wicket victory over India in the decider, bouncing back from an opening defeat to win the final two matches. Batting first, India were restricted to 134 for 7 in their 20 overs.\n\nSkipper Smriti Mandhana was India's best batter with 37 off 28 balls, including six fours, while Tumi Sekhukhune claimed four wickets for 20 runs. South Africa cruised to 136 for 3 in 17.2 overs, sealing the win with 16 balls to spare, as Sune Luus remained unbeaten on 66 and Laura Wolvaardt made 54.",
-   "source": "DD News",
-   "source_url": "https://ddnews.gov.in/en/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/",
-   "img": "https://ddnews.gov.in/wp-content/uploads/2026/12/GettyImages-2311441007.jpg",
-   "tags": [
-    "#INDWvsSAW",
-    "#WomensCricket",
-    "#SmritiMandhana",
-    "#Cricket",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-31-17-khel-1.html"
-  },
-  {
-   "id": "2026-12-31-17-khel-2",
-   "cat": "khel",
-   "title_hi": "भारत दौरे के लिए नाथन लायन ऑस्ट्रेलिया की योजना में हैं: कोच मैकडोनाल्ड",
-   "title_en": "Nathan Lyon in Australia's plans for India Test tour, says coach McDonald",
-   "body_hi": "ऑस्ट्रेलिया के कोच एंड्रयू मैकडोनाल्ड ने कहा है कि स्पिनर नाथन लायन भारत दौरे के लिए टीम की योजना में बने हुए हैं, भले ही उन्हें न्यूज़ीलैंड के खिलाफ मौजूदा श्रृंखला से बाहर रखा गया हो। लायन की जगह आए कोरी रोकिचिओली की दाहिनी तर्जनी टूट गई है और भारत के खिलाफ 21 जनवरी से शुरू होने वाले पहले टेस्ट तक उनके ठीक होने की उम्मीद नहीं है।\n\nमैकडोनाल्ड ने कहा कि वे लायन को भारत में देखना चाहेंगे, हालांकि टीम घोषणा का समय अभी तय किया जा रहा है और कुछ खिलाड़ी चोटिल भी हैं। उन्होंने कहा कि कोशिश होगी कि सिडनी टेस्ट से पहले टीम घोषित कर दी जाए; सिडनी में अंतिम टेस्ट 4 जनवरी से शुरू होगा।",
-   "body_en": "Nathan Lyon is still in Australia's plans for its tour of India despite the spinner being axed for the current series against New Zealand, coach Andrew McDonald said. Lyon was replaced by Corey Rocchiccioli, who broke his right index finger in the first Test against New Zealand in Perth and is not expected to recover in time for the series opener against India, beginning on January 21.\n\nMcDonald said Australia would like Lyon to be in India, though the squad announcement timing is still being worked through amid a few injuries. He said the aim would be to announce the squad before the Sydney Test, with the final Test in Sydney beginning on January 4.",
-   "source": "Sportstar",
-   "source_url": "https://sportstar.thehindu.com/cricket/bgt-2027-nathan-lyon-future-in-test-australia-vs-india-border-gavaskar-trophy-mcdonald-comments/article71875418.ece",
-   "img": "https://ss-i.thgim.com/public/incoming/8e5koy/article71875419.ece/alternates/LANDSCAPE_1200/South_Africa_Australia_Cricket__553_.jpg",
-   "tags": [
-    "#NathanLyon",
-    "#BorderGavaskarTrophy",
-    "#AustraliaCricket",
-    "#Cricket",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-31-17-khel-2.html"
-  },
-  {
-   "id": "2026-12-31-17-vyapar-1",
-   "cat": "vyapar",
-   "title_hi": "2026 के आख़िरी कारोबारी दिन सेंसेक्स 703 अंक उछला, निफ्टी 25,300 के ऊपर बंद",
-   "title_en": "Sensex jumps 703 points on final trading day of 2026, Nifty settles above 25,300",
-   "body_hi": "भारतीय शेयर बाज़ार ने 2026 के आख़िरी कारोबारी दिन मज़बूत बढ़त के साथ समापन किया। सेंसेक्स 703 अंक उछला और निफ्टी 25,300 के ऊपर बंद हुआ; निफ्टी 0.92 प्रतिशत बढ़कर 25,310 पर रहा। धातु, ऑटो, एफएमसीजी और रियल्टी सूचकांकों में एक से दो प्रतिशत की बढ़त रही, जबकि फार्मा सूचकांक 1.2 प्रतिशत गिरा।\n\nहालांकि साल भर के हिसाब से सेंसेक्स और निफ्टी दोनों तीन प्रतिशत से अधिक गिरे और 2015 के बाद पहली बार सालाना गिरावट दर्ज हुई। अमेरिका के परिष्कृत ताँबे पर शुल्क के ऐलान के बाद धातु शेयरों में तेज़ी रही; हिंदुस्तान कॉपर करीब नौ प्रतिशत और हिंडाल्को चार प्रतिशत से अधिक बढ़ा। एचडीएफसी बैंक निफ्टी की बढ़त में सबसे बड़ा योगदान देने वाला शेयर रहा।",
-   "body_en": "Indian equity markets ended the final trading session of 2026 on a strong note, with the Sensex jumping 703 points and the Nifty settling above 25,300 at 25,310, up 0.92 per cent. Auto, FMCG, Metal and Realty indices gained 1-2 per cent, while the Pharma index declined 1.2 per cent.\n\nFor the year as a whole, however, the Sensex and Nifty each fell over 3 per cent, marking their first annual decline since 2015. Metal stocks were among the biggest gainers after the US announced a duty on refined copper imports, with Hindustan Copper gaining around 9 per cent and Hindalco rising over 4 per cent. HDFC Bank was the biggest contributor to the Nifty's gains.",
-   "source": "Moneycontrol",
-   "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-31-12-2026-alpha-liveblog-14114157.html",
-   "img": "https://images.moneycontrol.com/static-mcnews/2026/11/20261102101231_Sensex_up_nifty_airline.jpg?impolicy=website&width=1280&height=720",
-   "tags": [
-    "#Sensex",
-    "#Nifty",
-    "#StockMarket",
-    "#BusinessNews",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2026-12-31-17-vyapar-1.html"
-  },
-  {
-   "id": "2026-12-31-17-vyapar-2",
-   "cat": "vyapar",
-   "title_hi": "अमेरिका के ताँबा शुल्क से धातु-तार शेयर चढ़े, एसी कंपनियों के शेयर गिरे",
-   "title_en": "Copper tariff lifts metal and wire stocks while AC makers fall",
-   "body_hi": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के परिष्कृत ताँबे के आयात पर 15 प्रतिशत शुल्क के ऐलान के बाद गुरुवार को तार और धातु कंपनियों के शेयर 11 प्रतिशत तक चढ़ गए, जबकि एयर कंडीशनर बनाने वाली कंपनियों के शेयर छह प्रतिशत तक गिर गए। वोल्टास के शेयर छह प्रतिशत गिरकर 1,043 रुपये पर आ गए, जबकि पॉलीकैब इंडिया 11 प्रतिशत उछलकर दिन के ऊपरी स्तर 7,487 रुपये तक पहुँचा।\n\nलंदन मेटल एक्सचेंज पर तीन महीने का ताँबा अनुबंध सात प्रतिशत से अधिक बढ़कर 12,883 डॉलर प्रति टन तक गया। अमेरिका में यह शुल्क 1 जनवरी 2027 से लागू होगा और एक साल बाद दोगुना होकर 30 प्रतिशत हो जाएगा। यह कदम ट्रेड एक्सपैंशन एक्ट, 1962 की धारा 232 के तहत उठाया गया है।",
-   "body_en": "Shares of wire and metal companies rallied up to 11 per cent on Thursday after US President Donald Trump announced a 15 per cent tariff on refined copper imports, while air conditioner makers fell as much as 6 per cent. Voltas dropped 6 per cent to Rs 1,043 on the NSE, while Polycab India surged 11 per cent to an intraday high of Rs 7,487.\n\nBenchmark three-month copper on the London Metal Exchange jumped more than 7 per cent to $12,883 a metric ton. The US tariff takes effect from January 1, 2027 and will double to 30 per cent a year later, under Section 232 of the Trade Expansion Act of 1962.",
+   "id": "2026-12-31-21-khel-1",
+   "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1429199,resizemode-75,msid-137201852/news/sports/cricket/india-secure-direct-entry-to-la28-olympics-as-cricket-makes-historic-return-after-128-years.jpg",
    "source": "The Economic Times",
-   "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/copper-tariff-shock-why-metal-and-wire-stocks-are-cheering-while-ac-stocks-are-hurting/articleshow/137191563.cms",
-   "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-276664,resizemode-75,msid-137191563/markets/stocks/news/copper-tariff-shock-why-metal-and-wire-stocks-are-cheering-while-ac-stocks-are-hurting.jpg",
+   "source_url": "https://economictimes.indiatimes.com/news/sports/cricket/india-secure-direct-entry-to-la28-olympics-as-cricket-makes-historic-return-after-128-years/articleshow/137201852.cms",
    "tags": [
-    "#Copper",
-    "#Tariff",
-    "#MetalStocks",
-    "#BusinessNews",
+    "#Cricket",
+    "#LA28",
+    "#Olympics",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2026-12-31-17-vyapar-2.html"
+   "title_en": "India secure direct entry to LA28 Olympics as cricket returns after 128 years",
+   "title_hi": "128 साल बाद ओलंपिक में क्रिकेट की वापसी: भारत को LA28 में सीधी जगह मिली",
+   "page": "khabar/2026-12-31-21-khel-1.html"
+  },
+  {
+   "body_en": "Marcus Rashford scored one goal and set up another as Manchester United beat Sunderland 2-0 at Old Trafford to end the year on a winning note. It was United's second straight Premier League victory, their first back-to-back league wins this season.\n\nRashford struck inside the opening two minutes, while captain Bruno Fernandes saw a first-half penalty saved. Fernandes made amends in the 67th minute from Rashford's pass, lifting United to 15th place on 17 points, four clear of the relegation zone.",
+   "body_hi": "मार्कस रैशफ़र्ड ने गोल किया और एक गोल बनवाया, जिससे मैनचेस्टर यूनाइटेड ने ओल्ड ट्रैफ़र्ड में संडरलैंड को 2-0 से हराकर साल का अंत जीत के साथ किया। यह इस सीज़न में यूनाइटेड की लगातार दूसरी प्रीमियर लीग जीत रही।\n\nरैशफ़र्ड ने दूसरे ही मिनट में गोल दागा, जबकि कप्तान ब्रूनो फ़र्नांडिस की पेनल्टी पहले हाफ़ में बच गई। 67वें मिनट में रैशफ़र्ड के पास पर फ़र्नांडिस ने दूसरा गोल कर अपनी चूक की भरपाई की और यूनाइटेड 17 अंकों के साथ 15वें स्थान पर पहुँचा।",
+   "cat": "khel",
+   "id": "2026-12-31-21-khel-2",
+   "img": "https://ss-i.thgim.com/public/incoming/ldzcur/article71875124.ece/alternates/LANDSCAPE_1200/Britain_Premier_League_Soccer_113_1.jpg",
+   "source": "Sportstar",
+   "source_url": "https://sportstar.thehindu.com/football/epl/manchester-united-vs-sunderland-player-ratings-rashford-goal-assist-mun-vs-sun-premier-league-highlights/article71875123.ece",
+   "tags": [
+    "#ManchesterUnited",
+    "#PremierLeague",
+    "#Football",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Rashford goal and assist as Manchester United beat Sunderland 2-0",
+   "title_hi": "रैशफ़र्ड के गोल और असिस्ट से मैनचेस्टर यूनाइटेड ने संडरलैंड को 2-0 से हराया",
+   "page": "khabar/2026-12-31-21-khel-2.html"
+  },
+  {
+   "body_en": "Crude oil prices rose more than 2 per cent in early trade on December 31 amid fresh geopolitical tensions in the Middle East. The move followed Houthi strikes on Riyadh, after which Saudi authorities issued an alert warning of potential danger in the capital.\n\nBrent crude futures rose $2.01, or 2.4 per cent, to $86.33 a barrel, while US West Texas Intermediate futures rose 2.4 per cent to $78.18. Gold remained subdued as hawkish US Federal Reserve minutes fuelled expectations of further rate hikes, with spot gold down 0.2 per cent at $3,518.75 an ounce.",
+   "body_hi": "31 दिसंबर को शुरुआती कारोबार में कच्चे तेल की कीमतें 2 प्रतिशत से अधिक बढ़ीं, क्योंकि मध्य-पूर्व में नए तनाव की ख़बरों से आपूर्ति को लेकर चिंता बढ़ गई। रियाद पर हूती हमलों के बाद सऊदी अधिकारियों ने राजधानी में संभावित ख़तरे की चेतावनी जारी की।\n\nब्रेंट क्रूड वायदा 2.01 डॉलर यानी 2.4 प्रतिशत बढ़कर 86.33 डॉलर प्रति बैरल हो गया, जबकि अमेरिकी WTI भी 2.4 प्रतिशत चढ़कर 78.18 डॉलर पर पहुँचा। वहीं सोने की कीमतें अमेरिकी फ़ेडरल रिज़र्व के सख़्त रुख़ के संकेतों के बीच नरम रहीं और हाज़िर सोना 0.2 प्रतिशत गिरकर 3,518.75 डॉलर प्रति औंस रहा।",
+   "cat": "vyapar",
+   "id": "2026-12-31-21-vyapar-1",
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/08/20260828011326_oil-venezuela.jpg",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-rises-over-2-on-middle-east-tensions-gold-subdued-on-hawkish-fed-outlook-14113582.html",
+   "tags": [
+    "#CrudeOil",
+    "#Brent",
+    "#Gold",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Crude oil rises over 2 per cent on Middle East tensions, Brent at $86.33",
+   "title_hi": "मध्य-पूर्व तनाव से कच्चा तेल 2 प्रतिशत से अधिक चढ़ा, ब्रेंट 86.33 डॉलर पर",
+   "page": "khabar/2026-12-31-21-vyapar-1.html"
+  },
+  {
+   "body_en": "Larsen & Toubro has completed two transactions with its wholly owned subsidiary Vyoma.AI Limited, consolidating its data centre, cloud and network services assets under the subsidiary. The company confirmed the closure in an exchange filing dated December 31, 2026.\n\nThe data centre and cloud business was transferred for Rs 1,275 crore, while the entire stake in L&T Network Services was sold for Rs 15.71 crore. The combined consideration was Rs 1,290.71 crore, settled through issuance of Vyoma equity shares rather than cash.",
+   "body_hi": "लार्सन एंड टूब्रो ने अपनी पूर्ण स्वामित्व वाली सहायक कंपनी Vyoma.AI के साथ दो सौदे पूरे कर लिए हैं, जिससे उसका डेटा सेंटर, क्लाउड और नेटवर्क सेवा कारोबार एक ही इकाई के तहत आ गया है। कंपनी ने 31 दिसंबर को शेयर बाज़ारों को इसकी जानकारी दी।\n\nडेटा सेंटर और क्लाउड कारोबार 1,275 करोड़ रुपये में सौंपा गया, जबकि L&T नेटवर्क सर्विसेज़ की पूरी हिस्सेदारी 15.71 करोड़ रुपये में बेची गई। दोनों सौदों का कुल मूल्य 1,290.71 करोड़ रुपये रहा और भुगतान नकद के बजाय Vyoma के इक्विटी शेयर जारी करके किया गया।",
+   "cat": "vyapar",
+   "id": "2026-12-31-21-vyapar-2",
+   "img": "https://etimg.etb2bimg.com/photo/135518448.cms",
+   "source": "PSU Connect",
+   "source_url": "https://www.psuconnect.in/corporate-news/l-t-completes-1290-cr-cloud-ltnspl-deal-with-vyoma/70263",
+   "tags": [
+    "#LandT",
+    "#VyomaAI",
+    "#DataCentre",
+    "#TaazaKhabar"
+   ],
+   "title_en": "L&T completes Rs 1,291 crore data centre and cloud transfer to Vyoma.AI",
+   "title_hi": "L&T ने डेटा सेंटर और क्लाउड कारोबार 1,291 करोड़ रुपये में Vyoma.AI को सौंपा",
+   "page": "khabar/2026-12-31-21-vyapar-2.html"
   }
  ]
 }
