@@ -1,185 +1,186 @@
 {
- "edition": "शुक्रवार, 1 जनवरी 2027 — सुबह 9 बजे",
- "updated_at": "2027-01-01T09:00:00+05:30",
+ "edition": "शुक्रवार, 1 जनवरी 2027 — दोपहर 1 बजे",
+ "updated_at": "2027-01-01T13:00:00+05:30",
  "stories": [
   {
-   "id": "2027-01-01-09-bharat-1",
+   "body_en": "The Uniform Civil Code (UCC) has come into effect in Madhya Pradesh from 1 January 2027. It sets uniform rules for matters such as marriage, divorce, maintenance and inheritance.\n\nScheduled Tribe communities in 20 tribal-majority districts of the state will remain exempt from the code. Districts such as Alirajpur, Jhabua, Dhar and Mandla are among those named.",
+   "body_hi": "मध्य प्रदेश में समान नागरिक संहिता (UCC) 1 जनवरी 2027 से लागू हो गई है। इसके साथ विवाह, तलाक़, भरण-पोषण और विरासत जैसे मामलों में एक समान नियम लागू होंगे।\n\nहालाँकि राज्य के 20 आदिवासी-बहुल ज़िलों में अनुसूचित जनजाति समुदाय इस संहिता के दायरे से बाहर रहेंगे। इन ज़िलों में अलीराजपुर, झाबुआ, धार और मंडला जैसे ज़िले शामिल बताए गए हैं।",
    "cat": "bharat",
-   "title_hi": "कश्मीर के बांदीपोरा में हिमस्खलन से 31 की मौत, 25 लोग अभी लापता",
-   "title_en": "31 killed as avalanches bury Kashmir village in Bandipora, 25 missing",
-   "body_hi": "उत्तर कश्मीर के बांदीपोरा जिले के ऊँचे और बर्फ़ से घिरे गुंड गुल शेख गाँव में आए हिमस्खलनों में कम से कम 31 लोगों की मौत हो गई है। मरने वालों में 16 महिलाएँ और बच्चे शामिल बताए गए हैं, जबकि 25 अन्य लोग अभी लापता हैं।\n\nबर्फ़ के नीचे दबे इस दूर-दराज़ के गाँव तक पहुँचना बचाव दलों के लिए बड़ी चुनौती बना हुआ है। लापता लोगों की तलाश जारी है और अधिकारियों के मुताबिक़ मौतों का आँकड़ा बदल भी सकता है।",
-   "body_en": "At least 31 people have died after avalanches buried the snowbound, high-altitude village of Gund Gul Sheikh in north Kashmir's Bandipora district. Sixteen women and children are among those killed, and 25 others are reported missing.\n\nReaching the remote, snow-covered village remains a major challenge for rescue teams. The search for the missing is continuing, and officials say the toll could still change.",
+   "id": "2027-01-01-13-bharat-1",
+   "img": "https://cf-images.assettype.com/newindianexpress%2F2026-07-13%2Fa6fzz99p%2FMadhya-Pradesh-UCC.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "source": "Saachi Baat",
+   "source_url": "https://saachibaat.com/politics/todays-top-news-01-january-2027/",
+   "tags": [
+    "#MadhyaPradesh",
+    "#UCC",
+    "#UniformCivilCode",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Uniform Civil Code takes effect in Madhya Pradesh, 20 tribal districts exempt",
+   "title_hi": "मध्य प्रदेश में समान नागरिक संहिता आज से लागू, 20 आदिवासी ज़िले दायरे से बाहर",
+   "page": "khabar/2027-01-01-13-bharat-1.html"
+  },
+  {
+   "body_en": "The Railways (Amendment) Act, 2026 has received the assent of President Droupadi Murmu. The bill was passed by both Houses of Parliament in the Winter Session.\n\nThe Law Ministry has notified the Act, bringing it into force. The development was reported on the first day of the new year.",
+   "body_hi": "रेलवे (संशोधन) अधिनियम 2026 को राष्ट्रपति द्रौपदी मुर्मू की मंज़ूरी मिल गई है। यह विधेयक संसद के शीतकालीन सत्र में दोनों सदनों से पारित हुआ था।\n\nविधि मंत्रालय ने अधिनियम को अधिसूचित कर दिया है, जिसके साथ यह लागू हो गया है। नए साल के पहले दिन यह जानकारी सामने आई।",
+   "cat": "bharat",
+   "id": "2027-01-01-13-bharat-2",
+   "img": "https://images.timesnownews.com/thumb/msid-110672991,width-1280,height-720,resizemode-75/110672991.jpg",
    "source": "The Hindu",
    "source_url": "https://www.thehindu.com/news/morning-digest-january-1-2027/article71877875.ece",
-   "img": "https://indiasamachar24.com/assets/uploads/up_d2d9b1e208cd2e92.webp",
    "tags": [
-    "#Kashmir",
-    "#Avalanche",
-    "#Bandipora",
+    "#IndianRailways",
+    "#RailwaysAct",
+    "#IndiaNews",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2027-01-01-09-bharat-1.html"
+   "title_en": "Railways (Amendment) Act 2026 gets presidential assent, notified",
+   "title_hi": "रेलवे (संशोधन) अधिनियम 2026 को राष्ट्रपति की मंज़ूरी, अधिसूचना जारी",
+   "page": "khabar/2027-01-01-13-bharat-2.html"
   },
   {
-   "id": "2027-01-01-09-bharat-2",
+   "body_en": "The India Meteorological Department (IMD) has said that 2026 was India's hottest year. According to the department, it was the warmest year since records began in 1901.\n\nThe IMD shared this information in New Delhi on Thursday. Coming at the start of the new year, the figure draws attention to rising heat in the country.",
+   "body_hi": "भारत मौसम विज्ञान विभाग (IMD) ने कहा है कि 2026 भारत का सबसे गर्म साल रहा। विभाग के अनुसार 1901 में रिकॉर्ड शुरू होने के बाद से यह सबसे अधिक गर्मी वाला वर्ष था।\n\nयह जानकारी IMD ने नई दिल्ली में गुरुवार को दी। नए साल की शुरुआत में आया यह आँकड़ा देश में बढ़ती गर्मी की ओर ध्यान खींचता है।",
    "cat": "bharat",
-   "title_hi": "उत्तर-पश्चिम भारत में कड़ाके की ठंड, नए साल के दिन भी शीतलहर का कहर",
-   "title_en": "Severe cold wave grips north-west India through New Year's Day",
-   "body_hi": "उत्तर-पश्चिम भारत में कड़ाके की ठंड का दौर जारी है और नए साल के दिन भी शीतलहर की स्थिति बनी रहने की उम्मीद है। कई शहरों में इस मौसम का सबसे कम तापमान दर्ज किया गया है।\n\nमौसम विभाग ने शुक्रवार सुबह के लिए गंभीर शीतलहर की चेतावनी दी है। दिल्ली, पंजाब और हरियाणा में 2 जनवरी तक कोहरे की चेतावनी भी जारी है, जिससे सुबह की यात्रा प्रभावित हो सकती है।",
-   "body_en": "Severe cold wave conditions are expected to persist across north-western India through New Year's Day, with several cities recording their lowest temperatures of the season.\n\nThe India Meteorological Department has issued a severe cold wave warning for Friday morning. A fog warning also runs through January 2 for Delhi, Punjab and Haryana, which could affect morning travel.",
-   "source": "Tabla",
-   "source_url": "https://www.tabla.com.sg/news/india/india-2-minutes-week-jan-1",
-   "img": "https://cf-images.assettype.com/outlookindia/2026-01-17/bvbvmykz/Weather-Winter-fog-in-Delhi.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0",
+   "id": "2027-01-01-13-bharat-3",
+   "img": "https://images.theindiadaily.com/uploadimage/library/16_9/16_9_5/delhi-ncr-weather-update--india-daily-1054743640.jpg",
+   "source": "Saachi Baat",
+   "source_url": "https://saachibaat.com/politics/todays-top-news-01-january-2027/",
    "tags": [
-    "#ColdWave",
-    "#DelhiWeather",
-    "#Winter",
+    "#IMD",
+    "#Heatwave",
+    "#Climate",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2027-01-01-09-bharat-2.html"
+   "title_en": "2026 was India's hottest year since records began in 1901: IMD",
+   "title_hi": "2026 रहा भारत का सबसे गर्म साल: IMD, 1901 के बाद का रिकॉर्ड",
+   "page": "khabar/2027-01-01-13-bharat-3.html"
   },
   {
-   "id": "2027-01-01-09-bharat-3",
-   "cat": "bharat",
-   "title_hi": "1 जनवरी से नए विमानन नियम और SIM-बाइंडिंग लागू, आधार शुल्क छूट बढ़ी",
-   "title_en": "New aviation rules and SIM-binding take effect from January 1",
-   "body_hi": "भारतीय वायुयान नियम, 2026 आज 1 जनवरी 2027 से लागू हो गए हैं। ये नए नियम 1937 के विमान नियमों और 1920 के नियमों के एक हिस्से की जगह लेंगे; इनमें 220 नियम, आठ अध्याय और छह अनुसूचियाँ हैं।\n\nइसी दिन से दूरसंचार विभाग के निर्देशों के तहत मैसेजिंग ऐप्स के लिए SIM-बाइंडिंग भी लागू हो गई है। साथ ही UIDAI ने आधार मोबाइल ऐप से ईमेल अपडेट के शुल्क की छूट 31 दिसंबर 2027 तक बढ़ा दी है।",
-   "body_en": "The Bharatiya Vayuyan Niyam, 2026 have come into force from 1 January 2027, replacing the Aircraft Rules of 1937 and part of the 1920 rules. The new framework contains 220 rules, eight chapters and six schedules.\n\nSIM-binding directions for messaging apps have also taken effect from today under Department of Telecommunications directions. UIDAI has meanwhile extended the fee waiver for updating an email address through the Aadhaar mobile app until 31 December 2027.",
-   "source": "Daily GK Update",
-   "source_url": "https://dailygkupdate.in/daily-current-affairs-1-january-2027-aviation-rules-sim-binding-defence-rozgar-mela/",
-   "img": "https://kashmirobserver.net/wp-content/uploads/2020/05/intl-flights.jpg",
-   "tags": [
-    "#AviationRules",
-    "#SIMBinding",
-    "#Aadhaar",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2027-01-01-09-bharat-3.html"
-  },
-  {
-   "id": "2027-01-01-09-duniya-1",
+   "body_en": "US President Donald Trump has raised tariffs on Canadian passenger vehicles and core automobile parts from 25 per cent to 35 per cent. He signed a proclamation to this effect.\n\nThe hike is lower than the 50 per cent tariff he had threatened earlier, but it has again raised trade tensions between the United States and Canada.",
+   "body_hi": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कनाडाई यात्री वाहनों और मुख्य ऑटो पार्ट्स पर टैरिफ़ 25 प्रतिशत से बढ़ाकर 35 प्रतिशत कर दिया है। इसके लिए उन्होंने एक उद्घोषणा पर हस्ताक्षर किए।\n\nयह बढ़ोतरी पहले दी गई 50 प्रतिशत टैरिफ़ की धमकी से कम है, लेकिन इससे अमेरिका और कनाडा के बीच व्यापारिक तनाव फिर बढ़ गया है।",
    "cat": "duniya",
-   "title_hi": "कैथरीन पोलार्ड बनीं संयुक्त राष्ट्र की कार्यवाहक प्रमुख, संगठन की पहली महिला मुखिया",
-   "title_en": "Catherine Pollard takes over as UN caretaker chief, first woman to lead it",
-   "body_hi": "गयाना की कैथरीन पोलार्ड आज से संयुक्त राष्ट्र की कार्यवाहक महासचिव बन गई हैं। वे संगठन का नेतृत्व करने वाली पहली महिला हैं और 1 जनवरी से 28 फरवरी 2027 तक इस पद पर रहेंगी।\n\nसंयुक्त राष्ट्र नए साल में बिना किसी स्थायी प्रमुख के प्रवेश कर रहा है। इसी बीच पुर्तगाल समेत पाँच देश सुरक्षा परिषद में शामिल हो रहे हैं।",
-   "body_en": "Catherine Pollard of Guyana becomes Caretaker Secretary-General of the United Nations today, the first woman to lead the organisation. She will serve from January 1 to February 28, 2027.\n\nThe United Nations enters the year without a permanent leader. Portugal and four other countries are also joining the Security Council.",
-   "source": "RealFeed",
-   "source_url": "https://realfeed.in/hourly-brief-fri-1-jan-1-45-am-ist/",
-   "img": "https://arabcenterdc.org/wp-content/uploads/2018/10/UN-Building-NY-twt-1-768x384.png",
-   "tags": [
-    "#UnitedNations",
-    "#CatherinePollard",
-    "#WorldNews"
-   ],
-   "page": "khabar/2027-01-01-09-duniya-1.html"
-  },
-  {
-   "id": "2027-01-01-09-duniya-2",
-   "cat": "duniya",
-   "title_hi": "ईरान पर नए हमलों पर अभी फ़ैसला नहीं: ट्रंप; तेहरान बोला—युद्ध के लिए तैयार",
-   "title_en": "Trump says no decision yet on new Iran strikes; Tehran says ready for war",
-   "body_hi": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने गुरुवार को कहा कि ईरान पर नए बड़े हमले फिर शुरू करने पर अभी कोई फ़ैसला नहीं हुआ है। होर्मुज़ जलडमरूमध्य के आसपास तनाव के बीच यह बयान आया है।\n\nदूसरी ओर तेहरान ने कहा है कि वह युद्ध के लिए तैयार है। इस अनिश्चितता का असर तेल की कीमतों पर भी दिखा, जहाँ ब्रेंट कच्चा तेल 90 डॉलर प्रति बैरल के ऊपर पहुँच गया।",
-   "body_en": "US President Donald Trump said on Thursday that no decision had yet been made on resuming major strikes against Iran. The statement came amid tensions around the Strait of Hormuz.\n\nTehran, meanwhile, has said it is ready for war. The uncertainty also showed in oil prices, with Brent crude climbing above $90 a barrel.",
-   "source": "Ebru Digital",
-   "source_url": "https://ebru.co.ke/world-in-24-hours-1-january-2027/",
-   "img": "https://thecleanfeeds.com/wp-content/uploads/2026/10/trump_white_house_1200x628.webp",
+   "id": "2027-01-01-13-duniya-1",
+   "img": "https://cache.pardaphash.com/2025/04/Trump-tariffs-Canada-auto.jpg",
+   "source": "Firstpost",
+   "source_url": "https://www.firstpost.com/world/globe-at-a-glance-from-new-year-celebrations-to-trumps-tariff-hike-on-canada-14070276.html",
    "tags": [
     "#Trump",
-    "#Iran",
-    "#StraitOfHormuz",
+    "#Canada",
+    "#Tariff",
     "#WorldNews"
    ],
-   "page": "khabar/2027-01-01-09-duniya-2.html"
+   "title_en": "US raises tariff on Canadian cars from 25% to 35%",
+   "title_hi": "अमेरिका ने कनाडाई कारों पर टैरिफ़ 25% से बढ़ाकर 35% किया",
+   "page": "khabar/2027-01-01-13-duniya-1.html"
   },
   {
-   "id": "2027-01-01-09-duniya-3",
+   "body_en": "Pakistan's military has said that 23 soldiers were killed in fighting in Balochistan and Khyber Pakhtunkhwa. According to the military, 45 militants were also killed in the clashes.\n\nThe military gave this information on Thursday, December 31. Reports say 18 of the soldiers died in a quadcopter attack on a border post.",
+   "body_hi": "पाकिस्तान की सेना ने कहा है कि बलूचिस्तान और ख़ैबर पख़्तूनख़्वा में हुई लड़ाई में 23 सैनिक मारे गए। सेना के अनुसार इन झड़पों में 45 उग्रवादी भी मारे गए।\n\nसेना ने यह जानकारी गुरुवार, 31 दिसंबर को दी। रिपोर्ट के मुताबिक़ 18 सैनिकों की मौत सीमा चौकी पर क्वाडकॉप्टर हमले में हुई।",
    "cat": "duniya",
-   "title_hi": "नए साल के संदेश में शी जिनपिंग ने ताइवान से 'पुनर्मिलन' के समर्थन की अपील की",
-   "title_en": "Xi Jinping urges more people in Taiwan to back 'reunification' in New Year message",
-   "body_hi": "चीन के राष्ट्रपति शी जिनपिंग ने अपने नए साल के संदेश में ताइवान के ज़्यादा लोगों से बीजिंग जिसे 'पुनर्मिलन' कहता है, उसका समर्थन करने की अपील की है। यह संदेश गुरुवार को दिया गया।\n\nताइवान को लेकर चीन का यह रुख़ क्षेत्रीय राजनीति में फिर चर्चा का विषय बन गया है। नए साल के संबोधनों में हर नेता ने अपनी प्राथमिकताएँ सामने रखीं।",
-   "body_en": "China's President Xi Jinping used his New Year message on Thursday to call on more people in Taiwan to support what Beijing calls reunification.\n\nChina's stance on Taiwan has once again become a talking point in regional politics, as leaders used their New Year addresses to set out their priorities.",
-   "source": "Ebru Digital",
-   "source_url": "https://ebru.co.ke/world-in-24-hours-1-january-2027/",
-   "img": "https://www.dailyconservativeupdates.com/wp-content/uploads/2026/01/Xi-Jinping-930x620.jpg",
+   "id": "2027-01-01-13-duniya-2",
+   "img": "https://awaazpunjab.com/assets/balochistan-convoy-file.jpg",
+   "source": "Argus",
+   "source_url": "https://argus.yeomniverse.com/en/archive/2027-01-01/",
    "tags": [
-    "#XiJinping",
-    "#Taiwan",
-    "#China",
-    "#WorldNews"
+    "#Pakistan",
+    "#Balochistan",
+    "#WorldNews",
+    "#TaazaKhabar"
    ],
-   "page": "khabar/2027-01-01-09-duniya-3.html"
+   "title_en": "23 soldiers killed in clashes in Pakistan, army claims 45 militants killed",
+   "title_hi": "पाकिस्तान में झड़पों में 23 सैनिक मारे गए, सेना ने 45 उग्रवादियों के मारे जाने का दावा किया",
+   "page": "khabar/2027-01-01-13-duniya-2.html"
   },
   {
-   "id": "2027-01-01-09-khel-1",
-   "cat": "khel",
-   "title_hi": "LA ओलंपिक 2028 क्रिकेट के लिए भारत समेत 5 टीमों को सीधी क्वालिफ़िकेशन",
-   "title_en": "India among five teams to directly qualify for LA 2028 Olympic cricket",
-   "body_hi": "भारत, मेज़बान अमेरिका, ग्रेट ब्रिटेन, ऑस्ट्रेलिया और दक्षिण अफ्रीका ने 2028 लॉस एंजेलिस ओलंपिक के पुरुष क्रिकेट इवेंट के लिए सीधी क्वालिफ़िकेशन हासिल कर ली है। भारतीय महिला टीम ने भी अपनी जगह पक्की कर ली है, ICC ने गुरुवार को बताया।\n\nक्रिकेट T20 प्रारूप में खेला जाएगा और 128 साल के अंतराल के बाद ओलंपिक कार्यक्रम में लौटेगा। छठी और आख़िरी जगह का फ़ैसला बांग्लादेश में 5 से 13 फरवरी 2028 तक होने वाले क्वालिफ़ायर में होगा।",
-   "body_en": "India, hosts USA, Great Britain, Australia and South Africa have secured direct qualification for the men's cricket event at the 2028 Los Angeles Olympics, with the Indian women's team also securing a place, the ICC said on Thursday.\n\nCricket will be played in the T20 format and returns to the Olympic programme after a gap of 128 years. The sixth and final place will be decided at the qualifier in Bangladesh from February 5 to 13, 2028.",
-   "source": "Daily Excelsior",
-   "source_url": "https://www.dailyexcelsior.com/india-hosts-usa-among-5-teams-to-secure-direct-qualification-in-mens-cricket-event-at-la-olympics/",
-   "img": "https://gumlet.assettype.com/freepressjournal/2023-11/25fa039f-1b3a-4edf-9043-ea8b4ab0e815/F_SOMZXawAAdyjX__1_.jpg",
+   "body_en": "A blast took place at a New Year bonfire in northern France during celebrations. According to authorities, 23 people were injured in the incident.\n\nSix of the injured are said to be in serious condition. The incident happened on Thursday during New Year celebrations.",
+   "body_hi": "उत्तरी फ़्रांस में नए साल के जश्न के दौरान जलाए गए अलाव में धमाका हो गया। अधिकारियों के अनुसार इस हादसे में 23 लोग घायल हुए हैं।\n\nघायलों में छह की हालत गंभीर बताई गई है। यह घटना गुरुवार को नए साल के स्वागत के जश्न के दौरान हुई।",
+   "cat": "duniya",
+   "id": "2027-01-01-13-duniya-3",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Feu_de_joie.JPG",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
    "tags": [
-    "#Olympics2028",
+    "#France",
+    "#NewYear2027",
+    "#WorldNews",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Blast at New Year bonfire in France injures 23, six seriously",
+   "title_hi": "फ़्रांस में नए साल के अलाव में धमाका, 23 लोग घायल, 6 गंभीर",
+   "page": "khabar/2027-01-01-13-duniya-3.html"
+  },
+  {
+   "body_en": "The Zimbabwe cricket team has begun training at Eden Gardens in Kolkata. The three-match ODI series against India starts on January 3.\n\nLed by Sikandar Raza, Zimbabwe are touring India for a bilateral series for the first time since 2002. The remaining matches will be in Hyderabad on January 6 and Mumbai on January 9.",
+   "body_hi": "ज़िम्बाब्वे की क्रिकेट टीम ने कोलकाता के ईडन गार्डन्स में अभ्यास शुरू कर दिया है। भारत के खिलाफ़ तीन मैचों की ODI सीरीज़ 3 जनवरी से शुरू होगी।\n\nसिकंदर रज़ा की कप्तानी वाली ज़िम्बाब्वे टीम 2002 के बाद पहली बार द्विपक्षीय सीरीज़ के लिए भारत दौरे पर आई है। बाकी मैच 6 जनवरी को हैदराबाद और 9 जनवरी को मुंबई में होंगे।",
+   "cat": "khel",
+   "id": "2027-01-01-13-khel-1",
+   "img": "https://images.tv9kannada.com/wp-content/uploads/2026/12/zimbabwe-team.jpg?w=420&ar=16:9&q=51",
+   "source": "myKhel",
+   "source_url": "https://www.mykhel.com/news/sports-bulletin-january-1-imran-khans-bat-fetches-rs-6-1-crore-kane-williamson-knighted-india-qu-463599.html",
+   "tags": [
+    "#INDvsZIM",
     "#Cricket",
-    "#TeamIndia",
+    "#EdenGardens",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2027-01-01-09-khel-1.html"
+   "title_en": "Zimbabwe train at Eden Gardens ahead of ODI series against India from January 3",
+   "title_hi": "ज़िम्बाब्वे टीम ईडन गार्डन्स में अभ्यास में जुटी, भारत से ODI सीरीज़ 3 जनवरी से",
+   "page": "khabar/2027-01-01-13-khel-1.html"
   },
   {
-   "id": "2027-01-01-09-khel-2",
+   "body_en": "Former New Zealand captain Kane Williamson has been knighted. He received the honour in the country's 2027 New Year Honours.\n\nWilliamson was given the title for his outstanding contribution to cricket. It was among the major sports stories on the first day of the new year.",
+   "body_hi": "न्यूज़ीलैंड के पूर्व कप्तान केन विलियमसन को नाइटहुड का सम्मान दिया गया है। यह सम्मान उन्हें देश के 2027 के नए साल के सम्मानों में मिला।\n\nविलियमसन को यह ख़िताब क्रिकेट में उनके उत्कृष्ट योगदान के लिए दिया गया है। नए साल के पहले दिन खेल जगत में यह बड़ी ख़बर रही।",
    "cat": "khel",
-   "title_hi": "अंतरराष्ट्रीय थ्रोबॉल कप 2026: भारत ने पुरुष और महिला, दोनों खिताब जीते",
-   "title_en": "India win both men's and women's titles at International Throwball Cup 2026",
-   "body_hi": "अरुणाचल प्रदेश में हुए अंतरराष्ट्रीय थ्रोबॉल कप 2026 में भारत ने पुरुष और महिला, दोनों वर्गों में खिताब अपने नाम किए। मेज़बान टीम का यह दोहरा प्रदर्शन टूर्नामेंट की सबसे बड़ी कहानी रहा।\n\nदोनों टीमें पूरे टूर्नामेंट में विजेता बनकर उभरीं। यह जीत भारतीय थ्रोबॉल के लिए नए साल की शानदार शुरुआत मानी जा रही है।",
-   "body_en": "India emerged victorious in both the men's and women's categories at the International Throwball Cup 2026 in Arunachal Pradesh. The host teams' double triumph was the biggest story of the tournament.\n\nBoth sides finished as champions, giving Indian throwball a strong start to the new year.",
-   "source": "The Times of India Education Times",
-   "source_url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
-   "img": "https://xklsv.com/assets/uploads/articles/3371665_089d8804-8bdd-479e-bda7-3ad2802a1533.jpg",
+   "id": "2027-01-01-13-khel-2",
+   "img": "https://images.mykhel.com/img/2027/01/kane-williamson-new-zealand-51581798774740.jpg",
+   "source": "myKhel",
+   "source_url": "https://www.mykhel.com/news/sports-bulletin-january-1-imran-khans-bat-fetches-rs-6-1-crore-kane-williamson-knighted-india-qu-463599.html",
    "tags": [
-    "#Throwball",
-    "#IndiaWins",
-    "#ArunachalPradesh",
+    "#KaneWilliamson",
+    "#NewZealand",
+    "#Cricket",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2027-01-01-09-khel-2.html"
+   "title_en": "Kane Williamson knighted for services to cricket",
+   "title_hi": "केन विलियमसन को नाइटहुड सम्मान, क्रिकेट में योगदान के लिए मिला ख़िताब",
+   "page": "khabar/2027-01-01-13-khel-2.html"
   },
   {
-   "id": "2027-01-01-09-vyapar-1",
+   "body_en": "According to new data from the Ministry of Statistics and Programme Implementation, the Narendra Modi government's first term (2014 to 2019) saw the lowest average growth rate. India's GDP grew by an average of 5.7 per cent during this period.\n\nThe data show this was the lowest average growth over a five-year term since 1999. The figures came out on New Year's Day.",
+   "body_hi": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय के नए आँकड़ों के अनुसार नरेंद्र मोदी सरकार के पहले कार्यकाल (2014 से 2019) में औसत वृद्धि दर सबसे कम रही। इस अवधि में भारत की GDP औसतन 5.7 प्रतिशत बढ़ी।\n\nआँकड़ों के मुताबिक़ 1999 के बाद किसी पाँच साल के कार्यकाल में यह सबसे कम औसत वृद्धि है। यह जानकारी नए साल के दिन सामने आई।",
    "cat": "vyapar",
-   "title_hi": "2027 के पहले दिन शेयर बाज़ार कमज़ोर खुलने के संकेत, ब्रेंट तेल 90 डॉलर के पार",
-   "title_en": "Shares set for weak start to 2027 as Brent oil tops $90",
-   "body_hi": "2027 के पहले कारोबारी दिन भारतीय शेयर बाज़ार के कमज़ोर खुलने के संकेत हैं, क्योंकि तेल की कीमतें 90 डॉलर प्रति बैरल के ऊपर पहुँच गई हैं। ब्रेंट कच्चा तेल 7 प्रतिशत बढ़कर 90.2 डॉलर प्रति बैरल पर पहुँचा।\n\nनिफ़्टी और सेंसेक्स ने 2026 का अंत 11 साल में पहली वार्षिक गिरावट के साथ किया था — निफ़्टी 3.1 प्रतिशत और सेंसेक्स 3.5 प्रतिशत नीचे रहा। गुरुवार को निफ़्टी 25,309.90 पर बंद हुआ था, जबकि GIFT निफ़्टी सुबह 25,211 अंक पर था।",
-   "body_en": "Indian shares are likely to open lower on the first trading day of 2027 as oil prices surged above $90 a barrel. Brent crude climbed 7% to $90.2 a barrel.\n\nThe Nifty and Sensex ended 2026 with their first annual loss in 11 years, dropping 3.1% and 3.5% respectively. The Nifty closed at 25,309.90 on Thursday, while GIFT Nifty traded at 25,211 points in the morning.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
-   "img": "https://pradesh24news.in/wp-content/uploads/2026/11/BSE_building_at_Dalal_Street-2048x1365.jpg",
-   "tags": [
-    "#Sensex",
-    "#Nifty",
-    "#CrudeOil",
-    "#TaazaKhabar"
-   ],
-   "page": "khabar/2027-01-01-09-vyapar-1.html"
-  },
-  {
-   "id": "2027-01-01-09-vyapar-2",
-   "cat": "vyapar",
-   "title_hi": "अमेरिका ने परिष्कृत ताँबे पर भी लगाया टैरिफ़: आज से 15%, 2028 से 30%",
-   "title_en": "US widens tariffs to refined copper: 15% from today, 30% from 2028",
-   "body_hi": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने परिष्कृत ताँबे को भी उन धातुओं में शामिल कर दिया है जिन पर सेक्शन 232 के तहत आयात टैरिफ़ लगेगा। राष्ट्रपति की घोषणा के अनुसार अमेरिका में परिष्कृत ताँबे के सभी आयात पर 1 जनवरी 2027 से 15 प्रतिशत टैरिफ़ लगेगा।\n\nयह दर 1 जनवरी 2028 से बढ़कर 30 प्रतिशत हो जाएगी। विशेषज्ञों का कहना है कि इस कदम से भारतीय निर्यात पर असर नहीं पड़ेगा।",
-   "body_en": "US President Donald Trump has included refined copper among the metals that will face an import tariff under Section 232 of the Trade Expansion Act. Under his proclamation, all imports of refined copper products into the US will face a 15% tariff from January 1, 2027.\n\nThe rate will rise to 30% from January 1, 2028. Experts say Indian exports will not be hit by the move.",
+   "id": "2027-01-01-13-vyapar-1",
+   "img": "https://kryptomagazin.cz/cdn-cgi/image/width=768,height=525,fit=crop,quality=80,format=auto,onerror=redirect,metadata=none/wp-content/uploads/2025/12/India_GDP_Annual_Growth_Rate.png",
    "source": "The Hindu",
    "source_url": "https://www.thehindu.com/news/morning-digest-january-1-2027/article71877875.ece",
-   "img": "https://internationalcopper.org/wp-content/uploads/2021/08/Blog-pipes-1-1024x521.jpg",
    "tags": [
-    "#Copper",
-    "#USTariff",
-    "#Trade",
+    "#GDP",
+    "#IndianEconomy",
+    "#Growth",
     "#TaazaKhabar"
    ],
-   "page": "khabar/2027-01-01-09-vyapar-2.html"
+   "title_en": "New government data: average growth in Modi government's first term 5.7%, lowest since 1999",
+   "title_hi": "नए सरकारी आँकड़े: मोदी सरकार के पहले कार्यकाल में औसत वृद्धि 5.7%, 1999 के बाद सबसे कम",
+   "page": "khabar/2027-01-01-13-vyapar-1.html"
+  },
+  {
+   "body_en": "The Reserve Bank of India (RBI) has raised the aggregate Ways and Means Advances limit for states and Union Territories. The limit has been increased from Rs 61,008 crore to Rs 67,839 crore.\n\nThis short-term credit facility helps bridge temporary gaps between receipts and payments. The revised limit takes effect from today.",
+   "body_hi": "भारतीय रिज़र्व बैंक (RBI) ने राज्यों और केंद्र शासित प्रदेशों के लिए कुल अर्थोपाय अग्रिम (Ways and Means Advances) सीमा बढ़ा दी है। यह सीमा ₹61,008 करोड़ से बढ़ाकर ₹67,839 करोड़ कर दी गई है।\n\nयह अल्पकालिक ऋण सुविधा राज्यों को प्राप्तियों और भुगतानों के बीच के अस्थायी अंतर को पूरा करने में मदद करती है। संशोधित सीमा आज से लागू हो गई है।",
+   "cat": "vyapar",
+   "id": "2027-01-01-13-vyapar-2",
+   "img": "https://thinkbengal.com/wp-content/uploads/2026/11/rbi-gdp-1280x720-1.jpg",
+   "source": "Saachi Baat",
+   "source_url": "https://saachibaat.com/politics/todays-top-news-01-january-2027/",
+   "tags": [
+    "#RBI",
+    "#Economy",
+    "#States",
+    "#TaazaKhabar"
+   ],
+   "title_en": "RBI raises Ways and Means Advances limit for states to Rs 67,839 crore",
+   "title_hi": "RBI ने राज्यों के लिए अर्थोपाय अग्रिम सीमा बढ़ाकर ₹67,839 करोड़ की",
+   "page": "khabar/2027-01-01-13-vyapar-2.html"
   }
  ]
 }
