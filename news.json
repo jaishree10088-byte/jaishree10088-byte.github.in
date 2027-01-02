@@ -1,168 +1,186 @@
 {
- "edition": "शनिवार, 2 जनवरी 2027 — दोपहर 1 बजे",
- "updated_at": "2027-01-02T13:00:00+05:30",
+ "edition": "शनिवार, 2 जनवरी 2027 — शाम 5 बजे",
+ "updated_at": "2027-01-02T17:00:00+05:30",
  "stories": [
   {
-   "body_en": "Prime Minister Narendra Modi will chair a meeting of the Cabinet Committee on Security amid the escalating conflict in West Asia. The meeting will review the situation in the region and its ramifications for India and Indians living there.\n\nThe Indian Embassy in Tel Aviv has issued an advisory for Indian nationals. Airspace restrictions have forced Air India to reroute its inbound and outbound flights, with delays, reroutes and cancellations affecting international services.",
-   "body_hi": "पश्चिम एशिया में बढ़ते संघर्ष के बीच प्रधानमंत्री नरेंद्र मोदी सुरक्षा मामलों की कैबिनेट समिति की बैठक की अध्यक्षता करेंगे। बैठक में क्षेत्र की स्थिति और भारत तथा वहाँ रह रहे भारतीयों पर पड़ने वाले असर की समीक्षा की जाएगी।\n\nइसराइल में भारतीय दूतावास ने भारतीय नागरिकों के लिए सलाह जारी की है। हवाई क्षेत्र पर लगी पाबंदियों की वजह से एयर इंडिया की आने-जाने वाली उड़ानों का रास्ता बदला गया है और अंतरराष्ट्रीय उड़ानों में देरी, रास्ता बदलने या रद्द होने की स्थिति बनी हुई है।",
+   "body_en": "An Indian national was killed and 12 people were injured after debris from an air-defence interception fell on a building in Dubai's Nad Al Sheba area, the Dubai Media Office said on Saturday. The injured included Indian, Nepalese and Pakistani nationals.\n\nThe Indian Embassy in Abu Dhabi and the Consulate General in Dubai said they are closely monitoring the situation. The UAE emergency authority had urged people to stay in safe places, and some flights at Dubai airports were delayed or cancelled.",
+   "body_hi": "दुबई के नद अल शेबा इलाके में हवा में रोकी गई मिसाइल का मलबा एक इमारत पर गिरने से एक भारतीय नागरिक की मौत हो गई और 12 लोग घायल हुए। दुबई मीडिया कार्यालय ने शनिवार को यह जानकारी दी; घायलों में भारतीय, नेपाली और पाकिस्तानी नागरिक शामिल बताए गए हैं।\n\nअबू धाबी स्थित भारतीय दूतावास और दुबई में भारतीय वाणिज्य दूतावास हालात पर नजर रखे हुए हैं। यूएई के आपात प्रबंधन प्राधिकरण ने लोगों को सुरक्षित स्थानों पर रहने की सलाह दी थी, जबकि दुबई के हवाई अड्डों पर कुछ उड़ानें देर से चलीं या रद्द हुईं।",
    "cat": "bharat",
-   "id": "2027-01-02-13-bharat-1",
-   "img": "https://th-i.thgim.com/public/incoming/2utgnh/article71882842.ece/alternates/LANDSCAPE_1200/AFP_E3TW6WF.jpg",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+   "id": "2027-01-02-17-bharat-1",
+   "img": "https://th-i.thgim.com/public/incoming/iql54q/article71882885.ece/alternates/LANDSCAPE_1200/2026-12-09T041613Z_1659441380_RC2F5KAS0OIY_RTRMADP_3_AVIATION-CONFLICT.JPG",
+   "source": "Gulf News",
+   "source_url": "https://gulfnews.com/uae/dubai/dubai-incident-one-indian-killed-12-injured-including-indian-nepalese-and-pakistani-nationals-1.500803251",
    "tags": [
-    "#PMModi",
+    "#Dubai",
+    "#IndianDiaspora",
     "#WestAsia",
-    "#CCS",
     "#TaazaKhabar"
    ],
-   "title_en": "PM Modi to chair security committee meeting on West Asia crisis, advisory issued for Indians",
-   "title_hi": "पश्चिम एशिया संकट पर पीएम मोदी करेंगे सुरक्षा समिति की बैठक, भारतीयों के लिए सलाह जारी",
-   "page": "khabar/2027-01-02-13-bharat-1.html"
+   "title_en": "Indian national killed, 12 injured as interception debris falls in Dubai",
+   "title_hi": "दुबई में मिसाइल का मलबा गिरने से भारतीय नागरिक की मौत, 12 घायल",
+   "page": "khabar/2027-01-02-17-bharat-1.html"
   },
   {
-   "body_en": "The government has notified the Telecommunications (Television, Radio and Associated Services) Rules, 2026, bringing a unified and simplified framework for TV and radio broadcasting. Multiple guidelines issued under the old Indian Telegraph Act, 1885 now sit within the Telecommunications Act, 2023, and the traditional licence system gives way to an authorisation regime.\n\nThe rules cover TV channels, teleports, DTH, HITS, IPTV, TV news agencies, private radio and community radio. The authorisation period for TV news agencies rises from five to ten years, as does the renewal period for community radio. Applications through to approvals will run through an online portal, with a graded penalty framework for violations.",
-   "body_hi": "सरकार ने दूरसंचार (टेलीविज़न, रेडियो और संबद्ध सेवाएँ) नियम, 2026 अधिसूचित कर दिए हैं। इससे टीवी और रेडियो प्रसारण क्षेत्र के लिए एकीकृत और सरल ढांचा आया है। पुराने भारतीय तार अधिनियम, 1885 के तहत जारी कई दिशानिर्देश अब दूरसंचार अधिनियम, 2023 के दायरे में आ गए हैं और पारंपरिक लाइसेंस व्यवस्था की जगह अधिकृति (ऑथराइज़ेशन) व्यवस्था लेगी।\n\nनियम टीवी चैनल, टेलीपोर्ट, डीटीएच, एचआईटीएस, आईपीटीवी, टीवी समाचार एजेंसी, निजी रेडियो और सामुदायिक रेडियो को कवर करते हैं। टीवी समाचार एजेंसी की अवधि पाँच से बढ़कर दस साल और सामुदायिक रेडियो के नवीनीकरण की अवधि भी पाँच से दस साल कर दी गई है। आवेदन से लेकर मंज़ूरी तक की प्रक्रिया ऑनलाइन पोर्टल से होगी और उल्लंघन पर क्रमिक दंड का प्रावधान रखा गया है।",
+   "body_en": "The Delhi government has formed a high-level expert committee to study various aspects of implementing a Uniform Civil Code in the national capital. Retired Supreme Court judge Justice Ranjana Prakash Desai will chair the panel.\n\nRetired IAS officer Shatrughan Singh, Delhi University Vice-Chancellor Yogesh Singh and social worker Trilochan Singh are members, with Anand Kumar Tiwari as member secretary. The panel has about three months to submit its report; Chief Minister Rekha Gupta had said the UCC would be implemented in Delhi in 2027.",
+   "body_hi": "दिल्ली सरकार ने राजधानी में समान नागरिक संहिता (यूसीसी) लागू करने के विभिन्न पहलुओं का अध्ययन करने के लिए उच्चस्तरीय विशेषज्ञ समिति बनाई है। सेवानिवृत्त सुप्रीम कोर्ट न्यायाधीश जस्टिस रंजना प्रकाश देसाई समिति की अध्यक्ष होंगी।\n\nसमिति में सेवानिवृत्त आईएएस शत्रुघ्न सिंह, दिल्ली विश्वविद्यालय के कुलपति योगेश सिंह और समाजसेवी त्रिलोचन सिंह सदस्य हैं, जबकि आनंद कुमार तिवारी सदस्य सचिव होंगे। समिति को करीब तीन महीने में अपनी रिपोर्ट देने का समय दिया गया है; मुख्यमंत्री रेखा गुप्ता ने 2027 में दिल्ली में यूसीसी लागू करने की बात कही थी।",
    "cat": "bharat",
-   "id": "2027-01-02-13-bharat-2",
-   "img": "https://imgs.etvbharat.com/etvbharat/prod-images/21-11-2024/1200-675-22945736-26-22945736-1732161588225.jpg",
+   "id": "2027-01-02-17-bharat-2",
+   "img": "https://th-i.thgim.com/public/news/national/exo2cp/article25061952.ece/alternates/FREE_1200/JUSTICERANJANADESAI",
+   "source": "The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/delhi/delhi-govt-sets-up-expert-panel-to-examine-ucc/",
+   "tags": [
+    "#Delhi",
+    "#UCC",
+    "#UniformCivilCode",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Delhi forms expert panel on Uniform Civil Code, Justice Ranjana Desai to chair",
+   "title_hi": "दिल्ली में समान नागरिक संहिता पर विशेषज्ञ समिति बनी, जस्टिस रंजना देसाई करेंगी अध्यक्षता",
+   "page": "khabar/2027-01-02-17-bharat-2.html"
+  },
+  {
+   "body_en": "The 19th Pravasi Bharatiya Divas Convention will be held in Kolkata from January 7 to 9 in partnership with the West Bengal government, under the theme 'Return to Roots: Reigniting Diaspora Connect with Bharat'. Prime Minister Narendra Modi will inaugurate it on January 8, with Mauritius President Dharambeer Gokhool as chief guest.\n\nYouth Pravasi Bharatiya Divas will be held on January 7. President Droupadi Murmu will preside over the valedictory session on January 9 and confer the Pravasi Bharatiya Samman Awards 2027. A Virtual Girmitiya Study and Research Centre will also be inaugurated.",
+   "body_hi": "19वां प्रवासी भारतीय दिवस सम्मेलन 7 से 9 जनवरी तक कोलकाता में पश्चिम बंगाल सरकार के साथ मिलकर आयोजित होगा। इस बार का विषय है 'जड़ों की ओर वापसी: भारत से प्रवासी जुड़ाव को नया बल'। प्रधानमंत्री नरेंद्र मोदी 8 जनवरी को सम्मेलन का उद्घाटन करेंगे और मॉरीशस के राष्ट्रपति धरमबीर गोखूल मुख्य अतिथि होंगे।\n\n7 जनवरी को युवा प्रवासी भारतीय दिवस होगा। 9 जनवरी को राष्ट्रपति द्रौपदी मुर्मू समापन सत्र की अध्यक्षता करेंगी और प्रवासी भारतीय सम्मान पुरस्कार 2027 प्रदान करेंगी। उद्घाटन कार्यक्रम में वर्चुअल गिरमिटिया अध्ययन एवं अनुसंधान केंद्र का भी शुभारंभ होगा।",
+   "cat": "bharat",
+   "id": "2027-01-02-17-bharat-3",
+   "img": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTJiYzFhMjcwLTA2NzQtMTFmMi1hZGU5LTMxODg2YmY4ZTc3ZC5qcGc=",
    "source": "DD News",
-   "source_url": "https://ddnews.gov.in/en/centre-notifies-telecom-rules-2026-introduces-unified-regulatory-framework-for-tv-and-radio-broadcasting/",
+   "source_url": "https://ddnews.gov.in/en/19th-pravasi-bharatiya-divas-convention-to-be-held-in-kolkata-from-january-7-9-pm-modi-to-inaugurate-event/",
    "tags": [
-    "#TelecomRules",
-    "#Broadcasting",
-    "#TVRadio",
+    "#PravasiBharatiyaDivas",
+    "#Kolkata",
+    "#IndianDiaspora",
     "#TaazaKhabar"
    ],
-   "title_en": "New TV-radio rules notified: authorisation replaces licence, process goes online",
-   "title_hi": "टीवी-रेडियो के नए नियम लागू: लाइसेंस की जगह अब 'अधिकृति', प्रक्रिया ऑनलाइन",
-   "page": "khabar/2027-01-02-13-bharat-2.html"
+   "title_en": "Pravasi Bharatiya Divas in Kolkata from January 7 to 9, PM Modi to inaugurate on January 8",
+   "title_hi": "कोलकाता में 7 से 9 जनवरी तक प्रवासी भारतीय दिवस, पीएम मोदी 8 जनवरी को करेंगे उद्घाटन",
+   "page": "khabar/2027-01-02-17-bharat-3.html"
   },
   {
-   "body_en": "The National Anti-Doping (Amendment) Bill, 2026 has received President Droupadi Murmu's assent and become law, with the assent dated December 31, 2026. Trafficking, selling, supplying or administering prohibited substances for doping can now draw up to five years in prison and a fine of up to Rs 2 lakh.\n\nWhere minors, commercial activity or organised crime syndicates are involved, punishment can rise to ten years in prison and a fine of up to Rs 5 lakh. Advertising or promoting prohibited substances can attract up to a year in jail. The Bill cleared the Rajya Sabha on December 23 and the Lok Sabha on December 29; the Act takes effect on a date the Centre notifies.",
-   "body_hi": "राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक, 2026 को राष्ट्रपति द्रौपदी मुर्मु की मंज़ूरी मिल गई है और यह कानून बन गया है। मंज़ूरी 31 दिसंबर 2026 को मिली। नए प्रावधानों में प्रतिबंधित पदार्थों की तस्करी, बिक्री, आपूर्ति या खिलाने पर पाँच साल तक जेल और दो लाख रुपये तक जुर्माना हो सकता है।\n\nनाबालिग खिलाड़ियों से जुड़े मामलों, व्यावसायिक गतिविधि या संगठित गिरोह की स्थिति में सज़ा दस साल तक जेल और पाँच लाख रुपये तक जुर्माना हो सकती है। प्रतिबंधित पदार्थों के विज्ञापन या प्रचार पर एक साल तक जेल का प्रावधान भी है। विधेयक राज्यसभा से 23 दिसंबर और लोकसभा से 29 दिसंबर को पारित हुआ था; कानून केंद्र सरकार की अधिसूचना से तय तारीख से लागू होगा।",
-   "cat": "bharat",
-   "id": "2027-01-02-13-bharat-3",
-   "img": "https://ss-i.thgim.com/public/incoming/jr2zfg/article71878959.ece/alternates/LANDSCAPE_1200/iStock-157376651.jpg",
-   "source": "Sportstar",
-   "source_url": "https://sportstar.thehindu.com/other-sports/national-anti-doping-amendment-act-2027-president-droupadi-murmu-assent-sports-ministry-latest/article71878942.ece",
-   "tags": [
-    "#AntiDoping",
-    "#CleanSport",
-    "#PresidentMurmu",
-    "#TaazaKhabar"
-   ],
-   "title_en": "Jail now for supplying doping drugs as anti-doping amendment gets President's assent",
-   "title_hi": "डोपिंग दवा बेचने-खिलाने वालों पर अब जेल: राष्ट्रपति की मंज़ूरी से नया कानून बना",
-   "page": "khabar/2027-01-02-13-bharat-3.html"
-  },
-  {
-   "body_en": "Amid fresh US-Israeli strikes on Iran, state television reported that Saeed Jalili, Iran's former chief nuclear negotiator, was killed on Saturday. Israel's military said it struck hundreds of military targets, while Iran's Red Crescent said at least 27 of Iran's 31 provinces were targeted.\n\nIran's Revolutionary Guards announced a ban on oil tankers docking at terminals in the Gulf and the Gulf of Oman. In Dubai, debris from an air defence interception killed an Indian national and injured two people, and at least ten people were reported killed in strikes on Iraq's Popular Mobilisation Forces.",
-   "body_hi": "ईरान पर अमेरिका-इसराइल के नए हमलों के बीच सरकारी टीवी ने बताया कि ईरान के पूर्व मुख्य परमाणु वार्ताकार सईद जलीली शनिवार को हमलों में मारे गए। इसराइली सेना ने सैकड़ों सैन्य ठिकानों को निशाना बनाने की बात कही है, जबकि ईरानी रेड क्रिसेंट के अनुसार ईरान के 31 प्रांतों में से कम से कम 27 पर हमले हुए हैं।\n\nईरान के रिवोल्यूशनरी गार्ड्स ने खाड़ी और ओमान की खाड़ी के तेल टर्मिनलों पर टैंकरों के डॉक करने पर रोक का एलान किया है। दुबई में हवाई रक्षा से गिरे मलबे से एक भारतीय नागरिक की मौत और दो लोग घायल हुए, वहीं इराक में पॉपुलर मोबिलाइज़ेशन फोर्सेस पर हमलों में कम से कम दस लोगों के मारे जाने की खबर है।",
+   "body_en": "Security forces in Bangladesh opened fire on supporters of deposed Prime Minister Sheikh Hasina at Tungipara in Gopalganj district, leaving at least six people dead and 20 injured, officials and local media said. The violence took place late on Friday as supporters tried to protest against a crackdown following Hasina's failed bid to return from exile in India.\n\nA Gopalganj Medical College Hospital official said all the dead had bullet injuries. Gatherings have been banned in the area. Tension has risen since Hasina's failed return attempt late last month.",
+   "body_hi": "बांग्लादेश के गोपालगंज जिले के तुंगीपारा में सुरक्षा बलों की गोलीबारी में पूर्व प्रधानमंत्री शेख हसीना के कम से कम छह समर्थक मारे गए और 20 घायल हुए। अधिकारियों और स्थानीय मीडिया के मुताबिक हिंसा शुक्रवार देर रात हुई, जब समर्थक अपने खिलाफ चल रही कार्रवाई के विरोध में सड़क पर उतरने की कोशिश कर रहे थे।\n\nगोपालगंज मेडिकल कॉलेज अस्पताल के अधिकारी ने बताया कि सभी मृतकों को गोली लगी थी। इलाके में सभाओं पर रोक लगा दी गई है। हसीना पिछले महीने भारत में निर्वासन से लौटने की कोशिश में नाकाम रही थीं, जिसके बाद से तनाव बढ़ा हुआ है।",
    "cat": "duniya",
-   "id": "2027-01-02-13-duniya-1",
-   "img": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/pezeshkian.png",
-   "source": "The Daily Star",
-   "source_url": "https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586",
+   "id": "2027-01-02-17-duniya-1",
+   "img": "https://th-i.thgim.com/public/incoming/412l8r/article71882641.ece/alternates/LANDSCAPE_1200/AP12_28_2026_000519A.jpg",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
    "tags": [
-    "#Iran",
-    "#SaeedJalili",
-    "#WestAsia",
+    "#Bangladesh",
+    "#SheikhHasina",
+    "#Gopalganj",
     "#WorldNews"
    ],
-   "title_en": "Iran strikes widen: former nuclear negotiator Jalili killed, oil tanker docking ban announced",
-   "title_hi": "ईरान पर हमलों का असर बढ़ा: पूर्व परमाणु वार्ताकार जलीली की मौत, तेल टैंकरों पर रोक का एलान",
-   "page": "khabar/2027-01-02-13-duniya-1.html"
+   "title_en": "Six killed, 20 hurt as Bangladesh forces fire on Hasina supporters",
+   "title_hi": "बांग्लादेश में हसीना समर्थकों पर गोलीबारी, 6 की मौत और 20 घायल",
+   "page": "khabar/2027-01-02-17-duniya-1.html"
   },
   {
-   "body_en": "Greece enforced a nationwide ban on social media use by children under 15 from January 1, becoming the first European Union country to do so. The ban covers both new and existing accounts, with no exception even where parents consent.\n\nEligibility is set by birth year: children born in 2012 can already use the platforms, while those born in 2013 must wait until January 2028. Private messaging services stay outside the ban and there are no fines for children or parents. Meta and TikTok have told Greek authorities they will begin deactivating underage accounts in early January and aim to finish by the end of February.",
-   "body_hi": "ग्रीस में 1 जनवरी से 15 साल से कम उम्र के बच्चों के लिए सोशल मीडिया पर देशव्यापी रोक लागू हो गई है। ऐसा करने वाला ग्रीस यूरोपीय संघ का पहला देश बन गया है। यह रोक नए खातों के साथ-साथ पहले से बने खातों पर भी लागू है और माता-पिता की सहमति होने पर भी छूट नहीं है।\n\nउम्र जन्म के साल से तय होगी — 2012 में जन्मे बच्चे प्लेटफॉर्म इस्तेमाल कर सकते हैं, जबकि 2013 में जन्मे बच्चों को जनवरी 2028 तक इंतज़ार करना होगा। निजी मैसेजिंग सेवाएँ रोक से बाहर हैं और बच्चों या माता-पिता पर कोई जुर्माना नहीं है। मेटा और टिकटॉक ने जनवरी की शुरुआत से कम उम्र के खाते बंद करना शुरू कर फरवरी के अंत तक पूरा करने की बात कही है।",
+   "body_en": "A military airstrike in Colombia's northern La Guajira department killed about 29 members of an armed drug-trafficking group, President Abelardo de la Espriella said on Friday, citing a preliminary assessment.\n\nThe group is estimated to have around 850 members and operates in three departments in northern Colombia. In a separate incident, an explosives-laden truck exploded outside a military base in northeastern Colombia, killing two civilians in an attack blamed on ELN guerrillas.",
+   "body_hi": "उत्तरी कोलंबिया के ला गुआहिरा इलाके में सेना के हवाई हमले में नशीले पदार्थों की तस्करी से जुड़े सशस्त्र समूह के करीब 29 सदस्य मारे गए। राष्ट्रपति आबेलार्दो दे ला एस्प्रिएला ने शुक्रवार को यह जानकारी देते हुए कहा कि यह शुरुआती आकलन है।\n\nयह समूह करीब 850 सदस्यों का बताया जाता है और उत्तरी कोलंबिया के तीन इलाकों में सक्रिय है। अलग घटना में पूर्वोत्तर कोलंबिया में सैन्य अड्डे के बाहर विस्फोटक से भरे ट्रक के धमाके में दो नागरिकों की मौत हुई, जिसका आरोप ईएलएन छापामारों पर लगाया गया है।",
    "cat": "duniya",
-   "id": "2027-01-02-13-duniya-2",
-   "img": "https://image.hurimg.com/i/hurriyet/75/200x200/6b3892ce1c2d572c1e29ef0a.jpg",
-   "source": "Hurriyet Daily News",
-   "source_url": "https://www.hurriyetdailynews.com/greece-becomes-first-eu-country-to-enforce-social-media-ban-for-under-15s-231297",
+   "id": "2027-01-02-17-duniya-2",
+   "img": "https://static.bangkokpost.com/media/content/20270102/c1_6361101_700.jpg",
+   "source": "Bangkok Post",
+   "source_url": "https://www.bangkokpost.com/world/3380580/colombian-military-kills-29-in-strike-on-drug-traffickers",
    "tags": [
-    "#Greece",
-    "#SocialMediaBan",
-    "#ChildrenSafety",
+    "#Colombia",
+    "#LaGuajira",
+    "#Airstrike",
     "#WorldNews"
    ],
-   "title_en": "Greece becomes first EU country to ban social media for children under 15",
-   "title_hi": "ग्रीस बना EU का पहला देश जहाँ 15 साल से कम उम्र के बच्चों के लिए सोशल मीडिया बंद",
-   "page": "khabar/2027-01-02-13-duniya-2.html"
+   "title_en": "Colombia military airstrike kills about 29 members of drug trafficking group",
+   "title_hi": "कोलंबिया में सेना के हवाई हमले में नशीले पदार्थों के गिरोह के करीब 29 सदस्य मारे गए",
+   "page": "khabar/2027-01-02-17-duniya-2.html"
   },
   {
-   "body_en": "Storm Eric swept into France with strong winds, heavy rain and snow, leaving at least three people injured, two of them seriously, and more than 550,000 households without electricity, officials said. About 40 roads were flooded or blocked by fallen trees, poles and cables.\n\nRail services faced speed restrictions and cancellations across the country. The weather service kept 25 areas under orange alerts for gusts expected to exceed 100 kilometres per hour, and the Oisans area in the eastern French Alps braced for 50 to 60 centimetres of snow by Saturday evening.",
-   "body_hi": "तूफान एरिक ने फ्रांस में तेज़ हवाओं, भारी बारिश और बर्फबारी के साथ तबाही मचाई है। अधिकारियों के अनुसार कम से कम तीन लोग घायल हुए हैं, जिनमें दो की हालत गंभीर है, और 5,50,000 से ज़्यादा घरों की बिजली गुल हो गई है। करीब 40 सड़कें बाढ़ या गिरे पेड़ों, खंभों और तारों की वजह से बंद हुईं।\n\nरेल सेवाएँ देश भर में गति-पाबंदियों और रद्दीकरण से प्रभावित हुईं। मौसम विभाग ने 100 किलोमीटर प्रति घंटा से तेज़ झोंकों की चेतावनी के साथ 25 इलाकों में ऑरेंज अलर्ट रखा है। पूर्वी आल्प्स के ओइसां क्षेत्र में शनिवार शाम तक 50 से 60 सेंटीमीटर बर्फ गिरने की आशंका जताई गई है।",
+   "body_en": "Nurseries, public and private schools and higher education institutions across the UAE will switch to distance learning from Monday, January 4, the education ministries announced. The arrangement covers students, teaching and administrative staff and will be reviewed weekly.\n\nDubai Holding has also temporarily closed Global Village, Dubai Parks and Resorts and Wild Wadi Water Park from Saturday until further notice, amid rising regional tension.",
+   "body_hi": "संयुक्त अरब अमीरात में 4 जनवरी, सोमवार से नर्सरी, सरकारी व निजी स्कूलों और उच्च शिक्षा संस्थानों में पढ़ाई ऑनलाइन होगी। शिक्षा मंत्रालय और उच्च शिक्षा मंत्रालय ने कहा कि यह व्यवस्था छात्रों, शिक्षकों और प्रशासनिक कर्मचारियों सभी पर लागू होगी और हर हफ्ते हालात की समीक्षा होगी।\n\nइसी बीच दुबई होल्डिंग ने ग्लोबल विलेज, दुबई पार्क्स एंड रिसॉर्ट्स और वाइल्ड वाडी वाटर पार्क को शनिवार से अगले आदेश तक अस्थायी रूप से बंद करने की घोषणा की है। यह कदम इलाके में बढ़े तनाव के बीच उठाया गया है।",
    "cat": "duniya",
-   "id": "2027-01-02-13-duniya-3",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3848c5a625-1798850757.jpg?resize=1920%2C1440",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
+   "id": "2027-01-02-17-duniya-3",
+   "img": "https://www.gulftoday.ae/gulftoday/uploads/images/2027/01/02/1138419.webp",
+   "source": "Gulf News",
+   "source_url": "https://gulfnews.com/uae/education/uae-announces-distance-learning-from-january-4-for-schools-universities-1.500803417",
    "tags": [
-    "#StormEric",
-    "#France",
-    "#Weather",
+    "#UAE",
+    "#Dubai",
+    "#OnlineClasses",
     "#WorldNews"
    ],
-   "title_en": "Storm Eric batters France: 550,000 homes without power, rail services badly hit",
-   "title_hi": "फ्रांस में तूफान एरिक का कहर: 5.5 लाख घरों की बिजली गुल, रेल सेवा बुरी तरह प्रभावित",
-   "page": "khabar/2027-01-02-13-duniya-3.html"
+   "title_en": "UAE schools and universities go online from January 4, Global Village temporarily shut",
+   "title_hi": "यूएई में 4 जनवरी से स्कूल-कॉलेज ऑनलाइन, ग्लोबल विलेज अस्थायी रूप से बंद",
+   "page": "khabar/2027-01-02-17-duniya-3.html"
   },
   {
-   "body_en": "The Union Sports Ministry has called a meeting with all IPL franchise representatives in New Delhi on January 13, a significant administrative development for Indian sport at the start of the year.\n\nSeparately, the ministry has suspended the Boxing Federation of India (BFI) and the Indian Golf Union (IGU), citing serious governance-related shortcomings and non-compliance with the National Sports Governance Act, 2025.",
-   "body_hi": "केंद्रीय खेल मंत्रालय ने 13 जनवरी को नई दिल्ली में सभी IPL फ्रेंचाइज़ी प्रतिनिधियों की बैठक बुलाई है। यह बैठक भारतीय खेलों में एक बड़ा प्रशासनिक कदम मानी जा रही है और इसमें लीग से जुड़े मुद्दों पर चर्चा होगी।\n\nइसी बीच खेल मंत्रालय ने भारतीय मुक्केबाज़ी महासंघ (BFI) और भारतीय गोल्फ संघ (IGU) को निलंबित कर दिया है। मंत्रालय ने दोनों संगठनों में शासन संबंधी गंभीर कमियों और राष्ट्रीय खेल शासन अधिनियम, 2025 का पालन न होने का हवाला दिया है।",
+   "body_en": "Yashasvi Jaiswal smashed 117 off 71 balls with nine sixes and ten fours as Mumbai beat Uttar Pradesh by six wickets in Vizianagaram on Saturday to enter the Vijay Hazare Trophy semifinals, chasing down 327.\n\nDivyaansh Saxena scored 67 and skipper Sarfaraz Khan 66, while Musheer Khan stayed unbeaten on 45. Jaiswal finished the tournament with 781 runs including five centuries and will now join the national team camp.",
+   "body_hi": "यशस्वी जायसवाल ने 71 गेंदों में नौ छक्कों और दस चौकों के साथ 117 रन बनाकर मुंबई को विजय हजारे ट्रॉफी के सेमीफाइनल में पहुंचा दिया। शनिवार को विजयनगरम में मुंबई ने उत्तर प्रदेश के 327 रन के लक्ष्य को छह विकेट से हासिल किया।\n\nदिव्यांश सक्सेना ने 67 और कप्तान सरफराज खान ने 66 रन बनाए, जबकि मुशीर खान 45 रन बनाकर नाबाद रहे। जायसवाल ने इस टूर्नामेंट में कुल 781 रन बनाए, जिसमें पांच शतक शामिल हैं; अब वह राष्ट्रीय टीम के शिविर से जुड़ेंगे।",
    "cat": "khel",
-   "id": "2027-01-02-13-khel-1",
-   "img": "https://images.mykhel.com/img/2027/01/ipl-trophy-2024-53761798858937.jpg",
+   "id": "2027-01-02-17-khel-1",
+   "img": "https://im.rediff.com/cricket/2026/dec/21jaiswal1.jpg?w=830&h=1000",
+   "source": "The Week",
+   "source_url": "https://www.theweek.in/wire-updates/sports/2027/01/02/yashasvi-jaiswal-s-rapid-117-powers-mumbai-into-vijay-hazare-semifinal.amp.html",
+   "tags": [
+    "#YashasviJaiswal",
+    "#VijayHazareTrophy",
+    "#MumbaiCricket",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Yashasvi Jaiswal's rapid 117 powers Mumbai into Vijay Hazare semifinal",
+   "title_hi": "यशस्वी जायसवाल के तूफानी 117 रन, मुंबई विजय हजारे ट्रॉफी के सेमीफाइनल में",
+   "page": "khabar/2027-01-02-17-khel-1.html"
+  },
+  {
+   "body_en": "The Cricket Association of Bengal has planned a special felicitation for Rohit Sharma at Eden Gardens during India's first ODI against Zimbabwe on January 3, which will be Rohit's 300th ODI.\n\nThe occasion is special as Eden Gardens is also the ground of Rohit's world-record 264 in ODI cricket. The three-match ODI series between India and Zimbabwe begins in Kolkata.",
+   "body_hi": "क्रिकेट एसोसिएशन ऑफ बंगाल ने ईडन गार्डन्स में रोहित शर्मा के लिए विशेष सम्मान समारोह की योजना बनाई है। यह सम्मान 3 जनवरी को जिम्बाब्वे के खिलाफ पहले वनडे के दौरान होगा, जो रोहित का 300वां वनडे होगा।\n\nइसी मैदान पर रोहित ने वनडे में विश्व रिकॉर्ड 264 रन की पारी खेली थी, इसलिए यह मौका खास माना जा रहा है। भारत और जिम्बाब्वे के बीच तीन वनडे की श्रृंखला कोलकाता से शुरू होगी।",
+   "cat": "khel",
+   "id": "2027-01-02-17-khel-2",
+   "img": "https://artifex.news/wp-content/uploads/2023/09/0c8st1fg_rohit-sharma-bcci_625x300_01_September_23.jpg",
    "source": "MyKhel",
    "source_url": "https://www.mykhel.com/news/sports-bulletin-january-2-ipl-owners-to-meet-sports-ministry-rohit-set-for-eden-tribute-463669.html",
    "tags": [
-    "#IPL",
-    "#SportsMinistry",
-    "#IndianSports",
-    "#TaazaKhabar"
-   ],
-   "title_en": "IPL team owners to meet Sports Ministry on January 13; boxing and golf bodies suspended",
-   "title_hi": "13 जनवरी को खेल मंत्रालय से मिलेंगे IPL टीम मालिक, मुक्केबाज़ी व गोल्फ संघ निलंबित",
-   "page": "khabar/2027-01-02-13-khel-1.html"
-  },
-  {
-   "body_en": "India take on Zimbabwe in the first ODI of the three-match series at Eden Gardens on Sunday, led by Shreyas Iyer. Regular captain Shubman Gill and wicketkeeper-batter KL Rahul have been rested, Ishan Kishan is vice-captain, and Rohit Sharma and Virat Kohli add experience at the top of the order.\n\nZimbabwe are on their first bilateral ODI tour of India in nearly 25 years. Sikandar Raza leads the side with regular skipper Richard Ngarava recovering from a lower-back injury. The match begins at 2 pm IST, with both teams treating the series as part of their 2027 World Cup preparations.",
-   "body_hi": "भारत रविवार को ईडन गार्डन्स में ज़िम्बाब्वे के खिलाफ तीन मैचों की वनडे सीरीज़ का पहला मुकाबला खेलेगा। श्रेयस अय्यर टीम की कप्तानी करेंगे, जबकि नियमित कप्तान शुभमन गिल और विकेटकीपर-बल्लेबाज़ केएल राहुल को आराम दिया गया है। ईशान किशन उप-कप्तान होंगे और रोहित शर्मा व विराट कोहली टीम को अनुभव देंगे।\n\nज़िम्बाब्वे करीब 25 साल में पहली बार भारत के द्विपक्षीय वनडे दौरे पर आया है। नियमित कप्तान रिचर्ड नगारावा पीठ की चोट से उबर रहे हैं, इसलिए सिकंदर रज़ा टीम की कमान संभालेंगे। मैच दोपहर 2 बजे शुरू होगा और दोनों टीमें इसे 2027 विश्व कप की तैयारी के तौर पर देख रही हैं।",
-   "cat": "khel",
-   "id": "2027-01-02-13-khel-2",
-   "img": "https://media.telanganatoday.com/wp-content/uploads/2027/01/india-takes-on-zimbabwe-in-first-odi-as-both-sides-assess-2027-world-cup-combina-abda84f4-57a4e205.jpg",
-   "source": "Telangana Today",
-   "source_url": "https://telanganatoday.com/india-takes-on-zimbabwe-in-first-odi-as-both-sides-assess-2027-world-cup-combinations",
-   "tags": [
-    "#INDvsZIM",
-    "#TeamIndia",
+    "#RohitSharma",
     "#EdenGardens",
+    "#INDvsZIM",
     "#TaazaKhabar"
    ],
-   "title_en": "India face Zimbabwe in first ODI at Eden Gardens tomorrow under Shreyas Iyer",
-   "title_hi": "कल ईडन गार्डन्स में भारत-ज़िम्बाब्वे पहला वनडे, अय्यर की कप्तानी में उतरेगी टीम इंडिया",
-   "page": "khabar/2027-01-02-13-khel-2.html"
+   "title_en": "Eden Gardens to honour Rohit Sharma ahead of his 300th ODI",
+   "title_hi": "ईडन गार्डन्स में रोहित शर्मा के 300वें वनडे पर विशेष सम्मान की तैयारी",
+   "page": "khabar/2027-01-02-17-khel-2.html"
   },
   {
-   "body_en": "Indian equities ended the final week of the year almost exactly where they started. The Nifty 50 slipped just 4.90 points, or 0.02 per cent, to close at 25,275.50, while the Sensex eased 24.65 points to 82,154.55, as returning foreign buying was offset by weakness in small caps, media and public sector banks.\n\nForeign institutional investors bought a net Rs 6,468.85 crore in the cash market over the week, while domestic institutions were net buyers of just Rs 10.33 crore. Auto, realty and IT led the sectors, with media and PSU banks falling the most. The rupee stood at 93.68 per dollar and Brent crude closed at 90.33 dollars a barrel.",
-   "body_hi": "भारतीय शेयर बाज़ार ने साल का अंतिम हफ्ता लगभग वहीं खत्म किया जहाँ से शुरू किया था। निफ्टी 50 हफ्ते में सिर्फ 4.90 अंक यानी 0.02 प्रतिशत गिरकर 25,275.50 पर और सेंसेक्स 24.65 अंक गिरकर 82,154.55 पर बंद हुआ। विदेशी संस्थागत निवेशकों की वापसी से बाज़ार को सहारा मिला, जबकि छोटे शेयरों, मीडिया और सरकारी बैंकों में कमज़ोरी रही।\n\nहफ्ते में विदेशी निवेशकों ने नकद बाज़ार में शुद्ध 6,468.85 करोड़ रुपये के शेयर खरीदे, जबकि घरेलू संस्थागत निवेशक शुद्ध 10.33 करोड़ रुपये के खरीदार रहे। सेक्टरों में ऑटो, रियल्टी और आईटी आगे रहे, वहीं मीडिया और सरकारी बैंक सबसे ज़्यादा गिरे। रुपया डॉलर के मुकाबले 93.68 पर रहा और ब्रेंट कच्चा तेल 90.33 डॉलर प्रति बैरल पर बंद हुआ।",
+   "body_en": "UPI processed a record 25.85 billion transactions worth Rs 32.37 lakh crore in December 2026, according to NPCI data, surpassing the previous monthly peak of 25.47 billion in October.\n\nDaily transactions averaged 834 million in December. For the full year 2026, UPI handled 281.27 billion transactions worth Rs 356.66 lakh crore. NPCI has extended the deadline for UPI apps to comply with the 30 per cent market-share cap by one year, to December 31, 2027.",
+   "body_hi": "दिसंबर 2026 में यूपीआई से 2,585 करोड़ (25.85 अरब) लेनदेन हुए, जिनकी कुल कीमत 32.37 लाख करोड़ रुपये रही। राष्ट्रीय भुगतान निगम (एनपीसीआई) के आंकड़ों के मुताबिक यह किसी एक महीने का अब तक का सबसे ऊंचा स्तर है; पिछला रिकॉर्ड अक्टूबर में 25.47 अरब लेनदेन का था।\n\nदिसंबर में रोजाना औसतन 83.4 करोड़ भुगतान हुए। पूरे साल 2026 में यूपीआई से 281.27 अरब लेनदेन हुए, जिनकी कीमत 356.66 लाख करोड़ रुपये रही। एनपीसीआई ने यूपीआई ऐप्स के लिए 30 प्रतिशत बाजार हिस्सेदारी सीमा का पालन करने की समयसीमा एक साल बढ़ाकर 31 दिसंबर 2027 कर दी है।",
    "cat": "vyapar",
-   "id": "2027-01-02-13-vyapar-1",
-   "img": "https://i0.wp.com/www.marketcalls.in/wp-content/uploads/2027/01/weekly-market-roundup-2-january-2027.jpg?fit=1536%2C688&ssl=1",
-   "source": "MarketCalls",
-   "source_url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-2-january-2027.html",
+   "id": "2027-01-02-17-vyapar-1",
+   "img": "https://bl-i.thgim.com/public/incoming/m28hdm/article71794190.ece/alternates/LANDSCAPE_1200/2026-10-08T045221Z_386161798_RC2DW5AUH6G4_RTRMADP_3_INDIA-PAYMENTS-UPI.JPG",
+   "source": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/money-and-banking/upi-transactions-hit-record-2585-billion-in-december/article71879523.ece",
    "tags": [
-    "#ShareBazaar",
-    "#Nifty",
-    "#Sensex",
+    "#UPI",
+    "#DigitalPayments",
+    "#NPCI",
     "#TaazaKhabar"
    ],
-   "title_en": "Markets end week nearly flat as foreign investors buy Rs 6,469 crore of shares",
-   "title_hi": "हफ्ते भर बाज़ार लगभग स्थिर, विदेशी निवेशकों ने खरीदे 6,469 करोड़ के शेयर",
-   "page": "khabar/2027-01-02-13-vyapar-1.html"
+   "title_en": "UPI hits record 25.85 billion transactions worth Rs 32.37 lakh crore in December",
+   "title_hi": "दिसंबर में UPI ने बनाया रिकॉर्ड: 2,585 करोड़ लेनदेन, 32.37 लाख करोड़ रुपये का भुगतान",
+   "page": "khabar/2027-01-02-17-vyapar-1.html"
+  },
+  {
+   "body_en": "Coal India reported an 8.6 per cent year-on-year rise in coal production to 82.2 million tonnes in December, while monthly supplies climbed 16.1 per cent to a record 76.6 million tonnes, according to provisional data. Supplies to the power sector rose 19 per cent to a record 60.5 million tonnes.\n\nFor April-December, production stood at 541.6 million tonnes, up 2.4 per cent from a year earlier. Coal India accounts for over 80 per cent of India's domestic coal production and has set a target of 815 million tonnes for the current fiscal year.",
+   "body_hi": "कोल इंडिया का कोयला उत्पादन दिसंबर में पिछले साल के मुकाबले 8.6 प्रतिशत बढ़कर 82.2 मिलियन टन हो गया, जबकि मासिक आपूर्ति 16.1 प्रतिशत बढ़कर रिकॉर्ड 76.6 मिलियन टन पर पहुंच गई। कंपनी के शुरुआती आंकड़ों के मुताबिक बिजली क्षेत्र को आपूर्ति 19 प्रतिशत बढ़कर रिकॉर्ड 60.5 मिलियन टन रही।\n\nअप्रैल से दिसंबर तक कंपनी का उत्पादन 541.6 मिलियन टन रहा, जो पिछले साल की इसी अवधि से 2.4 प्रतिशत अधिक है। कोल इंडिया देश के घरेलू कोयला उत्पादन का 80 प्रतिशत से अधिक हिस्सा देती है और चालू वित्त वर्ष में 815 मिलियन टन उत्पादन का लक्ष्य रखा है।",
+   "cat": "vyapar",
+   "id": "2027-01-02-17-vyapar-2",
+   "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-200068,resizemode-75,msid-137223390/industry/indl-goods/svs/metals-mining/coal-india-december-production-rises-8-6-supplies-hit-record-76-6-mt.jpg",
+   "source": "The Economic Times",
+   "source_url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/coal-india-december-production-rises-8-6-supplies-hit-record-76-6-mt/articleshow/137223390.cms",
+   "tags": [
+    "#CoalIndia",
+    "#Energy",
+    "#PowerSector",
+    "#TaazaKhabar"
+   ],
+   "title_en": "Coal India December production rises 8.6% to 82.2 MT, supplies hit record 76.6 MT",
+   "title_hi": "कोल इंडिया का दिसंबर में रिकॉर्ड कोयला आपूर्ति: उत्पादन 82.2 मिलियन टन",
+   "page": "khabar/2027-01-02-17-vyapar-2.html"
   }
  ]
 }
